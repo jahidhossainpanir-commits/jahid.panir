@@ -297,6 +297,14 @@ summary{cursor:pointer;font-weight:700;color:var(--p)}
 .ind .y i{background:var(--ok);color:#fff}
 .code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--pl);padding:10px 12px;border-radius:10px;word-break:break-all;font-size:15px}
 .fac-bars .r{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 60px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.vmic{position:absolute;z-index:60;display:none;align-items:center;gap:2px;background:#fff;border:1.5px solid var(--p3);border-radius:999px;padding:2px;box-shadow:0 2px 8px #0002}
+.vmic.on{display:flex}
+.vmic button{border:0;background:transparent;cursor:pointer;border-radius:999px;padding:4px 8px;font-size:14px;line-height:1.2;color:var(--p1)}
+.vmic .vgo{background:var(--p1);color:#fff;font-size:15px}
+.vmic.rec .vgo{background:#c0392b;animation:vpulse 1s infinite}
+@keyframes vpulse{50%{box-shadow:0 0 0 6px #c0392b33}}
+.vmic .vl{font-weight:700;font-size:12px}
+@media print{.vmic{display:none!important}}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:50;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.on{opacity:1}
 .modal{position:fixed;inset:0;background:#1f143099;display:none;place-items:center;z-index:60;padding:16px}
@@ -355,6 +363,7 @@ summary{cursor:pointer;font-weight:700;color:var(--p)}
   <div class="dbar"><button id="dPrev" aria-label="Previous">←</button><span id="dNum"></span><button id="dNext" aria-label="Next">→</button><button id="dFull" title="Full screen (F)">⛶</button><button id="dClose" title="Esc">✕</button></div>
 </div>
 <div class="toast" id="toast" role="status"></div>
+<div class="vmic" id="vmic"><button type="button" class="vgo" id="vgo" title="Voice typing">🎤</button><button type="button" class="vl" id="vl" title="Language">বাং</button></div>
 <div class="modal" id="modal"><div class="card" id="modalBody"></div></div>
 
 <script>
@@ -621,7 +630,7 @@ ${quote('lincoln')}
   </tbody></table></div>
   <p class="small muted" style="margin-top:10px">${L('তত্ত্ব কম, অনুশীলন বেশি: প্রতিটি কার্যক্রমে আপনি নিজে কাজ করবেন।','Little theory, lots of practice: you do the work in every activity.')}</p>
 </section>
-<div class="note purple"><b>${L('গোপনীয়তা','Privacy')}:</b> ${L('এই অ্যাপ কোনো সার্ভারে তথ্য পাঠায় না। আপনার Reflection, দুর্বলতা বা নৈতিক মূল্যায়ন কেউ দেখতে পারবে না। শেয়ার করা ল্যাপটপ হলে কাজ শেষে পোর্টফোলিও পাতা থেকে PDF নিয়ে "আমার তথ্য মুছুন" চাপুন।','This app sends nothing to any server. Nobody else can see your reflections, weaknesses or ethical assessment. On a shared laptop, save your PDF from the portfolio page and press "Erase my data" when you finish.')}</div>`;
+<div class="note purple"><b>${L('গোপনীয়তা','Privacy')}:</b> ${L('এই অ্যাপ কোনো সার্ভারে তথ্য পাঠায় না। আপনার Reflection, দুর্বলতা বা নৈতিক মূল্যায়ন কেউ দেখতে পারবে না। শেয়ার করা ল্যাপটপ হলে কাজ শেষে পোর্টফোলিও পাতা থেকে PDF নিয়ে "আমার তথ্য মুছুন" চাপুন।','This app sends nothing to any server. Nobody else can see your reflections, weaknesses or ethical assessment. On a shared laptop, save your PDF from the portfolio page and press "Erase my data" when you finish.')} ${L('🎤 ভয়েস টাইপিং ব্যবহার করলে কথাকে লেখায় রূপান্তরের জন্য ব্রাউজার (Chrome/Edge) নিজের সেবায় অডিও পাঠায়; সংবেদনশীল কথা হাতে টাইপ করাই ভালো।','🎤 If you use voice typing, the browser (Chrome/Edge) sends the audio to its own service to convert it to text; for sensitive points, typing by hand is safer.')}</div>`;
 
 function chipList(field,ph,sugg){
   return `<div class="chips">${S[field].map((v,i)=>`<span class="chip">${esc(v)}<button data-del="${field}" data-i="${i}" aria-label="${L('মুছুন','Remove')}">×</button></span>`).join('')||`<span class="muted small">${L('এখনো কিছু যোগ করা হয়নি','Nothing added yet')}</span>`}</div>
@@ -968,8 +977,13 @@ V.facilitator=()=>`
 <div id="aggBox">${agg()}</div>
 <details><summary>${L('প্রশিক্ষণার্থী তালিকা','Participant list')}: ${L(BATCH[0],BATCH[1])} (${N(PARTS.length)} ${L('জন','people')})</summary>
 <div class="scroll"><table class="stack"><thead><tr><th>${L('রোল','Roll')}</th><th>${L('নাম','Name')}</th><th>${L('পদবি','Designation')}</th></tr></thead><tbody>${PARTS.map(p=>`<tr><td>${N(p[0])}</td><td>${esc(p[1])}</td><td>${esc(p[2])}</td></tr>`).join('')}</tbody></table></div>
-<p class="small muted">${L('গোপনীয়তার জন্য ফোন নম্বর, ইমেইল ও কর্মস্থল এই অ্যাপে রাখা হয়নি।','Phone numbers, emails and postings are deliberately not included in this app.')}</p></details>`;
+<p class="small muted">${L('গোপনীয়তার জন্য ফোন নম্বর, ইমেইল ও কর্মস্থল এই অ্যাপে রাখা হয়নি।','Phone numbers, emails and postings are deliberately not included in this app.')}</p></details>
+<details style="margin-top:14px"><summary>🧹 ${L('এই ডিভাইস পরিষ্কার করুন (টেস্ট ডেটা মোছা)','Clean this device (erase test data)')}</summary>
+<p class="small">${L('এই ব্রাউজারে KSA Compass-এর যত সেশন আইডির লেখা ও স্কোর জমা আছে, সব একসঙ্গে মুছে যাবে। অন্য কারও ল্যাপটপের তথ্য এতে মোছে না, কারণ তথ্য কোনো সার্ভারে থাকে না।','Erases every Session ID\'s writing and scores saved by KSA Compass in this browser. It cannot touch other laptops, because nothing is stored on a server.')}</p>
+<p class="small muted">${L('এই ডিভাইসে সংরক্ষিত সেশন','Sessions saved on this device')}: <b id="savedN">${N(savedKeys().length)}</b></p>
+<button class="btn sm danger" data-wipeall="1">🗑 ${L('এই ডিভাইসের সব KSA Compass ডেটা মুছুন','Erase all KSA Compass data on this device')}</button></details>`;
 let facCodes='';
+function savedKeys(){const a=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith(PFX+'data:'))a.push(k)}}catch(_){}return a}
 function agg(){
   const rows=facCodes.split(/\s+/).map(s=>s.trim()).filter(Boolean);
   const ok=rows.map(s=>s.match(/^KSA1-([0-5]{18})-([0-5]{18})-([01]{5})$/)).filter(Boolean);
@@ -1100,6 +1114,7 @@ M.addEventListener('click',e=>{
   else if(d.wipe){confirmBox(L('এই ডিভাইস থেকে আপনার সব লেখা ও স্কোর মুছে যাবে। আগে PDF সংরক্ষণ করেছেন তো?','All your writing and scores will be erased from this device. Have you saved your PDF first?'),()=>{try{localStorage.removeItem(key(sid))}catch(_){}const lang=S.lang;S=blank();S.lang=lang;location.hash='#home';render();toast(L('মুছে ফেলা হয়েছে','Erased'))})}
   else if(d.copycode)copy(anonCode());
   else if(d.lettertpl){const t=L('Dear Future Me,\nআজ আমি সরকারি চাকরিতে নতুন যাত্রা শুরু করেছি।\nআমি প্রতিশ্রুতি দিচ্ছি—\n১. যে মূল্যবোধ কখনো বিসর্জন দেব না: \n২. যে অভ্যাসটি গড়ে তুলব: \n৩. যে দুর্বলতা নিয়ে কাজ করব: \n৪. একজন নাগরিক যেন আমার আচরণে যে গুণটি অনুভব করেন: \n৫. পাঁচ বছর পর আমি নিজেকে যেভাবে দেখতে চাই: \n','Dear Future Me,\nToday I begin my journey in public service.\nI promise—\n1. The value I will never give up: \n2. The habit I will build: \n3. The weakness I will work on: \n4. The quality a citizen should feel in my behaviour: \n5. How I want to see myself in five years: \n');S.letter=S.letter.trim()?S.letter+'\n\n'+t:t;save();render(true)}
+  else if(d.wipeall){confirmBox(L('এই ব্রাউজারে সংরক্ষিত সব সেশনের লেখা ও স্কোর স্থায়ীভাবে মুছে যাবে। নিশ্চিত?','All sessions\' writing and scores saved in this browser will be permanently erased. Are you sure?'),()=>{const n=savedKeys();n.forEach(k=>{try{localStorage.removeItem(k)}catch(_){}});try{localStorage.removeItem(PFX+'lastSid')}catch(_){}clearTimeout(saveT);const lang=S.lang;sid='';$('#sid').value='';S=blank();S.lang=lang;render(true);toast(L('মুছে ফেলা হয়েছে: ','Erased: ')+N(n.length)+L(' টি সেশন',' sessions'))})}
   else if(d.agg){facCodes=$('#codes').value;$('#aggBox').innerHTML=agg()}
 });
 function toggleMoral(id){const a=S.moral.sel;const i=a.indexOf(id);i<0?a.push(id):a.splice(i,1);save();render(true)}
@@ -1147,6 +1162,47 @@ sidIn.addEventListener('change',()=>{
 });
 window.addEventListener('beforeprint',()=>{if(!$('#printArea').innerHTML)$('#printArea').innerHTML=portfolio()});
 window.addEventListener('afterprint',()=>{$('#printArea').innerHTML=''});
+
+/* ---- Voice typing (browser speech recognition) ---- */
+(function(){
+  const box=$('#vmic'),go=$('#vgo'),vl=$('#vl');
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let target=null,rec=null,on=false,hideT=null;
+  let vlang='';try{vlang=localStorage.getItem(PFX+'voiceLang')||''}catch(_){}
+  const lang=()=>vlang||(S.lang==='en'?'en-US':'bn-BD');
+  const paint=()=>{vl.textContent=lang()==='bn-BD'?'বাং':'EN';go.title=L(on?'থামাতে চাপুন':'বলে লিখুন','Voice typing');vl.title=L('ভাষা বদলান (বাংলা/English)','Switch language (Bangla/English)')};
+  const ok=el=>el&&((el.tagName==='TEXTAREA'&&el.id!=='codes')||(el.tagName==='INPUT'&&(!el.type||el.type==='text'||el.type==='search')&&el.id!=='sid'&&el.id!=='pick'));
+  function place(){if(!target||!document.contains(target)){hide();return}
+    const r=target.getBoundingClientRect();if(!r.width){hide();return}
+    const ta=target.tagName==='TEXTAREA';box.classList.add('on');const bw=box.offsetWidth,bh=box.offsetHeight;
+    box.style.left=(scrollX+r.right-bw-(ta?20:6))+'px';box.style.top=(scrollY+(ta?r.bottom-bh-6:r.top+(r.height-bh)/2))+'px'}
+  function hide(){if(on)return;box.classList.remove('on')}
+  function stop(){on=false;box.classList.remove('rec');if(rec)try{rec.stop()}catch(_){};paint()}
+  function insert(t){if(!target||!document.contains(target))return;const el=target;
+    const a=el.selectionStart??el.value.length,b=el.selectionEnd??el.value.length;
+    const pre=el.value.slice(0,a);t=t.trim();if(!t)return;if(pre&&!/\s$/.test(pre))t=' '+t;
+    el.setRangeText(t,a,b,'end');el.dispatchEvent(new Event('input',{bubbles:true}));place()}
+  function start(){
+    if(!SR){toast(L('এই ব্রাউজারে ভয়েস টাইপিং নেই। Google Chrome বা Microsoft Edge ব্যবহার করুন।','Voice typing is not available in this browser. Please use Google Chrome or Microsoft Edge.'));return}
+    rec=new SR();rec.lang=lang();rec.continuous=true;rec.interimResults=false;
+    rec.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)insert(e.results[i][0].transcript)};
+    rec.onerror=e=>{const m={'not-allowed':L('মাইক্রোফোনের অনুমতি দিন (ঠিকানা বারের 🔒 বা 🎤 চিহ্নে ক্লিক করুন)।','Please allow microphone access (click the 🔒 or 🎤 icon in the address bar).'),'service-not-allowed':L('মাইক্রোফোনের অনুমতি দিন।','Please allow microphone access.'),'network':L('ভয়েস টাইপিংয়ের জন্য ইন্টারনেট সংযোগ লাগে।','Voice typing needs an internet connection.'),'no-speech':L('কোনো কথা শোনা যায়নি, আবার চেষ্টা করুন।','No speech heard, please try again.'),'audio-capture':L('মাইক্রোফোন পাওয়া যায়নি।','No microphone found.')}[e.error];if(m)toast(m);if(e.error!=='no-speech')stop()};
+    rec.onend=()=>{if(on){try{rec.start()}catch(_){stop()}}};
+    try{rec.start();on=true;box.classList.add('rec');paint();toast(L('বলুন... শেষ হলে 🎤 আবার চাপুন','Speak... press 🎤 again to stop'))}catch(_){stop()}
+  }
+  box.addEventListener('mousedown',e=>e.preventDefault());
+  go.addEventListener('click',()=>{if(target)target.focus();on?stop():start()});
+  vl.addEventListener('click',()=>{vlang=lang()==='bn-BD'?'en-US':'bn-BD';try{localStorage.setItem(PFX+'voiceLang',vlang)}catch(_){}
+    const was=on;if(was)stop();paint();toast(vlang==='bn-BD'?'ভয়েস টাইপিং: বাংলা':'Voice typing: English');if(was)setTimeout(start,250)});
+  document.addEventListener('focusin',e=>{const el=e.target;if(box.contains(el))return;
+    if(ok(el)){clearTimeout(hideT);if(on&&el!==target)stop();target=el;paint();place()}else if(!on)hide()});
+  document.addEventListener('focusout',()=>{clearTimeout(hideT);hideT=setTimeout(()=>{if(!on&&!box.contains(document.activeElement)&&!ok(document.activeElement))hide()},200)});
+  window.addEventListener('scroll',()=>{if(box.classList.contains('on'))place()},true);
+  window.addEventListener('resize',()=>{if(box.classList.contains('on'))place()});
+  document.addEventListener('input',e=>{if(e.target===target)place()});
+  window.addEventListener('hashchange',()=>{stop();hide()});
+  paint();
+})();
 window.addEventListener('hashchange',route);
 route();
 }
