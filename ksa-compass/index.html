@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KSA COMPASS · Know Thyself</title>
+<meta name="claude:search" content="KSA COMPASS is a bilingual Bangla and English self-development workbook for newly recruited civil servants. Participants write who they are, reflect on five ethical principles, rate their knowledge, skills and attitudes on a 1 to 5 scale, see their competency gaps, plan 30, 60 and 90 day actions and print a personal portfolio. Purple, white and gold design with a mind map and radar charts.">
+<meta name="description" content="KSA COMPASS — My Journey from Self-Awareness to Public Service Excellence">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p:#4a1d7a;--p2:#6a2fa6;--p3:#8b5cc4;--pl:#f2ecfa;--pll:#faf7fd;
+  --g:#c9a227;--g2:#e7c75a;--gl:#fbf4dc;
+  --ink:#1f1430;--mut:#6b5f7d;--line:#e4dcef;--bg:#ffffff;
+  --ok:#2e7d4f;--warn:#a2600a;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--pll);color:var(--ink);font:16px/1.6 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;line-height:1.15;margin:0 0 .4em;color:var(--p)}
+h2{font-size:clamp(26px,3vw,36px)}
+h3{font-size:21px}
+h4{font-size:17px}
+p{margin:.3em 0 .8em}
+a{color:var(--p2)}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;font-size:16px}
+textarea{min-height:88px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--p3);box-shadow:0 0 0 3px #8b5cc433}
+button:focus-visible,a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+label{font-weight:600;display:block;margin:.6em 0 .25em;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:var(--p);color:#fff;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--p2)}
+.btn.gold{background:var(--g);color:#2a1a00}.btn.gold:hover{background:var(--g2)}
+.btn.ghost{background:#fff;color:var(--p);border:1.5px solid var(--p3)}.btn.ghost:hover{background:var(--pl)}
+.btn.sm{min-height:36px;padding:4px 14px;font-size:14px}
+.btn.danger{background:#fff;color:#a12a2a;border:1.5px solid #e2b3b3}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 1px 2px #4a1d7a0d}
+.note{background:var(--gl);border-left:4px solid var(--g);padding:12px 16px;border-radius:10px;font-size:15px;margin:12px 0}
+.note.purple{background:var(--pl);border-left-color:var(--p3)}
+.muted{color:var(--mut)}
+.small{font-size:14px}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--pl);color:var(--p);font-size:13px;font-weight:600}
+.pill.gold{background:var(--gl);color:#7a5c00}
+
+/* top bar */
+header.top{position:sticky;top:0;z-index:20;background:var(--p);color:#fff;border-bottom:4px solid var(--g)}
+.topin{max-width:1360px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand b{font-family:"Baloo Da 2";font-size:24px;letter-spacing:.5px}
+.brand small{display:block;font-size:12px;opacity:.85;line-height:1.2}
+.topin .sp{flex:1}
+.sess{display:flex;align-items:center;gap:6px;font-size:14px}
+.sess input{width:170px;padding:6px 10px;border-radius:8px;border:0;font-size:15px;color:var(--ink)}
+.lang{display:flex;border:1.5px solid var(--g);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:#fff;padding:6px 14px;cursor:pointer;min-height:36px;font-weight:600}
+.lang button.on{background:var(--g);color:#2a1a00}
+.saved{font-size:13px;opacity:.85;min-width:80px}
+
+/* layout */
+.wrap{max-width:1360px;margin:auto;display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;padding:22px 18px 60px}
+nav.side{position:sticky;top:86px;align-self:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px}
+nav.side a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.3}
+nav.side a:hover{background:var(--pl)}
+nav.side a.on{background:var(--p);color:#fff}
+nav.side .num{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--pl);color:var(--p);font-weight:700;font-size:14px}
+nav.side a.on .num{background:var(--g);color:#2a1a00}
+nav.side .done .num{background:var(--ok);color:#fff}
+nav.side hr{border:0;border-top:1px solid var(--line);margin:8px 4px}
+.prog{padding:8px 10px 4px;font-size:13px;color:var(--mut)}
+.bar{height:8px;background:var(--pl);border-radius:99px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p2),var(--g))}
+main{min-height:70vh}
+.mhead{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px}
+.mbadge{flex:none;background:var(--g);color:#2a1a00;font-family:"Baloo Da 2";font-weight:800;border-radius:14px;padding:6px 12px;font-size:15px;text-align:center;line-height:1.1}
+.mbadge b{display:block;font-size:26px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}
+.navbtns{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+section.block{margin:18px 0}
+
+/* home hero */
+.hero{background:var(--p);color:#fff;border-radius:22px;padding:34px 34px 28px;position:relative;overflow:hidden}
+.hero h1{color:#fff;font-size:clamp(36px,5vw,58px);margin:0}
+.hero .tag{color:var(--g2);font-weight:600;font-size:19px;margin:.2em 0 1em}
+.hero .q{font-size:18px;max-width:760px;opacity:.95}
+.hero svg.cmp{position:absolute;right:-40px;top:-30px;width:360px;opacity:.18}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:18px}
+.qs div{background:#ffffff14;border:1px solid #ffffff33;border-radius:14px;padding:14px 16px}
+.qs b{color:var(--g2);display:block;font-family:"Baloo Da 2";font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-top:5px solid var(--g);border-radius:14px;padding:12px 14px}
+.step b{color:var(--p);font-family:"Baloo Da 2";font-size:19px;display:block}
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--pl);color:var(--p);font-weight:700;font-size:14px}
+.agenda td:first-child{white-space:nowrap;font-weight:700;color:var(--p)}
+.agenda a{font-weight:600}
+
+/* pillars, quotes, dilemmas */
+.hero .tag.big{font-family:"Baloo Da 2";font-size:clamp(22px,2.6vw,30px);color:var(--g2);margin:.1em 0 .2em}
+.pillars a{display:block;background:#ffffff1a;border:1px solid #e7c75a88;border-radius:14px;padding:14px 16px;color:#fff;text-decoration:none}
+.pillars a:hover{background:#ffffff2e}
+.pillars .pn{font-family:"Baloo Da 2";font-size:30px;font-weight:800;color:var(--g2);line-height:1;display:block}
+.quote{margin:18px 0;background:#fff;border:1px solid var(--line);border-left:6px solid var(--g);border-radius:14px;padding:16px 22px}
+.quote blockquote{margin:0;font-family:"Baloo Da 2";font-size:20px;color:var(--p);line-height:1.3}
+.quote .qbn{margin:6px 0 0;font-size:16px}
+.quote figcaption{margin-top:6px;color:var(--mut);font-size:14px;font-weight:600}
+.dil{border-left:6px solid var(--g)}
+.dil .scn,.eth .scn{background:var(--pl);border-radius:10px;padding:10px 14px;font-weight:600;color:var(--p);margin-top:10px}
+.ladder{display:grid;gap:8px}
+.ladder div{width:var(--w);min-width:min(100%,260px);max-width:100%;background:linear-gradient(90deg,var(--pl),#fff);border:1px solid var(--line);border-left:5px solid var(--p3);border-radius:10px;padding:8px 12px}
+.ladder div:last-child{border-left-color:#b3541e}
+.ladder b{display:block;color:var(--p)}.ladder span{font-size:14px;color:var(--mut)}
+.eco{display:grid;gap:2px;margin-bottom:6px}
+.ecorow{background:var(--pll);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.ecorow b{display:block;color:var(--p);font-size:14px}
+.ecorow div{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.ecorow span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:13px}
+.ecoarr{text-align:center;color:var(--g);font-size:12px;line-height:1}
+.sugg button.on{background:var(--g);border-color:var(--g);color:#2a1a00;border-style:solid}
+.echeck li{margin:6px 0}
+/* objectives */
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
+.obj div{background:var(--pll);border:1px solid var(--line);border-top:4px solid var(--p2);border-radius:12px;padding:10px 14px}
+.obj div:last-child{border-top-color:var(--g)}
+.obj b{display:block;color:var(--p);font-family:"Baloo Da 2";font-size:18px}
+.credo summary{font-size:15px}
+.credotxt{font-family:Georgia,serif;font-size:16px;line-height:1.75;margin-top:10px}
+.credotxt b{color:var(--p)}
+.ssc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2px 16px}
+/* slide deck */
+.deck{position:fixed;inset:0;z-index:100;background:#1a0b2e;display:grid;place-items:center}
+.deck[hidden]{display:none}
+.stage{width:min(100vw,177.78vh);aspect-ratio:16/9;max-height:100vh;font-size:calc(min(100vw,177.78vh)/64);cursor:pointer;user-select:none}
+.slide{width:100%;height:100%;background:#fff;color:var(--ink);padding:4.5em 5em;display:flex;flex-direction:column;justify-content:safe center;position:relative;overflow:hidden;border-bottom:.5em solid var(--g)}
+.slide h1,.slide h2,.slide h3{color:var(--p)}
+.slide .sh{font-size:2.6em;margin:0 0 .25em}
+.slide .sub{font-size:1.3em;color:var(--mut);margin:0 0 1em}
+.slide .kick{color:var(--g);font-weight:700;font-size:1.1em;letter-spacing:.02em;margin-bottom:.3em}
+.s-title{background:var(--p);color:#fff;margin:-4.5em -5em;padding:4.5em 5em;height:calc(100% + 9em);display:flex;flex-direction:column;justify-content:center}
+.s-title h1{color:#fff;font-size:5.2em;margin:0}
+.s-title h2{color:var(--g2);font-size:2.4em;margin:.1em 0 .6em}
+.bigq{font-family:"Baloo Da 2";font-size:1.75em;line-height:1.25;border-left:.18em solid var(--g);padding-left:.6em;margin:.4em 0 1em}
+.pp{display:flex;gap:1em;flex-wrap:wrap}
+.pp span{background:#ffffff1c;border:1px solid #e7c75a88;border-radius:.6em;padding:.5em .9em;font-size:1.05em}
+.pp b{color:var(--g2);font-size:1.3em;margin-right:.3em}
+.sobj{display:grid;grid-template-columns:1fr 1fr;gap:1.1em}
+.sobj div{border:1px solid var(--line);border-left:.35em solid var(--p2);border-radius:.6em;padding:.9em 1.2em;background:var(--pll)}
+.sobj div:last-child{border-left-color:var(--g)}
+.sobj b{display:block;font-family:"Baloo Da 2";color:var(--p);font-size:1.7em}
+.sobj span{font-size:1.35em;line-height:1.4}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:3em;align-items:center;height:100%}
+.split img{width:100%;max-height:31em;object-fit:contain;border-radius:.8em}
+.split .msg{font-size:1.55em;line-height:1.5}
+.ask{background:var(--gl);border-left:.3em solid var(--g);padding:.6em .9em;border-radius:.5em;font-size:1.3em;font-weight:600;color:#5a4300}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
+.branches div{border-radius:.8em;padding:1em 1.2em;background:#fff;border:2px solid var(--c);border-top-width:.5em}
+.branches b{display:block;color:var(--c);font-family:"Baloo Da 2";font-size:1.8em}
+.branches span{font-size:1.3em;line-height:1.4}
+.sdm{display:grid;grid-template-columns:1fr 1fr;gap:.9em}
+.sdm .me{grid-column:1/-1;text-align:center;background:var(--pl);border-radius:.8em;padding:.6em;font-family:"Baloo Da 2";font-size:2.6em;color:var(--p);line-height:1.1}
+.sdm .me small{display:block;font-size:.4em;color:var(--mut)}
+.sdm div:not(.me){background:var(--pll);border:1px solid var(--line);border-radius:.7em;padding:.7em 1em}
+.sdm b{display:block;color:var(--p);font-size:1.4em}.sdm span{font-size:1.25em}
+.case{font-size:1.35em;line-height:1.45;background:var(--pl);border-radius:.6em;padding:.8em 1.1em}
+.abc{display:grid;gap:.45em;margin:.7em 0}
+.abc div{font-size:1.3em;border:1px solid var(--line);border-radius:.5em;padding:.5em .9em}
+.reveal{opacity:0;transition:opacity .4s;font-size:1.4em;font-weight:700;color:var(--p);border-left:.3em solid var(--g);padding-left:.7em}
+.reveal.on{opacity:1}
+.slide:has(.reveal.on) .abc .right{background:#e8f5ec;border-color:var(--ok);font-weight:700}
+.hint{font-size:1em;color:var(--mut);margin-top:1em}
+.found{display:grid;gap:.35em}
+.found div{display:grid;grid-template-columns:13em 1fr;gap:1em;align-items:center;border-bottom:1px solid var(--line);padding:.5em 0}
+.found b{font-family:"Baloo Da 2";font-size:1.7em;white-space:nowrap;color:var(--p)}.found span{font-size:1.45em}
+.foot{margin-top:1.2em;font-size:1.2em;color:var(--mut);font-style:italic}
+.credoS{font-family:Georgia,serif;font-size:1.12em;line-height:1.55;columns:2;column-gap:2.4em}
+.credoS b{color:var(--p)}
+.sscS{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1em}
+.sscS div{border-radius:.8em;padding:1em 1.2em;background:var(--pll);border:1px solid var(--line);border-top:.45em solid var(--p3)}
+.sscS div:nth-child(1){border-top-color:#b3541e}.sscS div:nth-child(2){border-top-color:var(--ok)}.sscS div:nth-child(3){border-top-color:var(--p2)}.sscS div:nth-child(n+4){border-top-color:var(--g)}
+.sscS b{display:block;font-family:"Baloo Da 2";font-size:1.8em;color:var(--p)}.sscS span{font-size:1.35em}
+.lettersl{display:grid;grid-template-columns:1fr 1.1fr;gap:2.5em;align-items:center}
+.lettersl img{width:100%;border-radius:.8em}
+.lettersl p,.lettersl li{font-size:1.35em;line-height:1.55}
+.closing{background:#1f1430;color:#fff;margin:-4.5em -5em;padding:3.5em 5em;height:calc(100% + 9em);display:flex;flex-direction:column;justify-content:center}
+.closing h2{color:var(--g2);font-size:2.8em;margin:0 0 .3em}
+.closing h3{color:var(--g2);font-size:1.9em;margin:.6em 0 .2em}
+.closing p{font-size:1.35em;line-height:1.5;margin:.2em 0}
+.closing .three{display:grid;gap:.25em;margin-top:.6em;font-size:1.35em}
+.closing .small2{opacity:.75;font-style:italic;font-size:1.1em}
+.dbar{position:fixed;right:1em;bottom:1em;display:flex;gap:.4em;align-items:center;background:#000a;color:#fff;border-radius:99px;padding:.3em .6em;font-size:15px;opacity:.35;transition:opacity .2s}
+.dbar:hover,.dbar:focus-within{opacity:1}
+.dbar button{background:transparent;border:0;color:#fff;font-size:18px;min-width:40px;min-height:40px;cursor:pointer;border-radius:50%}
+.dbar button:hover{background:#ffffff22}
+/* who am I */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 14px}
+.who div{display:flex;align-items:center;gap:8px}
+.who span{flex:none;width:30px;text-align:right;color:var(--mut);font-weight:600}
+.who input{padding:8px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--pl);color:var(--p);border-radius:999px;padding:4px 6px 4px 12px;font-weight:600;font-size:15px}
+.chip button{border:0;background:#fff;color:var(--p);width:24px;height:24px;border-radius:50%;cursor:pointer;line-height:1}
+.sugg{display:flex;flex-wrap:wrap;gap:6px}
+.sugg button{border:1px dashed var(--p3);background:#fff;color:var(--p2);border-radius:999px;padding:3px 12px;cursor:pointer;font-size:14px;min-height:32px}
+.sugg button:hover{background:var(--pl)}
+.addrow{display:flex;gap:8px}
+.addrow input{flex:1}
+.mmg{cursor:pointer}.mmg:hover rect,.mmg:hover circle{filter:brightness(1.08)}.mmg:focus{outline:none}.mmg:focus-visible rect{stroke:#c9a227;stroke-width:4}
+.mm{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:16px}
+.johari{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--p);border-radius:14px;overflow:hidden}
+.johari>div{padding:14px;border:1px solid var(--line)}
+.johari>div:nth-child(1){background:#f4fbf6}.johari>div:nth-child(2){background:var(--gl)}
+.johari>div:nth-child(3){background:var(--pl)}.johari>div:nth-child(4){background:#f4f4f7}
+.johari h4{margin-bottom:2px}
+.johari textarea{min-height:90px;background:#ffffffcc}
+@media(max-width:640px){.johari{grid-template-columns:1fr}}
+
+/* ethics */
+.eth{border-left:6px solid var(--p2)}
+.eth .scn{background:var(--pl);border-radius:10px;padding:10px 14px;font-weight:600;color:var(--p)}
+.compass{max-width:460px;margin:auto;display:block}
+
+/* ksa */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
+.tabs button{border:1.5px solid var(--p3);background:#fff;color:var(--p);border-radius:999px;padding:8px 18px;cursor:pointer;font-weight:700;min-height:44px}
+.tabs button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.comp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.comp:last-child{border-bottom:0}
+.comp .nm b{display:block;color:var(--p)}
+.rate{display:flex;gap:6px;flex-wrap:wrap}
+.rate button{flex:1 1 0;min-width:56px;min-height:48px;border:1.5px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;line-height:1.1;padding:4px 2px;font-size:12px;color:var(--mut)}
+.rate button b{display:block;font-size:18px;color:var(--p)}
+.rate button.on{background:var(--p);border-color:var(--p);color:#fff}
+.rate button.on b{color:var(--g2)}
+.rate.tgt button.on{background:var(--g);border-color:var(--g);color:#2a1a00}
+.rate.tgt button.on b{color:#2a1a00}
+.rate button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:760px){.comp{grid-template-columns:1fr}}
+.scale{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.scale span{background:var(--pl);border-radius:8px;padding:2px 8px}
+.radar{width:100%;max-width:520px;display:block;margin:auto}
+.dash{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:980px){.dash{grid-template-columns:1fr}}
+.rq textarea{min-height:64px}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#fff;margin:12px 0}
+summary{cursor:pointer;font-weight:700;color:var(--p)}
+
+/* gap */
+.gaprow{display:grid;grid-template-columns:minmax(0,1.3fr) 66px 66px 56px minmax(0,1.6fr);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.gaprow.h{font-weight:700;color:var(--p);font-size:14px;border-bottom:2px solid var(--p3)}
+.gaprow select{padding:6px 8px}
+.track{position:relative;height:22px;background:var(--pl);border-radius:99px}
+.track .c{position:absolute;left:0;top:0;bottom:0;background:var(--p2);border-radius:99px}
+.track .t{position:absolute;top:-3px;bottom:-3px;width:4px;background:var(--g);border-radius:2px}
+.gapn{font-weight:800;font-size:18px;text-align:center;border-radius:8px;padding:2px 0}
+.g0{color:var(--ok)}.g1{background:var(--gl);color:#7a5c00}.g2{background:#fde7c7;color:#8a4b00}.g3{background:#f8d3c9;color:#8a2b10}
+@media(max-width:760px){.gaprow{grid-template-columns:minmax(0,1fr) 60px 60px 50px}.gaprow .track,.gaprow.h span:last-child{display:none}}
+.dimlabel{margin-top:16px;font-family:"Baloo Da 2";font-size:18px;color:var(--p)}
+.top3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.top3 .card{border-top:5px solid var(--g)}
+.top3 b.big{font-size:34px;color:var(--p);font-family:"Baloo Da 2";line-height:1}
+
+/* ai */
+.prompt{white-space:pre-wrap;background:#1f1430;color:#f4eefc;border-radius:12px;padding:16px;font-size:14.5px;line-height:1.55;max-height:360px;overflow:auto}
+.check li{margin:4px 0}
+
+/* plans */
+.plan{border:1px solid var(--line);border-left:6px solid var(--g);border-radius:14px;padding:16px 18px;background:#fff;margin-bottom:16px}
+.plan .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.plan .f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:4px 16px}
+.plan textarea{min-height:64px}
+.tl{display:flex;gap:6px}
+.tl button{flex:1;min-height:44px;border:1.5px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font-weight:700;color:var(--p)}
+.tl button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.road>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.road h4{border-bottom:3px solid var(--g);padding-bottom:4px}
+.road ul{margin:0;padding-left:18px;font-size:14.5px}
+@media(max-width:700px){.road{grid-template-columns:1fr}}
+
+/* portfolio */
+.pf{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+.pf .cover{background:var(--p);color:#fff;border-radius:14px;padding:22px 26px;border-bottom:6px solid var(--g)}
+.pf .cover h1{color:#fff;margin:0;font-size:34px}
+.pf .cover .tag{color:var(--g2)}
+.pf h3{border-bottom:2px solid var(--g);padding-bottom:4px;margin-top:26px}
+.pf ul{margin:.2em 0;padding-left:20px}
+.ind{display:grid;gap:8px}
+.ind div{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ind i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;background:#eee;color:#888}
+.ind .y i{background:var(--ok);color:#fff}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--pl);padding:10px 12px;border-radius:10px;word-break:break-all;font-size:15px}
+.fac-bars .r{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 60px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.vmic{position:absolute;z-index:60;display:none;align-items:center;gap:2px;background:#fff;border:1.5px solid var(--p3);border-radius:999px;padding:2px;box-shadow:0 2px 8px #0002}
+.vmic.on{display:flex}
+.vmic button{border:0;background:transparent;cursor:pointer;border-radius:999px;padding:4px 8px;font-size:14px;line-height:1.2;color:var(--p1)}
+.vmic .vgo{background:var(--p1);color:#fff;font-size:15px}
+.vmic.rec .vgo{background:#c0392b;animation:vpulse 1s infinite}
+@keyframes vpulse{50%{box-shadow:0 0 0 6px #c0392b33}}
+.vmic .vl{font-weight:700;font-size:12px}
+@media print{.vmic{display:none!important}}
+.claims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.claim{border:1.5px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:12px 14px;background:#fff}
+.claim h4{margin:0 0 4px;display:flex;align-items:center;gap:8px}.claim h4 span{background:var(--c);color:#fff;border-radius:6px;padding:0 8px;font-weight:800}
+.cprev{background:#faf7ff;border-left:4px solid var(--c);border-radius:8px;padding:8px 10px;margin:8px 0;font-weight:600}
+.appref{position:absolute;top:1.2em;right:1.6em;background:var(--gl);color:#5a4300;border-radius:99px;padding:.25em .9em;font-size:1em;font-weight:600}
+.f1070{display:grid;grid-template-columns:1fr 1.4fr;gap:3em;align-items:center}
+.f1070 .big{font-size:2.2em;font-weight:800;line-height:1.3}
+.bars>div{display:grid;grid-template-columns:10em 1fr;gap:1em;align-items:center;margin:.7em 0}
+.bars b{font-size:1.25em}.bars small{display:block;color:var(--mut)}
+.bars .tr{background:#f2eefa;border-radius:.5em;height:2.8em;display:flex;align-items:center;gap:.6em}.bars .tr span{font-weight:800;font-size:1.15em}
+.bars .tr i{display:block;height:100%;border-radius:.5em;flex:none}
+.dom3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1em}
+.dom3>div{border:.12em solid #e4dcef;border-radius:.8em;overflow:hidden;background:#fff}
+.dom3 h3{margin:0;background:var(--c);color:#fff!important;padding:.5em .8em;font-size:1.35em}
+.dom3 h3 small{display:block;font-size:.62em;font-weight:500;opacity:.9}
+.dom3 .bd{padding:.5em .8em;font-size:1.05em;line-height:1.4}
+.dom3 .lb{color:var(--mut);font-size:.85em;margin-top:.35em}
+.dom3 .vb{display:flex;flex-wrap:wrap;gap:.3em;margin:.2em 0}.dom3 .vb span{background:var(--c);color:#fff;border-radius:99px;padding:.05em .6em;font-size:.9em}
+.dom3 .vb.ad span{background:transparent;color:var(--c);border:.08em solid var(--c)}
+.dom3 .ex{background:#f7f4fb;border-radius:.5em;padding:.4em .6em;margin-top:.5em;font-weight:600;font-size:.95em}
+.clf{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;font-size:1.35em;margin:.2em 0 .8em}
+.clf span{background:#f2eefa;border-radius:.4em;padding:.2em .6em;font-weight:700}.clf em{font-style:normal;color:var(--mut)}
+.cltab{width:100%;border-collapse:collapse;font-size:1.12em}.cltab td{padding:.45em .6em;border-bottom:.06em solid #e4dcef;vertical-align:top}
+.cltab .dd{color:#fff;font-weight:800;border-radius:.3em;padding:0 .45em}
+.bloomS{display:grid;grid-template-columns:.8fr 1.2fr;gap:2.5em;align-items:center;height:100%}.bloomS img{max-height:30em;width:100%;object-fit:contain}
+.bl{display:grid;gap:.45em}.bl div{display:grid;grid-template-columns:7.5em 1fr;gap:.8em;align-items:center;font-size:1.15em}
+.bl b{color:#fff;border-radius:.35em;padding:.2em .5em;text-align:center;font-size:.9em}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:50;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+.modal{position:fixed;inset:0;background:#1f143099;display:none;place-items:center;z-index:60;padding:16px}
+.modal.on{display:grid}
+.modal .card{max-width:520px}
+
+@media(max-width:900px){
+  .wrap{grid-template-columns:1fr}
+  nav.side{position:static;display:flex;overflow-x:auto;gap:4px;padding:6px}
+  nav.side a{flex:none;white-space:nowrap}
+  nav.side hr,nav.side .prog{display:none}
+}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* print → PDF */
+#printArea{display:none}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:12.5pt}
+  header.top,.wrap,.toast,.modal{display:none!important}
+  #printArea{display:block}
+  .pf{border:0;padding:0}
+  .pf h3{break-after:avoid}
+  .pf table,.pf .grid2>div,.pf svg{break-inside:avoid}
+  .pf .cover,.track .c,.track .t,.pill,th,.chip,.g1,.g2,.g3{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .noprint{display:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="#home" aria-label="KSA COMPASS home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#e7c75a" stroke-width="4"/><path d="M32 8 L39 32 L32 56 L25 32Z" fill="#fff"/><path d="M32 8 L39 32 L25 32Z" fill="#e7c75a"/><circle cx="32" cy="32" r="4" fill="#4a1d7a"/></svg>
+      <span><b>KSA COMPASS</b><small id="tagline">নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও</small></span>
+    </a>
+    <span class="sp"></span>
+    <label class="sess" for="sid" style="margin:0;color:#fff;font-weight:500"><span id="sidLabel">সেশন আইডি</span>
+      <input id="sid" placeholder="ঐচ্ছিক, যেমন FTC-78" autocomplete="off"></label>
+    <span class="saved" id="saved" aria-live="polite"></span>
+    <a class="btn gold sm" href="#slides" id="presentBtn">▶ <span id="presentLbl">স্লাইড</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lbn" data-lang="bn">বাংলা</button><button id="len" data-lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="side" id="nav" aria-label="Modules"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="printArea"></div>
+<div id="deck" class="deck" role="dialog" aria-label="Slides" hidden>
+  <div class="stage" id="stage"></div>
+  <div class="dbar"><button id="dPrev" aria-label="Previous">←</button><span id="dNum"></span><button id="dNext" aria-label="Next">→</button><button id="dFull" title="Full screen (F)">⛶</button><button id="dClose" title="Esc">✕</button></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="vmic" id="vmic"><button type="button" class="vgo" id="vgo" title="Voice typing">🎤</button><button type="button" class="vl" id="vl" title="Language">বাং</button></div>
+<div class="modal" id="modal"><div class="card" id="modalBody"></div></div>
+
+<script>
+{
+/* ---------- data ---------- */
+const KSA = {
+  K:{bn:'জ্ঞান (Knowledge)',en:'Knowledge',q:{bn:'আমি কী জানি?',en:'What do I know?'},items:[
+    ['k1','সাংবিধানিক জ্ঞান','Constitutional Knowledge','সংবিধান, মৌলিক অধিকার, রাষ্ট্রের মূলনীতি','Constitution, fundamental rights, state principles'],
+    ['k2','প্রশাসনিক জ্ঞান','Administrative Knowledge','সরকারি কাঠামো, বিধিবিধান, সচিবালয় নির্দেশমালা','Government structure, rules, Secretariat Instructions'],
+    ['k3','ডিজিটাল সাক্ষরতা','Digital Literacy','ই-নথি, ই-সেবা, তথ্য নিরাপত্তা','e-Nothi, e-services, information security'],
+    ['k4','এআই সাক্ষরতা','AI Literacy','এআই-এর সম্ভাবনা, সীমাবদ্ধতা ও দায়িত্বশীল ব্যবহার','AI potential, limits and responsible use'],
+    ['k5','আর্থিক সাক্ষরতা','Financial Literacy','বাজেট, ক্রয় বিধি, আর্থিক ক্ষমতা অর্পণ','Budget, procurement rules, delegation of financial power'],
+    ['k6','নীতি বিষয়ক জ্ঞান','Policy Knowledge','জাতীয় নীতি, পরিকল্পনা ও উন্নয়ন লক্ষ্য','National policies, plans and development goals']]},
+  S:{bn:'দক্ষতা (Skills)',en:'Skills',q:{bn:'আমি কী করতে পারি?',en:'What can I do?'},items:[
+    ['s1','যোগাযোগ','Communication','স্পষ্টভাবে বলা, লেখা ও মনোযোগ দিয়ে শোনা','Speaking, writing and listening clearly'],
+    ['s2','সমস্যা সমাধান','Problem Solving','সমস্যার মূল কারণ খুঁজে কার্যকর সমাধান','Finding root causes and workable solutions'],
+    ['s3','সিদ্ধান্ত গ্রহণ','Decision Making','তথ্য ও বিধির আলোকে সময়োচিত সিদ্ধান্ত','Timely decisions based on facts and rules'],
+    ['s4','নেতৃত্ব','Leadership','দিকনির্দেশনা দেওয়া ও অন্যকে অনুপ্রাণিত করা','Giving direction and motivating others'],
+    ['s5','দলগত কাজ','Teamwork','সহকর্মীদের সঙ্গে সমন্বয় ও সহযোগিতা','Coordinating and collaborating with colleagues'],
+    ['s6','বিশ্লেষণী চিন্তন','Critical Thinking','প্রশ্ন করা, যাচাই করা, যুক্তি দিয়ে বিচার','Questioning, verifying, reasoning']]},
+  A:{bn:'দৃষ্টিভঙ্গি (Attitudes)',en:'Attitudes',q:{bn:'আমি কেমন আচরণ করি?',en:'How do I behave?'},items:[
+    ['a1','সততা','Integrity','চাপ বা প্রলোভনেও নৈতিক অবস্থান ধরে রাখা','Holding ethical ground under pressure or temptation'],
+    ['a2','সহমর্মিতা','Empathy','অন্যের অবস্থান থেকে বিষয়টি বোঝা','Understanding things from others\' position'],
+    ['a3','জবাবদিহি','Accountability','নিজের কাজ ও ভুলের দায় নেওয়া','Owning my actions and mistakes'],
+    ['a4','নিরপেক্ষতা','Impartiality','সবার প্রতি সমান ও ন্যায্য আচরণ','Treating everyone equally and fairly'],
+    ['a5','অভিযোজন-সক্ষমতা','Adaptability','পরিবর্তন ও নতুন পরিস্থিতির সঙ্গে মানিয়ে নেওয়া','Adjusting to change and new situations'],
+    ['a6','নাগরিক-কেন্দ্রিকতা','Citizen Orientation','নাগরিকের প্রয়োজনকে কাজের কেন্দ্রে রাখা','Putting citizens\' needs at the centre']]}
+};
+const DIMS=['K','S','A'];
+const ALL=DIMS.flatMap(d=>KSA[d].items.map(i=>({id:i[0],bn:i[1],en:i[2],dbn:i[3],den:i[4],dim:d})));
+const SCALE=[[1,'শিক্ষানবিশ','Beginner'],[2,'বিকাশমান','Developing'],[3,'সক্ষম','Competent'],[4,'দক্ষ','Proficient'],[5,'অগ্রসর','Advanced']];
+const RQ={
+  K:[['আমার একাডেমিক ও পেশাগত জ্ঞান কী?','What is my academic and professional knowledge?'],
+     ['বাংলাদেশের প্রশাসন, সংবিধান ও সরকারি বিধিবিধান সম্পর্কে আমার ধারণা কতটুকু?','How well do I understand Bangladesh\'s administration, Constitution and government rules?'],
+     ['Digital Government ও AI সম্পর্কে আমার জ্ঞান কেমন?','How much do I know about Digital Government and AI?'],
+     ['একজন জনসেবক হিসেবে কোন বিষয়ে আমার আরও জ্ঞান অর্জন প্রয়োজন?','As a public servant, in which areas do I need more knowledge?']],
+  S:[['আমি কি কার্যকরভাবে যোগাযোগ করতে পারি?','Can I communicate effectively?'],
+     ['সমস্যা বিশ্লেষণ ও সিদ্ধান্ত গ্রহণে আমি কতটা দক্ষ?','How skilled am I at analysing problems and making decisions?'],
+     ['আমি কি দল পরিচালনা করতে পারি?','Can I lead a team?'],
+     ['আমি কি প্রযুক্তি ব্যবহার করে কাজের দক্ষতা বাড়াতে পারি?','Can I use technology to work more efficiently?'],
+     ['আমার কোন দক্ষতার উন্নয়ন প্রয়োজন?','Which of my skills need development?']],
+  A:[['আমি কি অন্যের মতামত মনোযোগ দিয়ে শুনি?','Do I listen attentively to others\' opinions?'],
+     ['সমালোচনা পেলে আমার প্রতিক্রিয়া কেমন?','How do I respond to criticism?'],
+     ['ক্ষমতা ও পদমর্যাদা সম্পর্কে আমার দৃষ্টিভঙ্গি কী?','What is my view of power and position?'],
+     ['সাধারণ নাগরিকের সঙ্গে আমার আচরণ কেমন হওয়া উচিত?','How should I behave with ordinary citizens?'],
+     ['আমি কি নিজের ভুল স্বীকার করতে পারি?','Can I admit my own mistakes?'],
+     ['চাপের মুখেও কি আমি নৈতিক অবস্থান ধরে রাখতে পারি?','Can I hold an ethical position under pressure?']]
+};
+const ETH=[
+  ['integrity','সততা','Integrity','কোনো প্রভাবশালী ব্যক্তি নিয়মবহির্ভূত সুবিধা চাইলে আপনি কী করবেন?','If an influential person asks you for an undue favour outside the rules, what will you do?'],
+  ['impartiality','নিরপেক্ষতা','Impartiality','আপনার এক আত্মীয় একটি সেবার জন্য আবেদন করেছেন, অথচ আরও অনেক আবেদনকারী সিরিয়ালে অপেক্ষা করছেন। আপনি কীভাবে নিরপেক্ষ থাকবেন?','A relative of yours has applied for a service while many other applicants are waiting in the queue. How will you stay impartial?'],
+  ['accountability','জবাবদিহি','Accountability','আপনার একটি সিদ্ধান্তে ভুল হয়েছে এবং তাতে একজন নাগরিক ক্ষতিগ্রস্ত হয়েছেন। আপনি কী করবেন?','A decision you made was wrong and a citizen was harmed by it. What will you do?'],
+  ['empathy','সহমর্মিতা','Empathy','একজন বয়স্ক সেবাগ্রহীতা প্রয়োজনীয় কাগজপত্র ছাড়াই দূর থেকে এসেছেন এবং খুব বিচলিত। আপনি কীভাবে সাড়া দেবেন?','An elderly service seeker has come from far away without the required papers and is very upset. How will you respond?'],
+  ['public','জনস্বার্থে অঙ্গীকার','Commitment to Public Interest','একটি সিদ্ধান্ত আপনার ঊর্ধ্বতনকে খুশি করবে, কিন্তু তা জনস্বার্থের জন্য ক্ষতিকর হতে পারে। আপনি কী করবেন?','A decision would please your superior but could harm the public interest. What will you do?']
+];
+const ECHECK=[
+  ['এটি কি আইনসম্মত? (আইন, বিধি ও নীতিমালা)','Is it legal? (law, rules and policies)'],
+  ['এটি করলে নিজের সম্পর্কে আমার কেমন লাগবে? আমি কি গর্বিত হব?','How will it make me feel about myself? Will it make me proud?'],
+  ['খবরের কাগজে ছাপা হলে বা আমার পরিবার জানলে কি আমি স্বস্তি পাব? নিজের সন্তানকে কি এমন কাজের পরামর্শ দেব?','Would I feel good if it was published in the newspaper, or if my family knew? Would I recommend it to my child?'],
+  ['এটি কি ভারসাম্যপূর্ণ? সব পক্ষের জন্য কি ন্যায্য (win-win)?','Is it balanced? Does it promote win-win situations?'],
+  ['এটি কি জনস্বার্থ রক্ষা করে, আর এর জন্য কি আমি জবাবদিহি করতে প্রস্তুত?','Does it protect the public interest, and am I ready to be accountable for it?']
+];
+const BATCH=['৮২তম বুনিয়াদি প্রশিক্ষণ কোর্স (সেকশন C ও D), BPATC','82nd Foundation Training Course (Sections C & D), BPATC'];
+const PARTS=[[301,"Md. Rakibul Hassan Jemu","Assistant Commissioner"],[302,"Fahmida Farzana Setu","Agriculture Extension Officer"],[303,"Md. Mamunore Rashid Bhuiyan","Agriculture Extension Officer"],[304,"Md. Niaz Banda","Assistant Divisional Engineer"],[305,"Chowdhury Ferdous Jamil","Assistant Commisioner of Police"],[306,"Rokibul Hasan Sakib","Assistant Superintendent of Police"],[307,"Sampa Rani Kundu","Upazilla Fisheries Officer"],[308,"Omar Faruk","Agriculture Extension Officer"],[309,"Mohammad Mostafizur Rahman","Assistant Divisional Engineer"],[310,"Md. Hafizur Rahman","Agriculture Extension Officer"],[311,"Jidan Al Islam","Assistant Commissioner"],[312,"Md. Ashraful Islam","Agriculture extension officer"],[313,"Taslima Mehejabin","Assistant Commissioner of Taxes"],[314,"Shakil Ahamed","Agriculture Extension Officer"],[315,"Md. Sadman Rafid","Assistant Radio Engineer"],[316,"Md. Muklesur Rahman","Agriculture Extension Officer"],[317,"Tanvir Rahman","Assistant Commissioner"],[318,"Mumtarin Haider","Assistant Commissioner"],[319,"Arafat Hossain Rahul","Assistant Commissioner"],[320,"Md. Jahidur Rahman","Assistant Commissioner"],[321,"Quowshique H Haider","Assistant Commissioner"],[322,"Raihan Mojib","Agriculture Extension Officer"],[323,"Asif Ahammed","Agriculture Extension Officer"],[324,"Abul Hasan Md. Shaker Mazumder","Assistant Engineer(mechanical)"],[325,"Md. Nure Alam","Veterinary Surgeon"],[326,"Hasib Ahmed","Assistant Commissioner"],[327,"Md. Sadman Anjum Joarder","Assistant Engineer (Mechanical)"],[328,"Fahmida Sharmin","Upazilla Fisheries Officer"],[329,"Mohammad Azharul Haque","Assistant Engineer (Civil)"],[330,"Md. Imran Khan","Assistant Police Commissioner"],[331,"Arefin Mahmud","Upazila Fisheries Officer"],[332,"Md. Azizul Islam","Agriculture Extension Officer(LR)"],[333,"Md. Masuk Shahriar","Veterinary Surgeon"],[334,"Gazi Yeasir Arafat","Animal Nutrition Officer"],[335,"Md. Khurrom Sarkar","Veterinary Surgeon"],[336,"Md. Abdul Ahad","Assistant Commissioner of Taxes"],[337,"Benazir Farzin","Upazila Fisheries Officer"],[338,"Md. Sanjid Shahriar","Assistant Commissioner"],[339,"Sohel Rana","Veterinary Surgeon"],[340,"Ishrat Jahan","Assistant Commissioner"],[341,"Anirban Das","Assistant Superintendent of Police"],[342,"Md. Farhan Fayez","Upazila Fisheries Officer"],[343,"Md. Shanaullah","Poultry Development Officer"],[344,"Kamrun Nahar","Scientific Officer"],[345,"Md. Samiul Hasan","Assistant Commissioner"],[346,"Md. Mamunur Rashid Sakal","Assistant Commissioner & Executive Magistrate"],[347,"Md. Oliul Islam","Poultry Development Officer"],[348,"Md. Zaker Hossain","Veterinary Surgeon"],[349,"Imtiaz Ahmed","Assistant Commissioner"],[401,"Jugol Chandro Roy","Animal Production Officer"],[402,"Farhana Jinat","Agriculture Extension Officer"],[403,"Shah Arif Shaon","Agriculture Extension Officer"],[404,"Md. Junaed Sakib","Agriculture Extension Officer"],[405,"Md. Arif Hasan","Assistant Commissioner"],[406,"Arafat Hossain Mojumder","Assistant Commissioner"],[407,"Lisobi Akter Shanta","Agriculture Extension Officer"],[408,"Md. Alomgir Hossain","Agriculture Extension Officer"],[409,"Md. Alinewas","Agriculture Extension Officer"],[410,"Mohammad Abul Basher","Agriculture Extension Officer"],[411,"Md. Ripon Hossain","Agriculture Extension Officer"],[412,"Muhabbat Sarker Eshan","Assistant Commissioner"],[413,"Mostari Jahan Heme","Assistant Commissioner and Executive Magistrate"],[414,"Shuvro Das","Agriculture Extension Officer"],[415,"Beni Yameen Jonayed","Assistant Commissioner"],[416,"Md.Khairul Islam","Assistant Commissioner"],[417,"Sajib Das","Assistant Commissioner of Police"],[418,"Turab Ahsan","Assistant Commissioner"],[419,"Romana Sharmin Ripa","Agriculture Extension Officer"],[420,"Shakil Mahmud","Agriculture Extension Officer"],[421,"Md. Hasibul Hasan","Agriculture Extension Officer"],[422,"Mohammad Rafaet Hossain","Assistant Commissioner"],[423,"Md. Saiful Islam","Assistant Postmaster General cum Postmaster"],[424,"Shohel Mizan","Assistant Engineer, RHD"],[425,"Md. Aziz Ali","Veterinary Surgeon"],[426,"Md. Mehedi Hasan Mizan","Veterinary Surgeon"],[427,"Sudip Nag","Assistant Engineer"],[428,"Md. Tanjimul Alam","Assistant Engineer (Civil)"],[429,"Afia Maliqa","Assistant Commercial Officer"],[430,"Md. Mahbub Alam","Poultry Development Officer"],[431,"Md. Baki Billah","Poultry Development officer"],[432,"Selim Hossain","Veterinary Surgeon"],[433,"Kausar -A- Noor","Veterinary Surgeon"],[434,"Rajib Biswas","Veterinary Surgeon"],[435,"Md. Rakib Hossain","Assistant Radio Engineer"],[436,"Md. Arifunnabi","Assistant Engineer (Civil)"],[437,"Prosenjit Karmaker","Assistant Commissioner of Taxes"],[438,"Rowshon Sultana","Agriculture Extension Officer"],[439,"Md. Jahid Hasan Naiem","Assistant Commissioner"],[440,"Abid Hasan","Assistant Commissioner"],[441,"Sattajit Paul","Assistant Superintendent of Police"],[442,"Md.Mozammal Haque","Horticulturist"],[443,"Khandokar Fahid Ismum","Assistant Commissioner"],[444,"Md. Abid Al Aziz","Assistant Commissioner"],[445,"Md. Sagor Ali","Assistant Commissioner"],[446,"MD. Zahid Hasan","Zoo Officer"],[447,"Jannatul Fatima Keya","Poultry Development Officer"],[448,"Md. Rahat Raihan","Scientific Officer"],[449,"Md. Abdullah Al Kayes","Assistant Commissioner"]];
+const MORAL=[['self','আমি নিজে','Self'],['family','পরিবার ও বন্ধু','Family & friends'],['employer','নিয়োগকর্তা ও সহকর্মী','Employer & colleagues'],['clients','সেবাগ্রহীতা নাগরিক','Clients: the citizens I serve'],['profession','আমার পেশা ও সার্ভিস','My profession & service'],['local','স্থানীয় সমাজ ও অঞ্চল','Local community & region'],['country','দেশ','Country'],['future','ভবিষ্যৎ প্রজন্ম','Future generations'],['mankind','মানবজাতি ও সমগ্র প্রাণ','Mankind & all life']];
+const CONTEXTS=[
+  ['ভালো বনাম মন্দ','Doing good vs doing harm','সবচেয়ে সহজ পরিস্থিতি: সঠিক পথ স্পষ্ট।','Simplest circumstance: the right path is clear.'],
+  ['ভালো বনাম সর্বোত্তম','Doing good vs doing best','কয়েকটি ভালো বিকল্পের মধ্যে যৌক্তিকভাবে সেরাটি বাছাই।','Choosing the best among several good options.'],
+  ['কিছু ভালো, সঙ্গে কিছু ক্ষতি','Some good with some harm','"জটিল সমস্যা": যেকোনো সিদ্ধান্তে কারো লাভ, কারো ক্ষতি।','"Wicked problems": every option helps some and hurts others.'],
+  ['ক্ষতি বনাম আরও বড় ক্ষতি','Harm vs worse harm','সবচেয়ে জটিল পরিস্থিতি: কম ক্ষতিকর পথটি খুঁজতে হয় (Catch-22)।','Most complex: finding the less harmful path (Catch-22).']
+];
+const DIL={
+  p1:['গ্রামের এক প্রভাবশালী আত্মীয় বললেন, "তুমি তো এখন বড় অফিসার, আমার ছেলের চাকরিটা একটু দেখে দিও।" আপনার শিকড়, পরিবারের প্রতি ভালোবাসা আর নিরপেক্ষতার মূল্যবোধ এখানে মুখোমুখি।','An influential relative from your village says: "You are a big officer now, please look after my son\'s job." Your roots, love for family and the value of impartiality collide here.'],
+  p2:['সহকর্মী সৎভাবে জানালেন, সেবাগ্রহীতাদের সঙ্গে আপনার কথা বলার ভঙ্গি অনেক সময় রূঢ় শোনায়। আপনি নিজেকে বিনয়ী বলেই জানতেন। এই Blind Spot নিয়ে আপনি কী করবেন?','A colleague honestly tells you that your tone with service seekers often sounds harsh. You always thought of yourself as polite. What will you do about this blind spot?'],
+  p3:['প্রথম পোস্টিংয়ের তৃতীয় সপ্তাহ। ঊর্ধ্বতন কর্মকর্তা একটি ক্রয় নথিতে দ্রুত সই করতে বললেন, যেখানে প্রয়োজনীয় যাচাই হয়নি। "সবাই তো এভাবেই করে।" আপনি কী করবেন?','Third week of your first posting. A superior asks you to quickly sign a procurement file that has not been properly checked. "Everyone does it this way." What will you do?']
+};
+const VSUG=[['সততা','Honesty'],['ন্যায়পরায়ণতা','Fairness'],['দেশপ্রেম','Patriotism'],['সহমর্মিতা','Compassion'],['দায়বদ্ধতা','Responsibility'],['শৃঙ্খলা','Discipline'],['স্বচ্ছতা','Transparency'],['পরিশ্রম','Hard work'],['শ্রদ্ধাবোধ','Respect'],['সেবা','Service'],['নিরপেক্ষতা','Neutrality'],['উদ্ভাবন','Innovation'],['বিনয়','Humility'],['আত্মনিয়ন্ত্রণ','Self-control']];
+const MODS=[
+  ['home','সূচনা','Start'],
+  ['m1','নিজেকে আবিষ্কার','Discover Myself'],
+  ['m2','আমার নৈতিক কম্পাস','My Ethical Compass'],
+  ['m3','আমার KSA মূল্যায়ন','My KSA Assessment'],
+  ['m4','আমার সক্ষমতার ঘাটতি','My Competency Gap'],
+  ['m5','AI রিফ্লেকশন কোচ','AI Reflection Coach'],
+  ['m6','আমার KSA প্রয়োগ পরিকল্পনা','My KSA Application Plan'],
+  ['m7','আমার ডিজিটাল পোর্টফোলিও','My Digital Portfolio']
+];
+const SAMPLES=[
+  {comp:['নাগরিক-কেন্দ্রিক যোগাযোগ','Citizen-centric Communication'],dim:'S',gap:['নাগরিকের অভিযোগ মনোযোগ দিয়ে শোনার দক্ষতা বাড়ানো','Improve my skill of listening attentively to citizens\' complaints'],action:['প্রতিদিন অন্তত একজন সেবাগ্রহীতার অভিযোগ মনোযোগ দিয়ে শোনা ও নথিবদ্ধ করা','Listen attentively to and record at least one service seeker\'s complaint every day'],tl:'30',ind:['অভিযোগ শোনার পর যথাযথভাবে নথিবদ্ধ ও অনুসরণ করা','Complaints are properly recorded and followed up after hearing'],ev:['নিজের কাজের Reflection Diary','My work Reflection Diary'],out:['উন্নত নাগরিকসেবা','Better citizen service']},
+  {comp:['নৈতিক সিদ্ধান্ত গ্রহণ','Ethical Decision Making'],dim:'A',gap:['চাপের মধ্যে নৈতিক সিদ্ধান্তে দৃঢ়তা','Firmness in ethical decisions under pressure'],action:['সিদ্ধান্ত নেওয়ার আগে পাঁচটি Ethics Check প্রশ্ন ব্যবহার','Use the five Ethics Check questions before making decisions'],tl:'60',ind:['গুরুত্বপূর্ণ সিদ্ধান্তের ক্ষেত্রে বিধি, নিরপেক্ষতা ও জনস্বার্থ যাচাই','Rules, impartiality and public interest checked for important decisions'],ev:['ব্যক্তিগত Reflection Log','Personal Reflection Log'],out:['নৈতিক সিদ্ধান্ত গ্রহণের অভ্যাস','A habit of ethical decision making']}
+];
+
+/* ---------- state ---------- */
+const PFX='ksa-compass:v1:';
+const blank=()=>({lang:'bn',ssc:{},claims:{K:{},S:{},A:{}},name:'',batch:'',roll:'',desig:'',credo:{believe:'',value:'',never:'',gap:''},moral:{sel:[],text:''},eco:{pull:'',reg:''},dil:{},who:Array(20).fill(''),values:[],strengths:[],weaknesses:[],aspirations:[],
+  johari:{open:'',blind:'',hidden:'',unknown:''},feedback:'',eth:{},echeck:'',ksa:{},rq:{},ai:{accept:'',lang:'en',inclValues:true},
+  plans:[],letter:'',commit:'',updated:''});
+let sid='';
+try{sid=localStorage.getItem(PFX+'lastSid')||''}catch(e){}
+let S=load(sid);
+let view='home',tab='K';
+function key(id){return PFX+'data:'+(id||'default')}
+function load(id){
+  let d=null;try{d=JSON.parse(localStorage.getItem(key(id))||'null')}catch(e){}
+  const b=blank();
+  if(!d)return b;
+  for(const k in b){if(d[k]===undefined)d[k]=b[k]}
+  for(const k in b.johari){if(d.johari[k]===undefined)d.johari[k]=''}
+  for(const k in b.ai){if(d.ai[k]===undefined)d.ai[k]=b.ai[k]}
+  if(!Array.isArray(d.moral.sel))d.moral.sel=[];
+  while(d.who.length<20)d.who.push('');
+  return d;
+}
+let saveT;
+function save(){
+  clearTimeout(saveT);
+  saveT=setTimeout(()=>{
+    S.updated=new Date().toISOString();
+    try{localStorage.setItem(key(sid),JSON.stringify(S));localStorage.setItem(PFX+'lastSid',sid);
+      $('#saved').textContent=L('✓ সংরক্ষিত','✓ Saved')}catch(e){$('#saved').textContent=L('⚠ সংরক্ষণ হয়নি','⚠ Not saved')}
+    updNav();
+  },350);
+}
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const L=(b,e)=>S.lang==='bn'?b:e;
+const BD='০১২৩৪৫৬৭৮৯';
+const N=x=>S.lang==='bn'?String(x).replace(/\d/g,d=>BD[d]):String(x);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nm=c=>S.lang==='bn'?c.bn:c.en;
+const P=(a)=>Array.isArray(a)?L(a[0],a[1]):a;
+function get(path){return path.split('.').reduce((o,k)=>o==null?o:o[k],S)}
+function set(path,v){const ks=path.split('.');let o=S;ks.slice(0,-1).forEach(k=>{if(o[k]==null||typeof o[k]!=='object')o[k]={};o=o[k]});o[ks.at(-1)]=v;save()}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200)}
+function r(id){return S.ksa[id]||{cur:0,tgt:0}}
+function gapOf(id){const x=r(id);return x.cur&&x.tgt?Math.max(0,x.tgt-x.cur):null}
+const filled=a=>a.filter(s=>String(s).trim()).length;
+function inp(path,ph='',tag='input',extra=''){
+  const v=esc(get(path)??'');
+  return tag==='textarea'?`<textarea data-k="${path}" placeholder="${esc(ph)}" ${extra}>${v}</textarea>`:`<input data-k="${path}" value="${v}" placeholder="${esc(ph)}" ${extra}>`;
+}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);toast(L('কপি হয়েছে','Copied'))}
+  catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(L('কপি হয়েছে','Copied'))}catch(_){toast(L('কপি করা যায়নি, হাতে সিলেক্ট করুন','Could not copy, please select manually'))}ta.remove()}
+}
+
+/* ---------- completion ---------- */
+function indicators(){
+  const lists=[S.values,S.strengths,S.weaknesses,S.aspirations].filter(a=>a.length).length;
+  return [
+    [filled(S.who)>=5&&lists>=3,'ব্যক্তিগত Mind Map তৈরি','Personal Mind Map created'],
+    [S.values.length>=3,'ব্যক্তিগত মূল্যবোধ (অন্তত ৩টি) চিহ্নিত','Personal values identified (at least 3)'],
+    [ALL.every(c=>r(c.id).cur),'KSA Self-assessment সম্পন্ন','KSA self-assessment completed'],
+    [S.plans.filter(p=>String(p.action||'').trim()).length>=3,'অন্তত ৩টি KSA Application Action চিহ্নিত','At least 3 KSA application actions identified'],
+    [!!(S.commit.trim()||S.letter.trim()),'ব্যক্তিগত Development Commitment তৈরি','Personal development commitment written']
+  ];
+}
+function modDone(m){
+  const lists=[S.values,S.strengths,S.weaknesses,S.aspirations].filter(a=>a.length).length;
+  switch(m){
+    case 'm1':return filled(S.who)>=5&&lists>=3;
+    case 'm2':return ETH.filter(e=>String(S.eth[e[0]]?.a||'').trim()).length>=3;
+    case 'm3':return ALL.every(c=>r(c.id).cur);
+    case 'm4':return ALL.every(c=>r(c.id).tgt);
+    case 'm5':return !!S.ai.accept.trim();
+    case 'm6':return S.plans.filter(p=>String(p.action||'').trim()).length>=3;
+    case 'm7':return !!(S.commit.trim()||S.letter.trim());
+  }return false;
+}
+
+/* ---------- nav ---------- */
+function updNav(){
+  const ind=indicators(),pct=Math.round(ind.filter(i=>i[0]).length/ind.length*100);
+  $('#nav').innerHTML=MODS.map((m,i)=>`<a href="#${m[0]}" class="${view===m[0]?'on':''} ${i&&modDone(m[0])?'done':''}"><span class="num">${i?(modDone(m[0])?'✓':N(i)):'★'}</span><span>${i?`<small class="muted" style="display:block;font-size:11px;${view===m[0]?'color:#e7c75a':''}">${L('মডিউল','Module')} ${N(i)}</small>`:''}${L(m[1],m[2])}</span></a>`).join('')
+   +`<hr><div class="prog">${L('সেশন সম্পন্নের সূচক','Session completion')}: <b>${N(pct)}%</b><div class="bar"><i style="width:${pct}%"></i></div></div>`
+   +`<hr><a href="#facilitator" class="${view==='facilitator'?'on':''}"><span class="num">⚙</span><span>${L('ফ্যাসিলিটেটর ড্যাশবোর্ড','Facilitator dashboard')}</span></a>`;
+}
+function mhead(i,sub,time,method,output){
+  const m=MODS[i],pl={1:'স্তম্ভ ০১ ও ০২|Pillars 01 & 02',2:'নৈতিক দ্বিধা: সব স্তম্ভের সহায়ক|Ethical dilemmas: supporting every pillar',3:'স্তম্ভ ০১: নিজেকে জানা|Pillar 01: self-discovery',4:'স্তম্ভ ০১ → ০৩|Pillar 01 → 03',5:'স্তম্ভ ০২: AI প্রতিফলনের সঙ্গী|Pillar 02: AI as reflection partner',6:'স্তম্ভ ০৩: রূপান্তর|Pillar 03: transformation',7:'স্তম্ভ ০৩: অঙ্গীকার|Pillar 03: commitment'}[i];
+  return `<div class="mhead"><div class="mbadge">${L('মডিউল','Module')}<b>${N(i)}</b></div><div><h2>${L(m[1],m[2])}</h2><div class="meta">${time?`<span class="pill gold">⏱ ${time}</span>`:''}${pl?`<span class="pill gold">${L(...pl.split('|'))}</span>`:''}${method?`<span class="pill">${method}</span>`:''}${output?`<span class="pill">${L('আউটপুট','Output')}: ${output}</span>`:''}</div><p class="muted" style="margin:0">${sub}</p></div></div>`;
+}
+function navbtns(i){
+  const prev=MODS[i-1],next=MODS[i+1];
+  return `<div class="navbtns noprint">${prev?`<a class="btn ghost" href="#${prev[0]}">← ${L(prev[1],prev[2])}</a>`:'<span></span>'}${next?`<a class="btn" href="#${next[0]}">${L(next[1],next[2])} →</a>`:''}</div>`;
+}
+
+/* ---------- views ---------- */
+const V={};
+const PILLARS=[
+  ['01','Self-discovery through Mind Mapping','নিজের শিকড়, মূল্যবোধ, শক্তি, দুর্বলতা ও স্বপ্ন আবিষ্কার।','Discover my roots, values, strengths, weaknesses and dreams.','m1'],
+  ['02','Self-awareness through Others','অন্যের Feedback থেকে নিজের Blind Spots চেনা।','Recognise my blind spots through others\' feedback.','johari'],
+  ['03','Self-transformation through Commitment','নিজের কাছে চিঠি এবং ভবিষ্যৎ জনসেবক হিসেবে অঙ্গীকার।','A letter to myself and a commitment as a future public servant.','m7']
+];
+const OBJ=[
+  ['Knowledge','Self-awareness, personality, values, bias ও emotional intelligence সম্পর্কে ধারণা লাভ','Understand self-awareness, personality, values, bias and emotional intelligence'],
+  ['Skills','Mind mapping, self-reflection ও ethical decision-making অনুশীলন','Practise mind mapping, self-reflection and ethical decision-making'],
+  ['Attitudes','সততা, সহমর্মিতা, বিনয়, দায়িত্বশীলতা ও আত্মসমালোচনার মানসিকতা তৈরি','Build honesty, empathy, humility, responsibility and self-critique'],
+  ['Application','নিজের জন্য একটি Personal Development Action Plan তৈরি','Create a personal development action plan']
+];
+const CREDO_TXT='I believe in progress. I believe that life is wonderful and full of opportunities. I value good health and physical fitness. I like good food. I enjoy playing tennis, badminton, billiards, table-tennis, and chess. I like doing yoga and exercising in the gym. I love listening to music. I love to dance. I enjoy singing, playing the guitar, the synthesizer, the flute and the harmonica. I enjoy photography, sketching and painting. I enjoy reading. I also like to write. I enjoy working on the computer. I enjoy watching movies. I enjoy driving. I enjoy my children. I enjoy taking classes. I enjoy arguments. I enjoy my work. I love my family. I love my friends and colleagues, my subordinates and trainees. I like to laugh and to smile. I value freedom, initiative, creativity, individuality, excellence and courage. I value peace and harmony. I believe that life in general, and human beings, despite their failings, need to be respected. I value honesty and kindness and respect rules. I do not like tension. I do not like anger. I do not like arrogance. I do not like snobbery and wish that the world was more equal.';
+function credoHtml(){return esc(CREDO_TXT).replace(/(I believe|I value|I do not like|I love|I enjoy|I like)/g,'<b>$1</b>')}
+const SSC=[['stop','Stop','যা বন্ধ করব','অন্যের কথা না শুনে সিদ্ধান্ত দেওয়া'],['start','Start','যা শুরু করব','প্রতিদিন ১৫ মিনিট আত্মপর্যালোচনা'],['cont','Continue','যা চালিয়ে যাব','সময়ানুবর্তিতা'],['ethics','Ethics','নৈতিক অঙ্গীকার','কোনো অবস্থায় অন্যায় সুবিধা গ্রহণ না করা'],['ai','AI','AI ব্যবহারে','গুরুত্বপূর্ণ তথ্য যাচাই ছাড়া ব্যবহার না করা'],['ps','Public Service','জনসেবায়','নাগরিকের অভিযোগ মনোযোগ দিয়ে শোনা']];
+const CLAIM={
+ K:{n:'জ্ঞান (Knowledge)',en:'Knowledge',c:'#1f6fd1',q:'আমি কী জানি ও বুঝি?',
+  v:['চিহ্নিত করা','ব্যাখ্যা করা','বর্ণনা করা','বিশ্লেষণ করা','তুলনা করা','সংজ্ঞা দেওয়া','সারাংশ করা'],
+  a:['স্পষ্টভাবে','যৌক্তিকভাবে','সমালোচনামূলকভাবে','প্রমাণভিত্তিকভাবে'],
+  ph:'Digital Governance-এর মূল ধারণা ও চ্যালেঞ্জ',ex:'আমি Digital Governance-এর মূল ধারণা ও চ্যালেঞ্জ স্পষ্টভাবে ব্যাখ্যা করতে পারি।',app:'শাখার মাসিক সভায় সহকর্মীদের ৫ মিনিটের ব্রিফিং দেব।'},
+ S:{n:'দক্ষতা (Skill)',en:'Skill',c:'#23904d',q:'আমি কী করতে পারি?',
+  v:['প্রদর্শন করা','পরিচালনা করা','তৈরি করা','ব্যবহার করা','অনুশীলন করা','উন্নয়ন করা','সম্পন্ন করা','উপস্থাপন করা','বাস্তবায়ন করা'],
+  a:['দক্ষতার সঙ্গে','নির্ভুলভাবে','স্বাধীনভাবে','সময়মতো'],
+  ph:'AI Tool ব্যবহার করে Policy Brief',ex:'আমি AI Tool ব্যবহার করে Policy Brief তৈরি করতে পারি।',app:'আগামী মাসে একটি নীতি-প্রস্তাবের প্রথম খসড়া AI দিয়ে করে যাচাই করব।'},
+ A:{n:'মনোভাব (Attitude)',en:'Attitude',c:'#e07a12',q:'আমি কী মূল্য দিই ও কীভাবে আচরণ করি?',
+  v:['গ্রহণ করা','সমর্থন করা','সহযোগিতা করা','অঙ্গীকার করা','নেতৃত্ব দেওয়া','মূল্যায়ন করা','ধারণ করা'],
+  a:['সক্রিয়ভাবে','আন্তরিকভাবে','ধারাবাহিকভাবে','স্বেচ্ছায়'],
+  ph:'নাগরিককেন্দ্রিক ডিজিটাল সেবাকে',ex:'আমি সক্রিয়ভাবে নাগরিককেন্দ্রিক ডিজিটাল সেবাকে সমর্থন করি।',app:'আমার দপ্তরের একটি সেবায় নাগরিক মতামত সংগ্রহ চালু করব।'}
+};
+function claimVerb(d,v){return d==='A'?v.replace(/করা$/,'করি').replace(/দেওয়া$/,'দিই'):v.replace(/করা$/,'করতে পারি').replace(/দেওয়া$/,'দিতে পারি')}
+function claimText(d){const c=(S.claims||{})[d]||{};if(!c.subj&&!c.verb)return '';return ['আমি',c.adv||'',String(c.subj||'…').trim(),c.verb?claimVerb(d,c.verb):'…'].filter(Boolean).join(' ')+'।'}
+const QUOTES={
+  finest:['"The finest civil servants think conceptually, act procedurally, and lead affectively."','MCLT','"শ্রেষ্ঠ সরকারি কর্মকর্তারা ধারণাগতভাবে ভাবেন, প্রক্রিয়া মেনে কাজ করেন এবং অনুভূতি ও মূল্যবোধ দিয়ে নেতৃত্ব দেন।"'],
+  quality:['"The quality of public service begins with the quality of the person behind it."','KNOW THYSELF','"জনসেবার মান শুরু হয় তার পেছনের মানুষটির মান থেকে।"'],
+  lincoln:['"When I do good, I feel good; when I do bad, I feel bad, and that is my religion."','Abraham Lincoln','"আমি ভালো কাজ করলে ভালো বোধ করি, মন্দ কাজ করলে খারাপ বোধ করি। এটাই আমার ধর্ম।"'],
+  zaleznik:['"Conscience is a fragile thing… it needs support from institutions."','Abraham Zaleznik','"বিবেক এক ভঙ্গুর জিনিস… একে টিকিয়ে রাখতে প্রতিষ্ঠানের সমর্থন দরকার।"'],
+  eisenhower:['"A people that values its privileges above its principles soon loses both."','Dwight D. Eisenhower','"যে জাতি নীতির চেয়ে সুযোগ-সুবিধাকে বেশি মূল্য দেয়, সে শিগগিরই দুটোই হারায়।"']
+};
+function quote(k){const q=QUOTES[k];return `<figure class="quote"><blockquote>${q[0]}</blockquote>${S.lang==='bn'?`<p class="qbn">${q[2]}</p>`:''}<figcaption>— ${q[1]}</figcaption></figure>`}
+function dilemma(k,title){
+  return `<section class="card block dil"><div class="row" style="justify-content:space-between"><h3 style="margin:0">⚖ ${title}</h3><span class="pill gold">${L('নৈতিক দ্বিধা','Ethical dilemma')}</span></div>
+  <div class="scn">${L(DIL[k][0],DIL[k][1])}</div>
+  <p class="small muted" style="margin:8px 0 0"><b>Ethics Check:</b> ${L('আইনসম্মত? · গর্বিত হব? · পত্রিকায় ছাপা হলে / পরিবার জানলে? · ভারসাম্যপূর্ণ ও জনস্বার্থে?','Legal? · Proud? · Newspaper / family test? · Balanced and in the public interest?')}</p>
+  <label>${L('আমি কী করব এবং কেন','What I would do and why')}</label>${inp(`dil.${k}`,'','textarea')}</section>`;
+}
+V.home=()=>`
+<div class="hero">
+  <svg class="cmp" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="50" r="36" fill="none" stroke="#fff" stroke-width="1"/><path d="M50 6 L58 50 L50 94 L42 50Z" fill="#fff"/><path d="M6 50 L50 44 L94 50 L50 56Z" fill="#fff" opacity=".6"/></svg>
+  <div class="pill gold" style="margin-bottom:8px">Experiential Learning Session · Self-Transformation Journey</div>
+  <h1>KNOW THYSELF</h1>
+  <div class="tag big">${L('নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও','Know yourself, build yourself, transform the state')}</div>
+  <div class="tag" style="color:#fff;opacity:.8;font-size:16px">Discover Yourself. Define Your Values. Design Your Growth.</div>
+  <p class="q">${L('আমি কে? আমার মধ্যে কী কী সক্ষমতা আছে? একজন নৈতিক ও দক্ষ সরকারি কর্মকর্তা হতে আমাকে কী শিখতে হবে, কী দক্ষতা অর্জন করতে হবে এবং কী ধরনের আচরণ গড়ে তুলতে হবে?','Who am I? What capabilities do I have? What must I learn, which skills must I build, and what behaviour must I develop to become an ethical and effective civil servant?')}</p>
+  <div class="qs pillars">
+    ${PILLARS.map(p=>`<a href="#${p[4]}"><span class="pn">${p[0]}</span><b>${p[1]}</b>${L(p[2],p[3])}</a>`).join('')}
+  </div>
+  <p class="small" style="margin:12px 0 0;opacity:.9">⚖ ${L('নৈতিক দ্বিধা (Ethical Dilemma) প্রতিটি স্তম্ভের গুরুত্বপূর্ণ সহায়ক উপাদান। প্রতিটি ধাপে একটি বাস্তব দ্বিধা আপনাকে ভাবাবে।','Ethical dilemmas support every pillar: at each stage a real-life dilemma will make you think.')}</p>
+  <div class="qs" style="margin-top:14px">
+    <div><b>${L('প্রশ্ন ১: আমি কে?','Q1: Who am I?')}</b>${L('আমার পরিচয়, মূল্যবোধ, শক্তি, দুর্বলতা ও বিশ্বাস','My identity, values, strengths, weaknesses and beliefs')}</div>
+    <div><b>${L('প্রশ্ন ২: আমাকে কী হতে হবে?','Q2: Who should I become?')}</b>${L('দক্ষ, নৈতিক ও জনবান্ধব কর্মকর্তা হতে প্রয়োজনীয় KSA','The KSA needed to be a competent, ethical, citizen-friendly officer')}</div>
+    <div><b>${L('প্রশ্ন ৩: আমি কীভাবে বদলাব?','Q3: How will I transform?')}</b>${L('আমার KSA Application Plan ও কর্মক্ষেত্রে প্রয়োগ','My KSA application plan and how I apply it at work')}</div>
+  </div>
+  <div class="row" style="margin-top:22px"><a class="btn gold" href="#m1">${L('শুরু করুন →','Start →')}</a><span style="opacity:.85;font-size:14px">${L('কোনো লগইন বা ইনস্টল লাগবে না। আপনার সব তথ্য শুধু এই ল্যাপটপের ব্রাউজারেই থাকবে।','No login or install. Everything you write stays only in this laptop\'s browser.')}</span></div>
+</div>
+
+${quote('quality')}
+<section class="block card">
+  <div class="row" style="justify-content:space-between"><h3 style="margin:0">${L('সেশনের উদ্দেশ্য: দুই ঘণ্টা শেষে অংশগ্রহণকারীরা যেন...','Session objectives: by the end of two hours participants will...')}</h3><a class="btn sm ghost" href="#slides">▶ ${L('স্লাইড শো','Slide show')}</a></div>
+  <div class="obj">${OBJ.map(o=>`<div><b>${o[0]}</b><span>${L(o[1],o[2])}</span></div>`).join('')}</div>
+</section>
+${quote('lincoln')}
+<section class="block card">
+  <h3>${L('আমার পরিচিতি','About me')}</h3>
+  <label for="pick">${L('তালিকা থেকে নিজের রোল বা নাম বাছাই করুন','Pick your roll number or name from the list')}</label>
+  <input id="pick" list="plist" placeholder="${L('রোল বা নাম লিখুন, যেমন 301','Type your roll or name, e.g. 301')}" autocomplete="off">
+  <datalist id="plist">${PARTS.map(p=>`<option value="${p[0]} · ${esc(p[1])}">${esc(p[2])}</option>`).join('')}</datalist>
+  <p class="small muted" style="margin:6px 0 0">${L('বাছাই করলে নাম, রোল ও পদবি পোর্টফোলিওতে বসে যাবে এবং আপনার রোল দিয়ে একটি আলাদা Session ID তৈরি হবে। তালিকায় না থাকলে নিচে নিজে লিখুন।','Picking fills your name, roll and designation on the portfolio and creates a separate session ID from your roll. If you are not listed, type below.')}</p>
+  <div class="grid3" style="margin-top:6px"><div><label>${L('নাম','Name')}</label>${inp('name',L('আপনার নাম','Your name'))}</div>
+  <div><label>${L('রোল','Roll')}</label>${inp('roll','')}</div>
+  <div><label>${L('পদবি','Designation')}</label>${inp('desig','')}</div></div>
+  <label>${L('ব্যাচ / কোর্স','Batch / course')}</label>${inp('batch',L(BATCH[0],BATCH[1]))}
+</section>
+
+<section class="block">
+  <h3>${L('৫ ধাপের Competency Development যাত্রা','The 5-step competency development journey')}</h3>
+  <div class="steps">${[['Discover','নিজেকে জানা','Know yourself','Self-awareness'],['Assess','KSA মূল্যায়ন','Assess KSA','KSA Profile'],['Identify','Gap চিহ্নিত','Identify gaps','Development Needs'],['Apply','কর্মক্ষেত্রে প্রয়োগ','Apply at work','KSA Application Plan'],['Transform','আচরণ ও কর্মদক্ষতার পরিবর্তন','Change behaviour & performance','Evidence of Change']].map((s,i)=>`<div class="step"><span class="muted small">${L('ধাপ','Step')} ${N(i+1)}</span><b>${s[0]}</b>${L(s[1],s[2])}<div class="small muted">→ ${s[3]}</div></div>`).join('')}</div>
+</section>
+
+<section class="block card">
+  <h3>${L('আজকের সেশন (১২০ মিনিট)','Today\'s session (120 minutes)')}</h3>
+  <p class="small muted" style="margin-top:-4px">${L('প্রথম ৩০ মিনিট স্লাইড প্রেজেন্টেশন, তারপর ৯০ মিনিট প্রত্যেকে অ্যাপে নিজের কাজ করবেন। প্রতিটি স্লাইডের কোণে লেখা আছে অ্যাপের কোথায় সেটি পূরণ করতে হবে।','First 30 minutes: slide presentation. Then 90 minutes: everyone works in the app. Each slide shows where in the app it is filled in.')}</p>
+  <div class="scroll"><table class="agenda stack"><thead><tr><th>${L('সময়','Time')}</th><th>${L('কার্যক্রম','Activity')}</th><th>${L('পদ্ধতি','Method')}</th><th>${L('আউটপুট','Output')}</th></tr></thead><tbody>
+  ${[[30,'▶ Know Thyself: Presentation (20 slides)','Interactive presentation','K-S-A, Self-awareness, Ethics','slides'],[25,'Who Am I? · Self-Discovery Map · Johari Window','20 Statements, Mind Mapping, Peer Feedback','Identity, Values, Blind Spots','m1'],[15,'What I Value and Believe In','Ethical Reflection','Personal Ethical Compass','m2'],[15,'My KSA Discovery & Gap','Digital Self-assessment','KSA Profile & Gaps','m3'],[10,'AI as a Reflection Partner','AI Reflection Prompts','Self-awareness','m5'],[15,'My KSA Claims & Application Plan','Individual Digital Exercise','KSA Claims, 30-60-90 Plan','m6'],[10,'Reflection & Commitment','Letter to Future Self, PDF','Personal Commitment, Portfolio','m7']].map(a=>`<tr><td>${N(a[0])} ${L('মিনিট','min')}</td><td><a href="#${a[4]}">${a[1]}</a></td><td>${a[2]}</td><td>${a[3]}</td></tr>`).join('')}
+  </tbody></table></div>
+  <p class="small muted" style="margin-top:10px">${L('তত্ত্ব কম, অনুশীলন বেশি: প্রতিটি কার্যক্রমে আপনি নিজে কাজ করবেন।','Little theory, lots of practice: you do the work in every activity.')}</p>
+</section>
+<div class="note purple"><b>${L('গোপনীয়তা','Privacy')}:</b> ${L('এই অ্যাপ কোনো সার্ভারে তথ্য পাঠায় না। আপনার Reflection, দুর্বলতা বা নৈতিক মূল্যায়ন কেউ দেখতে পারবে না। শেয়ার করা ল্যাপটপ হলে কাজ শেষে পোর্টফোলিও পাতা থেকে PDF নিয়ে "আমার তথ্য মুছুন" চাপুন।','This app sends nothing to any server. Nobody else can see your reflections, weaknesses or ethical assessment. On a shared laptop, save your PDF from the portfolio page and press "Erase my data" when you finish.')} ${L('🎤 ভয়েস টাইপিং ব্যবহার করলে কথাকে লেখায় রূপান্তরের জন্য ব্রাউজার (Chrome/Edge) নিজের সেবায় অডিও পাঠায়; সংবেদনশীল কথা হাতে টাইপ করাই ভালো।','🎤 If you use voice typing, the browser (Chrome/Edge) sends the audio to its own service to convert it to text; for sensitive points, typing by hand is safer.')}</div>`;
+
+function chipList(field,ph,sugg){
+  return `<div class="chips">${S[field].map((v,i)=>`<span class="chip">${esc(v)}<button data-del="${field}" data-i="${i}" aria-label="${L('মুছুন','Remove')}">×</button></span>`).join('')||`<span class="muted small">${L('এখনো কিছু যোগ করা হয়নি','Nothing added yet')}</span>`}</div>
+  <div class="addrow"><input id="add-${field}" data-add="${field}" placeholder="${esc(ph)}"><button class="btn sm" data-addbtn="${field}">+ ${L('যোগ','Add')}</button></div>
+  ${sugg?`<div class="sugg" style="margin-top:8px">${sugg.filter(s=>!S[field].includes(P(s))).map(s=>`<button data-sug="${field}" data-v="${esc(P(s))}">+ ${esc(P(s))}</button>`).join('')}</div>`:''}`;
+}
+V.m1=()=>`
+${mhead(1,L('নিজের সম্পর্কে লিখুন। ভালো বা খারাপ উত্তর বলে কিছু নেই; সৎভাবে লিখুন।','Write about yourself. There are no right or wrong answers; be honest.'),L('২৫ মিনিট','25 min'),'20 Statements · Mind Mapping · Johari Window',L('Personal Identity ও Mind Map','Personal identity & mind map'))}
+<section class="card block">
+  <h3>${L('ক. আমি কে? (২০টি বাক্য · ৫ মিনিট)','A. Who am I? (20 statements · 5 min)')}</h3>
+  <p class="muted">${L('"আমি..." দিয়ে শুরু করে দ্রুত লিখুন। যেমন: আমি একজন শিক্ষার্থী; আমি মায়ের সন্তান; আমি কৌতূহলী; আমি সময়ের ব্যাপারে খুঁতখুঁতে।','Write quickly, starting with "I am...". e.g. I am a learner; I am my mother\'s child; I am curious; I am particular about time.')}</p>
+  <div class="who">${S.who.map((v,i)=>`<div><span>${N(i+1)}.</span>${inp('who.'+i,L('আমি ...','I am ...'))}</div>`).join('')}</div>
+  <p class="small muted" style="margin-top:8px">${L('লেখা হয়েছে','Written')}: ${N(filled(S.who))}/${N(20)}</p>
+</section>
+<section class="block">
+  <h3>${L('খ. আমার আত্ম-আবিষ্কার মানচিত্র (১০ মিনিট)','B. My self-discovery map (10 min)')}</h3>
+  <div class="grid2">
+    <div class="card"><h4>${L('আমার মূল মূল্যবোধ','My core values')}</h4>${chipList('values',L('একটি মূল্যবোধ লিখে Enter চাপুন','Type a value and press Enter'),VSUG)}</div>
+    <div class="card"><h4>${L('আমার শক্তি','My strengths')}</h4>${chipList('strengths',L('যেমন: ধৈর্য, লেখার দক্ষতা','e.g. patience, writing'))}</div>
+    <div class="card"><h4>${L('আমার দুর্বলতা / উন্নয়নের জায়গা','My weaknesses / areas to grow')}</h4>${chipList('weaknesses',L('যেমন: জনসমক্ষে কথা বলায় জড়তা','e.g. hesitant in public speaking'))}</div>
+    <div class="card"><h4>${L('আমার আকাঙ্ক্ষা','My aspirations')}</h4>${chipList('aspirations',L('যেমন: নাগরিকবান্ধব একজন কর্মকর্তা হওয়া','e.g. to be a citizen-friendly officer'))}</div>
+  </div>
+  <div class="card block"><div class="row" style="justify-content:space-between"><h4 style="margin:0">${L('আমার Visual Mind Map','My visual mind map')}</h4><span class="pill gold">✎ ${L('যেকোনো শাখা বা মাঝের বৃত্তে ক্লিক করে সরাসরি লিখুন','Click any branch or the centre to write directly')}</span></div>
+  <p class="small muted" style="margin:6px 0 0">${L('ওপরের ঘরগুলোতে লিখলেও ম্যাপ নিজে থেকে হালনাগাদ হয়।','Writing in the boxes above also updates the map automatically.')}</p>
+  <div id="mmBox">${mindmap()}</div></div>
+</section>
+${dilemma('p1',L('স্তম্ভ ০১-এর দ্বিধা: শিকড় বনাম নিরপেক্ষতা','Pillar 01 dilemma: roots vs impartiality'))}
+<section class="card block" id="johari">
+  <span class="pill gold">${L('স্তম্ভ ০২','Pillar 02')} · Self-awareness through Others</span>
+  <h3 style="margin-top:8px">${L('গ. অন্যরা আমাকে কীভাবে দেখে? Johari Window (১০ মিনিট)','C. How others see me: Johari Window (10 min)')}</h3>
+  <p class="muted">${L('পাশের সহকর্মীর সঙ্গে জোড়া বাঁধুন। একে অপরকে ২–৩টি সৎ ও সম্মানজনক পর্যবেক্ষণ দিন। তারপর নিচের চারটি ঘর পূরণ করুন। এটি আপনার নিজের ডিভাইসেই থাকবে।','Pair up with a colleague. Give each other 2–3 honest, respectful observations. Then fill in the four panes below. They stay on your own device.')}</p>
+  <div class="johari">
+    <div><h4>${L('উন্মুক্ত (Open)','Open')}</h4><p class="small muted">${L('আমি জানি, অন্যরাও জানে','Known to me and to others')}</p>${inp('johari.open','','textarea')}</div>
+    <div><h4>${L('অন্ধ (Blind Spot)','Blind spot')}</h4><p class="small muted">${L('অন্যরা দেখে, আমি খেয়াল করিনি','Others see it, I had not noticed')}</p>${inp('johari.blind','','textarea')}</div>
+    <div><h4>${L('গোপন (Hidden)','Hidden')}</h4><p class="small muted">${L('আমি জানি, অন্যরা জানে না','Known to me, not to others')}</p>${inp('johari.hidden','','textarea')}</div>
+    <div><h4>${L('অজানা (Unknown)','Unknown')}</h4><p class="small muted">${L('যা এখনো আবিষ্কার বাকি','Still to be discovered')}</p>${inp('johari.unknown','','textarea')}</div>
+  </div>
+  <label>${L('সহকর্মীর ফিডব্যাক থেকে আমার প্রধান শিক্ষা','My main learning from peer feedback')}</label>${inp('feedback','','textarea')}
+</section>
+${dilemma('p2',L('স্তম্ভ ০২-এর দ্বিধা: অপ্রত্যাশিত ফিডব্যাক','Pillar 02 dilemma: unexpected feedback'))}
+${navbtns(1)}`;
+
+function trunc(s,n){s=String(s);return s.length>n?s.slice(0,n-1)+'…':s}
+function mindmap(){
+  const W=1000,H=640,cx=500,cy=320;
+  const br=[
+    ['who',L('আমি কে?','Who am I?'),S.who.filter(s=>s.trim()),'#4a1d7a',330,110,-1],
+    ['values',L('মূল্যবোধ','Values'),S.values,'#c9a227',330,320,-1],
+    ['strengths',L('শক্তি','Strengths'),S.strengths,'#2e7d4f',330,530,-1],
+    ['aspirations',L('আকাঙ্ক্ষা','Aspirations'),S.aspirations,'#6a2fa6',670,170,1],
+    ['weaknesses',L('উন্নয়নের জায়গা','Areas to grow'),S.weaknesses,'#b3541e',670,470,1]
+  ];
+  let s=`<svg class="mm" viewBox="0 0 ${W} ${H}" role="img" aria-label="Mind map"><rect width="${W}" height="${H}" fill="#fff"/>`;
+  for(const [fld,lab,items,col,x,y,dir] of br){
+    s+=`<g data-mm="${fld}" class="mmg" role="button" tabindex="0" aria-label="${esc(lab)}: ${L('লিখুন','edit')}">`;
+    s+=`<path d="M${cx} ${cy} C ${(cx+x)/2} ${cy}, ${(cx+x)/2} ${y}, ${x} ${y}" stroke="${col}" stroke-width="5" fill="none" opacity=".75"/>`;
+    const list=items.slice(0,5),n=list.length,lx=x+dir*95;
+    list.forEach((t,i)=>{
+      const ly=y+(i-(n-1)/2)*38;
+      s+=`<path d="M${x+dir*70} ${y} C ${x+dir*85} ${y}, ${x+dir*80} ${ly}, ${lx} ${ly}" stroke="${col}" stroke-width="2" fill="none" opacity=".6"/>`;
+      s+=`<circle cx="${lx}" cy="${ly}" r="4" fill="${col}"/>`;
+      s+=`<text x="${lx+dir*10}" y="${ly+5}" font-size="16" fill="#1f1430" text-anchor="${dir>0?'start':'end'}">${esc(trunc(t,24))}</text>`;
+    });
+    if(items.length>5)s+=`<text x="${lx+dir*10}" y="${y+(n/2)*38+18}" font-size="13" fill="#6b5f7d" text-anchor="${dir>0?'start':'end'}">+${N(items.length-5)} ${L('আরও','more')}</text>`;
+    if(!n)s+=`<text x="${lx+dir*10}" y="${y+5}" font-size="14" fill="#9b8fae" text-anchor="${dir>0?'start':'end'}">${L('…ক্লিক করে লিখুন','…click to add')}</text>`;
+    s+=`<rect x="${x-72}" y="${y-22}" width="144" height="44" rx="22" fill="${col}"/><text x="${x}" y="${y+6}" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">${esc(lab)}</text>`;
+    s+=`<circle cx="${x+dir*-72}" cy="${y-20}" r="13" fill="#fff" stroke="${col}" stroke-width="2.5"/><text x="${x+dir*-72}" y="${y-14}" font-size="18" font-weight="800" fill="${col}" text-anchor="middle">+</text>`;
+    s+=`<rect x="${dir>0?x-75:x-290}" y="${y-110}" width="365" height="220" fill="transparent"/></g>`;
+  }
+  s+=`<g data-mm="name" class="mmg" role="button" tabindex="0" aria-label="${L('নাম লিখুন','Edit name')}">`;
+  const nmTxt=S.name.trim()?trunc(S.name.trim(),16):L('আমি','Me');
+  s+=`<circle cx="${cx}" cy="${cy}" r="70" fill="#4a1d7a" stroke="#c9a227" stroke-width="6"/><text x="${cx}" y="${cy-4}" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">${esc(nmTxt)}</text><text x="${cx}" y="${cy+22}" font-size="13" fill="#e7c75a" text-anchor="middle">KNOW THYSELF</text></g></svg>`;
+  return s;
+}
+
+V.m2=()=>`
+${mhead(2,L('আমি কী মূল্য দিই ও বিশ্বাস করি, কার প্রতি আমার দায়, আর কোন টান আমাকে পরীক্ষায় ফেলে: এসব নিজের ভাষায় লিখুন। এখানে কোনো স্কোর বা বিচার নেই।','Write, in your own words, what you value and believe in, whom you owe obligations to, and which pulls test you. There is no score or judgement here.'),L('১৫ মিনিট','15 min'),'Ethical Reflection','Personal Ethical Compass')}
+${quote('lincoln')}
+<section class="card block">
+  <h3>${L('ক. What I Value and Believe In: আমি যা মূল্য দিই ও বিশ্বাস করি','A. What I value and believe in')}</h3>
+  <p class="muted small">${L('নিজের একটি ছোট "বিশ্বাসের ঘোষণা" লিখুন। নিচের সূচনাবাক্যগুলো সাহায্য করবে।','Write your own short credo. The sentence starters below will help.')}</p>
+  <details class="credo"><summary>${L('একটি উদাহরণ পড়ুন: একজন জ্যেষ্ঠ কর্মকর্তার "What I Value and Believe In"','Read an example: a senior officer\'s "What I Value and Believe In"')}</summary>
+  <p class="credotxt">${credoHtml()}</p><p class="small muted">${L('লক্ষ করুন: তিনি শুধু নীতির কথা বলেননি; শখ, পরিবার, ভালো লাগা ও অপছন্দ সব মিলিয়ে নিজের পূর্ণ পরিচয় তুলে ধরেছেন। আপনিও সেভাবে লিখুন।','Notice: he writes not only about principles but about hobbies, family, likes and dislikes, a whole person. Write yours the same way.')}</p></details>
+  <div class="grid2">
+   <div><label>${L('আমি বিশ্বাস করি...','I believe in...')}</label>${inp('credo.believe',L('যেমন: আমি বিশ্বাস করি প্রতিটি নাগরিক সম্মানের যোগ্য...','e.g. I believe every citizen deserves respect...'),'textarea')}</div>
+   <div><label>${L('আমি মূল্য দিই...','I value...')}</label>${inp('credo.value',L('যেমন: আমি সততা, পরিবার ও পরিশ্রমকে মূল্য দিই...','e.g. I value honesty, family and hard work...'),'textarea')}</div>
+   <div><label>${L('যত চাপই আসুক, আমি কখনো...','Whatever the pressure, I will never...')}</label>${inp('credo.never',L('যেমন: ...ঘুষ নেব না বা নিয়মের বাইরে সুবিধা দেব না।','e.g. ...take a bribe or grant a favour outside the rules.'),'textarea')}</div>
+   <div><label>${L('অন্যের মধ্যে যা চাই বনাম নিজের জন্য যা চাই: ফারাক কোথায়?','What I value in others vs what I want for myself: where is the gap?')}</label>${inp('credo.gap',L('যেমন: অন্যের কাছে সততা চাই, কিন্তু নিজের জন্য দ্রুত ক্ষমতা ও সম্পদ চাই কি?','e.g. I expect honesty from others, but do I want quick power and wealth for myself?'),'textarea')}</div>
+  </div>
+  <p class="small muted">${L('যা আমরা বলি (Espoused) আর যা আমরা করি (In use), এর ফারাক থেকেই দ্বিচারিতার শুরু। এই ফারাক চেনাই আত্ম-জ্ঞান।','Hypocrisy begins in the gap between what we say (espoused) and what we do (in use). Seeing that gap is self-knowledge.')}</p>
+</section>
+<h3 style="margin-top:24px">${L('খ. পাঁচটি নীতি ও বাস্তব দ্বিধা','B. Five principles and real dilemmas')}</h3>
+${ETH.map((e,i)=>`<section class="card block eth"><h3>${N(i+1)}. ${L(e[1],e[2])}${S.lang==='bn'?` <span class="muted small">(${e[2]})</span>`:''}</h3>
+<div class="scn">${L(e[3],e[4])}</div>
+<label>${L('আমি যা করব এবং কেন','What I would do and why')}</label>${inp(`eth.${e[0]}.a`,'','textarea')}
+<label>${L('আমার নীতিবাক্য (এক লাইনে)','My guiding principle (one line)')}</label>${inp(`eth.${e[0]}.p`,L('যেমন: নিয়মের বাইরে কোনো সুবিধা নয়, বিনয়ের সঙ্গে না বলব।','e.g. No favour outside the rules; I will say no politely.'))}
+</section>`).join('')}
+<section class="card block"><h3>${L('গ. নৈতিক পছন্দের প্রেক্ষাপট','C. Contexts of ethical choice')}</h3>
+<p class="muted small">${L('প্রশাসনিক সিদ্ধান্তে নৈতিক পছন্দ সহজ থেকে জটিল হতে পারে। ওপরের দ্বিধাগুলো কোন ধাপের?','Ethical choices in administration range from simple to complex. Where do the dilemmas above sit?')}</p>
+<div class="ladder">${CONTEXTS.map((c,i)=>`<div style="--w:${55+i*15}%"><b>${N(i+1)}. ${L(c[0],c[1])}</b><span>${L(c[2],c[3])}</span></div>`).join('')}</div></section>
+<section class="block grid2">
+ <div class="card"><h3>${L('ঘ. আমার নৈতিক সম্প্রদায় (Moral Communities)','D. My moral communities')}</h3>
+ <p class="muted small">${L('আমার দায় শুধু নিজের প্রতি নয়; বৃত্তগুলো বড় হতে হতে দেশ, ভবিষ্যৎ প্রজন্ম ও সমগ্র প্রাণ পর্যন্ত যায়। দুর্নীতির চাপ সাধারণত আসে ভেতরের বৃত্ত (পরিবার, বন্ধু, ঊর্ধ্বতন) থেকে। যে বৃত্তগুলোর দায় নিয়ে আপনার মনে টানাপোড়েন হয়, সেগুলোতে ক্লিক করুন।','My obligations reach beyond myself, out to the country, future generations and all life. Pressure towards corruption usually comes from the inner circles (family, friends, superiors). Click the circles whose obligations pull at you.')}</p>
+ <div id="moralBox">${moralSvg()}</div>
+ <div class="sugg" style="margin-top:8px">${MORAL.map(m=>`<button data-moral="${m[0]}" class="${S.moral.sel.includes(m[0])?'on':''}" aria-pressed="${S.moral.sel.includes(m[0])}">${L(m[1],m[2])}</button>`).join('')}</div>
+ <label>${L('পরিবার বা বন্ধুর প্রতি আনুগত্য যখন নাগরিক ও দেশের প্রতি দায়ের সঙ্গে সংঘাতে যায়, আমি তখন...','When loyalty to family or friends conflicts with my duty to citizens and country, I will...')}</label>${inp('moral.text','','textarea')}</div>
+ <div class="card"><h3>${L('ঙ. নৈতিকতার বাস্তুতন্ত্র (The Ecology of Ethics)','E. The ecology of ethics')}</h3>
+ <div class="eco">${ECO.map(r=>`<div class="ecorow"><b>${L(r[0],r[1])}</b><div>${r[2].map(x=>`<span>${L(x[0],x[1])}</span>`).join('')}</div></div>`).join('<div class="ecoarr">▼</div>')}</div>
+ <label>${L('আমার ভেতরের কোন টান (যেমন: ক্ষমতা বনাম কর্তব্য, লোভ বনাম বিবেক) আমাকে সবচেয়ে বেশি পরীক্ষায় ফেলে?','Which inner pull (e.g. power vs duty, desire vs conscience) tests me most?')}</label>${inp('eco.pull','','textarea')}
+ <label>${L('কোন নিয়ন্ত্রক (বিবেক, ধর্ম, সামাজিক রীতি, আইন ও প্রতিষ্ঠান) আমাকে সঠিক পথে রাখবে?','Which regulators (conscience, religion, customs, law and institutions) will keep me on track?')}</label>${inp('eco.reg','','textarea')}
+ ${quote('zaleznik')}</div>
+</section>
+<section class="block grid2">
+  <div class="card"><h3>${L('আমার ব্যক্তিগত নৈতিক কম্পাস','My personal ethical compass')}</h3><div id="compassBox">${compass()}</div></div>
+  <div class="card"><h3>${L('Ethics Check প্রশ্ন','The Ethics Check questions')}</h3>
+  <p class="muted small">${L('যেকোনো গুরুত্বপূর্ণ সিদ্ধান্তের আগে নিজেকে জিজ্ঞেস করুন:','Ask yourself before any important decision:')}</p>
+  <ol class="echeck">${ECHECK.map(q=>`<li>${L(q[0],q[1])}</li>`).join('')}</ol>
+  <label>${L('আমি এগুলো কখন ও কীভাবে ব্যবহার করব?','When and how will I use these?')}</label>${inp('echeck','','textarea')}</div>
+</section>
+${quote('eisenhower')}
+${navbtns(2)}`;
+const ECO=[
+  ['মানব প্রকৃতি: ভেতরের টানাপোড়েন','Human nature: inner tensions',[['ভালো ↔ মন্দ','Good ↔ Evil'],['স্বার্থপর ↔ পরোপকারী','Selfish ↔ Altruistic'],['আবেগ ↔ যুক্তি','Passions ↔ Rationality'],['ক্ষমতা ↔ কর্তব্য','Power ↔ Duty'],['লোভ ↔ বিবেক','Desire ↔ Conscience']]],
+  ['নিয়ন্ত্রক','Regulators',[['বিবেক','Conscience'],['ধর্ম','Religion'],['সামাজিক রীতি ও ট্যাবু','Customs & taboos'],['আইন ও রাষ্ট্র','Law & the state']]],
+  ['ব্যক্তিগত আচরণের মূল্যবোধ','Values of individual conduct',[['সততা','Integrity'],['সাহস','Courage'],['সহমর্মিতা','Compassion'],['উৎকর্ষ','Excellence'],['উদ্যোগ','Initiative'],['সহনশীলতা','Tolerance']]],
+  ['জননীতির মূল্যবোধ','Values of public policy',[['স্বাধীনতা','Liberty'],['সাম্য','Equality'],['ন্যায়বিচার','Justice'],['ন্যায্যতা','Fairness'],['শান্তি','Peace'],['জনকল্যাণ','Happiness & welfare']]]
+];
+function moralSvg(){
+  const n=MORAL.length,W=440,c=W/2,step=24;
+  let s=`<svg viewBox="0 0 ${W} ${W}" class="compass" role="img" aria-label="Moral communities">`;
+  for(let i=n-1;i>=0;i--){const m=MORAL[i],r=34+i*step,on=S.moral.sel.includes(m[0]);
+    s+=`<circle cx="${c}" cy="${c}" r="${r}" fill="${on?'#fbf4dc':i%2?'#faf7fd':'#f2ecfa'}" stroke="${on?'#c9a227':'#cbbbe0'}" stroke-width="${on?3:1}" data-moral="${m[0]}" style="cursor:pointer"/>`}
+  for(let i=1;i<n;i++){const m=MORAL[i],r=34+i*step;s+=`<text x="${c}" y="${c-r+16}" text-anchor="middle" font-size="12" font-weight="600" fill="#4a1d7a" pointer-events="none">${esc(L(m[1],m[2]))}</text>`}
+  s+=`<text x="${c}" y="${c+5}" text-anchor="middle" font-size="15" font-weight="800" fill="#4a1d7a" pointer-events="none">${L('আমি','Self')}</text></svg>`;
+  return s;
+}
+
+function compass(){
+  const pts=ETH.map((e,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;return [Math.cos(a),Math.sin(a),e]});
+  let s=`<svg class="compass" viewBox="0 0 460 460" role="img" aria-label="Ethical compass"><circle cx="230" cy="230" r="150" fill="#f2ecfa" stroke="#4a1d7a" stroke-width="3"/><circle cx="230" cy="230" r="105" fill="none" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="4 5"/>`;
+  pts.forEach(([x,y,e])=>{
+    const done=String(S.eth[e[0]]?.a||'').trim();
+    s+=`<path d="M230 230 L${230+x*150} ${230+y*150}" stroke="#4a1d7a" stroke-width="1.5" opacity=".35"/>`;
+    s+=`<path d="M${230+x*140} ${230+y*140} L${230-y*16} ${230+x*16} L${230+y*16} ${230-x*16}Z" fill="${done?'#c9a227':'#d9cfe8'}" opacity=".9"/>`;
+    s+=`<circle cx="${230+x*150}" cy="${230+y*150}" r="9" fill="${done?'#2e7d4f':'#fff'}" stroke="#4a1d7a" stroke-width="2"/>`;
+    const tx=230+x*190,ty=230+y*190+(y>0.5?10:0);
+    s+=`<text x="${tx}" y="${ty}" text-anchor="${Math.abs(x)<.2?'middle':x>0?'start':'end'}" font-size="16" font-weight="700" fill="#4a1d7a">${esc(L(e[1],e[2].replace('Commitment to ','')))}</text>`;
+  });
+  s+=`<circle cx="230" cy="230" r="34" fill="#4a1d7a" stroke="#c9a227" stroke-width="4"/><text x="230" y="236" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">${L('আমি','ME')}</text></svg>`;
+  return s+`<p class="small muted" style="text-align:center">${L('সোনালি কাঁটা = আপনি প্রতিফলন লিখেছেন','Gold needle = you wrote your reflection')}</p>`;
+}
+
+function radar(dim,size=380){
+  const items=KSA[dim].items,c=size/2,R=size*0.32,n=items.length;
+  const pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n;return [c+Math.cos(a)*R*v/5,c+Math.sin(a)*R*v/5]};
+  let s=`<svg class="radar" viewBox="-80 0 ${size+160} ${size}" role="img" aria-label="${esc(nm(KSA[dim]))} radar">`;
+  for(let k=1;k<=5;k++)s+=`<polygon points="${items.map((_,i)=>pt(i,k).join(',')).join(' ')}" fill="${k===5?'#faf7fd':'none'}" stroke="#d9cfe8" stroke-width="1"/>`;
+  items.forEach((_,i)=>{const [x,y]=pt(i,5);s+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#d9cfe8"/>`});
+  const tg=items.map((it,i)=>pt(i,r(it[0]).tgt||0).join(',')).join(' ');
+  const cu=items.map((it,i)=>pt(i,r(it[0]).cur||0).join(',')).join(' ');
+  if(items.some(it=>r(it[0]).tgt))s+=`<polygon points="${tg}" fill="#c9a22722" stroke="#c9a227" stroke-width="2.5" stroke-dasharray="6 4"/>`;
+  s+=`<polygon points="${cu}" fill="#6a2fa655" stroke="#4a1d7a" stroke-width="2.5"/>`;
+  items.forEach((it,i)=>{const [x,y]=pt(i,6.3);const v=r(it[0]).cur;s+=`<text x="${x}" y="${y}" text-anchor="${Math.abs(x-c)<10?'middle':x>c?'start':'end'}" font-size="13" font-weight="600" fill="#4a1d7a">${esc(L(it[1],it[2]))}</text><text x="${x}" y="${y+16}" text-anchor="${Math.abs(x-c)<10?'middle':x>c?'start':'end'}" font-size="12" fill="#6b5f7d">${v?N(v):'–'}</text>`});
+  return s+`</svg><div class="row small" style="justify-content:center"><span><b style="color:#4a1d7a">■</b> ${L('বর্তমান','Current')}</span><span><b style="color:#c9a227">┅</b> ${L('লক্ষ্য','Target')}</span></div>`;
+}
+
+V.m3=()=>{
+  const d=KSA[tab],done=ALL.filter(c=>r(c.id).cur).length;
+  return `${mhead(3,L('প্রতিটি ক্ষেত্রে নিজের বর্তমান সক্ষমতা ১–৫ স্কেলে বাছাই করুন। এটি কোনো আনুষ্ঠানিক Competency Certification নয়; বরং ব্যক্তিগত Self-assessment।','Rate your current capability in each area on a 1–5 scale. This is not a formal competency certification; it is a personal self-assessment.'),L('১০ মিনিট','10 min'),'Digital Self-assessment','KSA Profile')}
+<div class="card block"><div class="row" style="justify-content:space-between"><div class="scale">${SCALE.map(s=>`<span><b>${N(s[0])}</b> = ${L(s[1]+' ('+s[2]+')',s[2])}</span>`).join('')}</div><span class="pill gold">${L('সম্পন্ন','Done')}: ${N(done)}/${N(18)}</span></div></div>
+<div class="tabs" role="tablist">${DIMS.map(k=>{const c=KSA[k].items.filter(i=>r(i[0]).cur).length;return `<button role="tab" data-tab="${k}" class="${tab===k?'on':''}">${nm(KSA[k])} · ${N(c)}/${N(6)}</button>`}).join('')}</div>
+<div class="dash">
+  <div class="card"><h3>${nm(d)}: ${L(d.q.bn,d.q.en)}</h3>
+  ${tab==='A'?`<div class="note">${L('Attitude মূল্যায়নে কেউ ভালো বা খারাপ নন। এটি শুধু নিজের অনুশীলন নিয়ে আত্ম-প্রতিফলন এবং উন্নয়নের ক্ষেত্র খুঁজে নেওয়ার চেষ্টা।','Nobody is good or bad in an attitude self-assessment. It is only a reflection on your own practice, to find areas to develop.')}</div>`:''}
+  ${d.items.map(it=>`<div class="comp"><div class="nm"><b>${esc(L(it[1],it[2]))}</b><span class="small muted">${esc(L(it[3],it[4]))}</span></div>
+  <div class="rate" role="radiogroup" aria-label="${esc(L(it[1],it[2]))}">${SCALE.map(s=>`<button role="radio" aria-checked="${r(it[0]).cur===s[0]}" class="${r(it[0]).cur===s[0]?'on':''}" data-rate="${it[0]}" data-f="cur" data-v="${s[0]}"><b>${N(s[0])}</b>${L(s[1],s[2])}</button>`).join('')}</div></div>`).join('')}
+  </div>
+  <div class="card"><h3>${L('আমার','My')} ${nm(d)} ${L('ড্যাশবোর্ড','dashboard')}</h3><div id="radarBox">${radar(tab)}</div></div>
+</div>
+<details class="rq" ${Object.keys(S.rq).length?'open':''}><summary>${L('প্রতিফলনের প্রশ্ন','Reflection questions')}: ${nm(d)} (${L('ঐচ্ছিক, কিন্তু খুব উপকারী','optional but very useful')})</summary>
+${RQ[tab].map((q,i)=>`<label>${L(q[0],q[1])}</label>${inp(`rq.${tab}${i}`,'','textarea')}`).join('')}</details>
+<div class="navbtns noprint">${tab!=='K'?`<button class="btn ghost" data-tab="${DIMS[DIMS.indexOf(tab)-1]}">← ${nm(KSA[DIMS[DIMS.indexOf(tab)-1]])}</button>`:`<a class="btn ghost" href="#m2">← ${L(MODS[2][1],MODS[2][2])}</a>`}
+${tab!=='A'?`<button class="btn" data-tab="${DIMS[DIMS.indexOf(tab)+1]}">${nm(KSA[DIMS[DIMS.indexOf(tab)+1]])} →</button>`:`<a class="btn" href="#m4">${L(MODS[4][1],MODS[4][2])} →</a>`}</div>`;
+};
+
+function topGaps(n=3){return ALL.map(c=>({...c,g:gapOf(c.id)})).filter(c=>c.g>0).sort((a,b)=>b.g-a.g||r(a.id).cur-r(b.id).cur).slice(0,n)}
+V.m4=()=>{
+  const missing=ALL.filter(c=>!r(c.id).cur).length;
+  const tg=topGaps(3);
+  return `${mhead(4,L('প্রতিটি ক্ষেত্রে আপনার কাঙ্ক্ষিত (Target) সক্ষমতা বাছাই করুন। Gap = Target − Current।','Choose your target capability for each area. Gap = Target − Current.'),L('৫ মিনিট','5 min'),'Gap analysis','Development Needs')}
+${missing?`<div class="note">${L(`এখনো ${N(missing)}টি ক্ষেত্রের বর্তমান স্কোর দেওয়া হয়নি।`,`${missing} areas still have no current score.`)} <a href="#m3">${L('মডিউল ৩-এ ফিরে যান','Go back to Module 3')}</a></div>`:''}
+<div class="row block noprint"><button class="btn sm ghost" data-quick="1">${L('সবগুলোতে Target = Current + ১ বসান','Set every target = current + 1')}</button><span class="small muted">${L('তারপর প্রয়োজনমতো বদলান','then adjust as needed')}</span></div>
+${tg.length?`<h3>${L('আমার শীর্ষ ৩টি উন্নয়নের ক্ষেত্র','My top 3 development areas')}</h3><div class="top3 block">${tg.map(c=>`<div class="card"><span class="pill">${nm(KSA[c.dim]).split(' (')[0]}</span><h4 style="margin-top:6px">${esc(nm(c))}</h4><b class="big">+${N(c.g)}</b> <span class="muted small">${N(r(c.id).cur)} → ${N(r(c.id).tgt)}</span></div>`).join('')}</div>`:''}
+<div class="card">
+<div class="gaprow h"><span>${L('সক্ষমতা','Competency')}</span><span>${L('বর্তমান','Current')}</span><span>${L('লক্ষ্য','Target')}</span><span>Gap</span><span></span></div>
+${DIMS.map(d=>`<div class="dimlabel">${nm(KSA[d])}</div>`+KSA[d].items.map(it=>{const x=r(it[0]),g=gapOf(it[0]);return `<div class="gaprow"><span>${esc(L(it[1],it[2]))}</span>
+<span class="gapn" style="color:var(--p)">${x.cur?N(x.cur):'–'}</span>
+<select data-tgt="${it[0]}" aria-label="${L('লক্ষ্য','Target')} ${esc(L(it[1],it[2]))}"><option value="0">–</option>${SCALE.map(s=>`<option value="${s[0]}" ${x.tgt===s[0]?'selected':''} ${x.cur&&s[0]<x.cur?'disabled':''}>${N(s[0])}</option>`).join('')}</select>
+<span class="gapn ${g==null?'':'g'+Math.min(g,3)}">${g==null?'–':N(g)}</span>
+<div class="track" title="${L('বর্তমান','Current')} ${x.cur} / ${L('লক্ষ্য','Target')} ${x.tgt}"><span class="c" style="width:${x.cur*20}%"></span>${x.tgt?`<span class="t" style="left:calc(${x.tgt*20}% - 2px)"></span>`:''}</div></div>`}).join('')).join('')}
+</div>
+<div class="note"><b>${L('মনে রাখুন','Remember')}:</b> ${L('সততা বা Integrity-র মতো মূল্যবোধকে শুধু স্কোর দিয়ে প্রকৃতপক্ষে পরিমাপ করা যায় না। স্কোরটি কেবল ব্যক্তিগত চিন্তার সূচনা করবে।','Values like integrity cannot truly be measured by a score alone. The score is only a starting point for personal reflection.')}</div>
+${navbtns(4)}`;
+};
+
+function profileText(lang){
+  const en=lang==='en';
+  const lines=DIMS.map(d=>{
+    const head=en?KSA[d].en:KSA[d].bn;
+    return head+':\n'+KSA[d].items.map(it=>{const x=r(it[0]);return `- ${en?it[2]:it[1]}: ${en?'current':'বর্তমান'} ${x.cur||'?'}/5, ${en?'target':'লক্ষ্য'} ${x.tgt||'?'}/5`}).join('\n');
+  }).join('\n\n');
+  return lines;
+}
+function prompts(){
+  const en=S.ai.lang==='en';
+  const gaps=topGaps(3).map(c=>(en?c.en:c.bn)+` (${en?'gap':'ঘাটতি'} ${c.g})`).join(', ')||(en?'not yet identified':'এখনো চিহ্নিত হয়নি');
+  const vals=S.ai.inclValues&&S.values.length?(en?'\nMy core values: ':'\nআমার মূল মূল্যবোধ: ')+S.values.join(', '):'';
+  const ctx=en?`I am a newly recruited civil servant in Bangladesh attending a foundation training course. This is my personal KSA (Knowledge, Skills, Attitudes) self-assessment on a 1–5 scale (1 Beginner, 2 Developing, 3 Competent, 4 Proficient, 5 Advanced). It is a reflection exercise, not a formal assessment.\n\n${profileText('en')}\n\nMy biggest gaps: ${gaps}${vals}`
+    :`আমি বাংলাদেশের একজন নবনিযুক্ত সরকারি কর্মকর্তা, বর্তমানে বুনিয়াদি প্রশিক্ষণে আছি। নিচে ১–৫ স্কেলে আমার ব্যক্তিগত KSA (জ্ঞান, দক্ষতা, দৃষ্টিভঙ্গি) স্ব-মূল্যায়ন দেওয়া হলো (১ শিক্ষানবিশ, ২ বিকাশমান, ৩ সক্ষম, ৪ দক্ষ, ৫ অগ্রসর)। এটি আত্ম-প্রতিফলনের অনুশীলন, আনুষ্ঠানিক মূল্যায়ন নয়।\n\n${profileText('bn')}\n\nআমার সবচেয়ে বড় ঘাটতি: ${gaps}${vals}`;
+  return [
+    [L('প্রশ্ন ১: উন্নয়নের তিনটি বাস্তব উপায়','Question 1: three practical ways to improve'),ctx+(en?`\n\nBased on my KSA profile, suggest three practical ways to improve my competencies as a newly recruited civil servant. For each, give: the development area, 2–3 concrete actions I can take in my first posting, a 30/60/90-day milestone, and how I can show evidence of change. Keep it realistic for a junior officer and consistent with Bangladesh public service rules and ethics.`
+      :`\n\nআমার KSA প্রোফাইলের ভিত্তিতে, একজন নবনিযুক্ত সরকারি কর্মকর্তা হিসেবে আমার সক্ষমতা উন্নয়নের তিনটি বাস্তবসম্মত উপায় প্রস্তাব করুন। প্রতিটির জন্য দিন: উন্নয়নের ক্ষেত্র, প্রথম পোস্টিংয়ে নেওয়া যায় এমন ২–৩টি নির্দিষ্ট কাজ, ৩০/৬০/৯০ দিনের লক্ষ্য, এবং পরিবর্তনের প্রমাণ কীভাবে রাখব। একজন নবীন কর্মকর্তার জন্য বাস্তবসম্মত ও বাংলাদেশের সরকারি চাকরির বিধি ও নৈতিকতার সঙ্গে সংগতিপূর্ণ রাখুন। উত্তর বাংলায় দিন।`)],
+    [L('প্রশ্ন ২: মূল্যবোধ ও নৈতিক জনসেবা','Question 2: values and ethical public service'),(en?`I am a newly recruited civil servant in Bangladesh.${vals}\n\nHow can I ensure that my personal values remain consistent with ethical public service? Give me practical habits, warning signs to watch for under pressure, and 3 short self-check questions I can use before decisions.`
+      :`আমি বাংলাদেশের একজন নবনিযুক্ত সরকারি কর্মকর্তা।${vals}\n\nআমি কীভাবে নিশ্চিত করব যে আমার ব্যক্তিগত মূল্যবোধ নৈতিক জনসেবার সঙ্গে সংগতিপূর্ণ থাকবে? কিছু বাস্তব অভ্যাস, চাপের মুখে সতর্ক হওয়ার লক্ষণ, এবং সিদ্ধান্তের আগে ব্যবহারযোগ্য ৩টি ছোট আত্ম-যাচাই প্রশ্ন দিন। উত্তর বাংলায় দিন।`)]
+  ];
+}
+V.m5=()=>`
+${mhead(5,L('আপনার KSA প্রোফাইল থেকে নিচের প্রশ্নগুলো স্বয়ংক্রিয়ভাবে তৈরি হয়েছে। কপি করে Claude বা ChatGPT-তে দিন, তারপর পরামর্শ যাচাই করে যা গ্রহণযোগ্য তা লিখে রাখুন।','The prompts below are built automatically from your KSA profile. Copy one into Claude or ChatGPT, then verify the advice and note what you will accept.'),L('১০ মিনিট','10 min'),'AI Demonstration','Self-awareness')}
+<div class="note"><b>⚠ ${L('গোপনীয়তা ও নিরাপত্তা','Privacy and safety')}:</b> ${L('AI-কে কখনো আপনার নাম, NID, মোবাইল নম্বর, ব্যক্তিগত দুর্বলতার বিস্তারিত বা কোনো সরকারি গোপন তথ্য দেবেন না। নিচের প্রশ্নে শুধু আপনার স্কোর ও (চাইলে) মূল্যবোধ যায়; নাম বা Reflection যায় না।','Never give AI your name, NID, phone number, details of personal weaknesses or any confidential government information. The prompts below contain only your scores and (optionally) your values, never your name or reflections.')}</div>
+<div class="row block noprint">
+  <span class="small"><b>${L('প্রশ্নের ভাষা','Prompt language')}:</b></span>
+  <div class="tabs" style="margin:0"><button data-ailang="en" class="${S.ai.lang==='en'?'on':''}">English</button><button data-ailang="bn" class="${S.ai.lang==='bn'?'on':''}">বাংলা</button></div>
+  <label style="display:flex;gap:8px;align-items:center;margin:0;font-weight:500"><input type="checkbox" data-incl style="width:20px;height:20px" ${S.ai.inclValues?'checked':''}> ${L('মূল্যবোধগুলো যুক্ত করুন','Include my values')}</label>
+</div>
+${ALL.some(c=>!r(c.id).cur)?`<div class="note purple">${L('সব স্কোর দেওয়া না থাকলে "?" দেখাবে।','Missing scores show as "?".')} <a href="#m3">${L('মডিউল ৩','Module 3')}</a></div>`:''}
+${prompts().map((p,i)=>`<section class="card block"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${p[0]}</h3><button class="btn gold sm" data-copyp="${i}">📋 ${L('কপি করুন','Copy')}</button></div><div class="prompt" style="margin-top:10px">${esc(p[1])}</div></section>`).join('')}
+<div class="row block"><a class="btn" href="https://claude.ai/new" target="_blank" rel="noopener">${L('Claude খুলুন','Open Claude')} ↗</a><a class="btn ghost" href="https://chatgpt.com/" target="_blank" rel="noopener">${L('ChatGPT খুলুন','Open ChatGPT')} ↗</a><span class="small muted">${L('প্রশ্ন কপি করে নতুন ট্যাবে পেস্ট করুন','Copy a prompt and paste it in the new tab')}</span></div>
+<div class="grid2 block">
+<div class="card"><h3>${L('AI-এর পরামর্শ যাচাইয়ের চেকলিস্ট','Checklist to verify AI advice')}</h3><ul class="check">
+${[['পরামর্শটি কি সরকারি বিধিবিধান ও আইনের সঙ্গে সংগতিপূর্ণ?','Is the advice consistent with government rules and law?'],['এটি কি আমার পদ ও কর্মস্থলে বাস্তবসম্মত?','Is it realistic for my post and workplace?'],['কোনো তথ্য বা সূত্র কি বানানো মনে হচ্ছে? যাচাই করেছি কি?','Does any fact or source look made up? Did I verify it?'],['এটি কি নৈতিকতা, নিরপেক্ষতা ও জনস্বার্থের সঙ্গে মেলে?','Does it fit ethics, impartiality and public interest?'],['সন্দেহ থাকলে ঊর্ধ্বতন বা মেন্টরের সঙ্গে আলোচনা করব।','If in doubt, I will discuss it with a senior or mentor.']].map(c=>`<li>${L(c[0],c[1])}</li>`).join('')}</ul>
+<p class="small muted">${L('AI একজন প্রতিফলনের সঙ্গী, সিদ্ধান্তদাতা নয়। চূড়ান্ত বিচার আপনার।','AI is a reflection partner, not a decision maker. The final judgement is yours.')}</p></div>
+<div class="card"><h3>${L('যাচাইয়ের পর আমি যে পরামর্শগুলো গ্রহণ করব','Advice I will adopt after verifying it')}</h3>${inp('ai.accept',L('AI-এর উত্তর থেকে বাছাই করা ২–৩টি পরামর্শ নিজের ভাষায় লিখুন','Write 2–3 selected suggestions in your own words'),'textarea','style="min-height:170px"')}</div>
+</div>
+${navbtns(5)}`;
+
+function planCard(p,i){
+  const f=(k,lab,ph,ta)=>`<div><label>${lab}</label>${ta?`<textarea data-pk="${i}.${k}" placeholder="${esc(ph)}">${esc(p[k]||'')}</textarea>`:`<input data-pk="${i}.${k}" value="${esc(p[k]||'')}" placeholder="${esc(ph)}" ${k==='comp'?'list="complist"':''}>`}</div>`;
+  return `<div class="plan"><div class="ph"><h3 style="margin:0">${L('পরিকল্পনা','Plan')} ${N(i+1)}${p.comp?`: <span style="color:var(--ink)">${esc(p.comp)}</span>`:''}</h3><button class="btn sm danger" data-delplan="${i}">${L('মুছুন','Delete')}</button></div>
+  <div class="f">
+   ${f('comp',L('সক্ষমতা (Competency)','Competency'),L('যেমন: নাগরিক-কেন্দ্রিক যোগাযোগ','e.g. Citizen-centric communication'))}
+   <div><label>${L('KSA মাত্রা','KSA dimension')}</label><div class="tl">${DIMS.map(d=>`<button data-pdim="${i}" data-v="${d}" class="${p.dim===d?'on':''}">${nm(KSA[d]).split(' (')[0]}</button>`).join('')}</div></div>
+   ${f('gap',L('বর্তমান ঘাটতি','Current gap'),L('কোন জায়গায় উন্নতি দরকার?','What needs to improve?'),1)}
+   ${f('action',L('কার্যক্রম (Action)','Action'),L('আমি নির্দিষ্টভাবে কী করব?','What exactly will I do?'),1)}
+   <div><label>${L('সময়সীমা','Timeline')}</label><div class="tl">${['30','60','90'].map(t=>`<button data-ptl="${i}" data-v="${t}" class="${p.tl===t?'on':''}">${N(t)} ${L('দিন','days')}</button>`).join('')}</div></div>
+   ${f('ind',L('সফলতার সূচক','Success indicator'),L('কীভাবে বুঝব আমি সফল?','How will I know I succeeded?'),1)}
+   ${f('ev',L('প্রমাণ (Evidence)','Evidence'),L('যেমন: Reflection Diary','e.g. Reflection diary'))}
+   ${f('out',L('প্রত্যাশিত ফলাফল','Expected outcome'),L('যেমন: উন্নত নাগরিকসেবা','e.g. Better citizen service'))}
+  </div></div>`;
+}
+V.m6=()=>{
+  const tg=topGaps(6);
+  return `${mhead(6,L('এটিই অ্যাপের প্রধান আউটপুট। অন্তত তিনটি পরিকল্পনা তৈরি করুন। আপনি নতুন কর্মকর্তা, তাই প্রথম পোস্টিংয়ের বাস্তব কাজের সঙ্গে মিলিয়ে ৩০, ৬০ ও ৯০ দিনের লক্ষ্য রাখুন।','This is the main output of the app. Create at least three plans. As a new officer, link them to real tasks in your first posting with 30, 60 and 90-day targets.'),L('১৫ মিনিট','15 min'),'Individual Digital Exercise','Development Plan')}
+<datalist id="complist">${ALL.map(c=>`<option value="${esc(nm(c))}">`).join('')}</datalist>
+<section class="card block"><h3>${L('ক. আমার KSA দাবি (Claim) ও কর্মস্থলে প্রয়োগ','A. My KSA claims and workplace application')}</h3>
+<p class="small muted">${L('প্রতিটি ডোমেইনে একটি করে দাবি-বাক্য তৈরি করুন: ক্রিয়াপদ ও ক্রিয়াবিশেষণ বাছাই করুন, বিষয়টি লিখুন। সঙ্গে লিখুন অফিসে ফিরে কী করবেন। দাবি-বাক্যটি নিচে নিজে তৈরি হবে।','Build one claim per domain: choose a verb and adverb, write the topic, then say what you will do back at the office. The claim sentence builds itself.')}</p>
+<div class="claims">${['K','S','A'].map(d=>{const c=CLAIM[d],v=S.claims[d]||{};return `<div class="claim" style="--c:${c.c}"><h4><span>${d}</span>${L(c.n,c.en)}</h4><p class="small muted" style="margin:0 0 6px">${c.q}</p>
+<div class="grid2"><div><label>${L('ক্রিয়াপদ','Verb')}</label><select data-k="claims.${d}.verb"><option value="">—</option>${c.v.map(x=>`<option ${v.verb===x?'selected':''}>${x}</option>`).join('')}</select></div>
+<div><label>${L('ক্রিয়াবিশেষণ','Adverb')}</label><select data-k="claims.${d}.adv"><option value="">—</option>${c.a.map(x=>`<option ${v.adv===x?'selected':''}>${x}</option>`).join('')}</select></div></div>
+<label>${L('বিষয় / কী নিয়ে','Topic')}</label>${inp(`claims.${d}.subj`,'যেমন: '+c.ph)}
+<p class="cprev" id="cprev-${d}">${esc(claimText(d))||`<span class="muted">${L('নমুনা','Example')}: ${c.ex}</span>`}</p>
+<label>${L('কর্মস্থলে প্রয়োগ (কী, কবে)','Workplace application (what, when)')}</label>${inp(`claims.${d}.app`,c.app,'textarea','style="min-height:60px"')}</div>`}).join('')}</div>
+<p class="small muted" style="margin-top:8px">${quote('finest').replace('<figure class="quote">','<figure class="quote" style="margin:0">')}</p></section>
+<h3 class="block" style="margin-bottom:0">${L('খ. আমার বিস্তারিত উন্নয়ন পরিকল্পনা','B. My detailed development plans')}</h3>
+${tg.length?`<div class="card block"><h4>${L('আমার Gap থেকে দ্রুত শুরু করুন','Quick start from my gaps')}</h4><div class="sugg">${tg.map(c=>`<button data-fromgap="${c.id}">+ ${esc(nm(c))} (Gap ${N(c.g)})</button>`).join('')}</div></div>`:''}
+<div class="row block noprint"><button class="btn" data-addplan="1">+ ${L('নতুন পরিকল্পনা','New plan')}</button><button class="btn ghost" data-samples="1">${L('২টি নমুনা পরিকল্পনা দেখুন/যোগ করুন','Add the 2 sample plans')}</button>
+<span class="pill ${S.plans.filter(p=>String(p.action||'').trim()).length>=3?'':'gold'}">${N(S.plans.filter(p=>String(p.action||'').trim()).length)}/${N(3)} ${L('টি সম্পূর্ণ','complete')}</span></div>
+${S.plans.map(planCard).join('')||`<div class="note purple">${L('এখনো কোনো পরিকল্পনা নেই। "নতুন পরিকল্পনা" চাপুন বা আপনার Gap থেকে শুরু করুন।','No plans yet. Press "New plan" or start from one of your gaps.')}</div>`}
+<section class="card block"><h3>Stop · Start · Continue</h3><p class="small muted">${L('আপনার Personal Development Action Plan-এর ছোট সংস্করণ। ধূসর লেখাগুলো উদাহরণ।','A short version of your personal development action plan. Grey text shows examples.')}</p>
+<div class="ssc">${SSC.map(x=>`<div><label>${x[1]} <span class="muted small">· ${x[2]}</span></label>${inp('ssc.'+x[0],x[3])}</div>`).join('')}</div></section>
+<section class="block"><h3>${L('আমার ৩০-৬০-৯০ দিনের রোডম্যাপ','My 30-60-90 day roadmap')}</h3>
+<div class="road" id="road">${road()}</div></section>
+${navbtns(6)}`;
+};
+function road(){
+  const by=t=>S.plans.filter(p=>p.tl===t&&(p.comp||p.action));
+  return `${['30','60','90'].map(t=>`<div><h4>${N(t)} ${L('দিন','days')}</h4>${by(t).length?`<ul>${by(t).map(p=>`<li><b>${esc(p.comp||'')}</b>${p.action?': '+esc(trunc(p.action,90)):''}</li>`).join('')}</ul>`:`<span class="small muted">–</span>`}</div>`).join('')}`;
+}
+
+function anonCode(){
+  const c=ALL.map(x=>r(x.id).cur||0).join(''),t=ALL.map(x=>r(x.id).tgt||0).join(''),f=indicators().map(i=>i[0]?1:0).join('');
+  return `KSA1-${c}-${t}-${f}`;
+}
+V.m7=()=>{
+  const ind=indicators();
+  return `${mhead(7,L('শেষ ধাপ: ভবিষ্যতের নিজেকে একটি চিঠি ও ব্যক্তিগত নৈতিক অঙ্গীকার লিখুন। তারপর পুরো পোর্টফোলিও PDF হিসেবে সংরক্ষণ করুন।','Final step: write a letter to your future self and your personal ethical commitment. Then save the whole portfolio as a PDF.'),L('১০ মিনিট','10 min'),'Letter to Future Self','Personal Commitment')}
+<span class="pill gold">${L('স্তম্ভ ০৩','Pillar 03')} · Self-transformation through Commitment</span>
+${dilemma('p3',L('স্তম্ভ ০৩-এর দ্বিধা: প্রথম পোস্টিংয়ের চাপ','Pillar 03 dilemma: pressure in the first posting'))}
+<section class="grid2 block">
+ <div class="card"><h3>${L('ভবিষ্যতের আমাকে চিঠি','Letter to my future self')}</h3><p class="small muted">${L('এক বছর পরের আপনাকে লিখুন: আপনি কেমন কর্মকর্তা হতে চান, কী মনে রাখতে চান।','Write to yourself one year from now: what kind of officer you want to be, what you want to remember.')}</p>
+ <button class="btn sm ghost" data-lettertpl="1" style="margin-bottom:8px">✎ ${L('"Dear Future Me" কাঠামো বসান','Insert the "Dear Future Me" template')}</button>${inp('letter',L('প্রিয় আমি, ...','Dear me, ...'),'textarea','style="min-height:200px"')}</div>
+ <div class="card"><h3>${L('আমার ব্যক্তিগত নৈতিক অঙ্গীকার','My personal ethical commitment')}</h3><p class="small muted">${L('২–৩ বাক্যে লিখুন। যেমন: "আমি সব নাগরিকের প্রতি নিরপেক্ষ ও সম্মানজনক আচরণ করব..."','Write 2–3 sentences, e.g. "I will treat every citizen with impartiality and respect..."')}</p>${inp('commit',L('আমি অঙ্গীকার করছি যে ...','I commit that ...'),'textarea','style="min-height:200px"')}</div>
+</section>
+<section class="card block"><h3>${L('সেশন সম্পন্নের সূচক','Session completion indicators')}</h3>
+<div class="ind">${ind.map(i=>`<div class="${i[0]?'y':''}"><i>${i[0]?'✓':'•'}</i>${L(i[1],i[2])}</div>`).join('')}</div>
+<p class="small muted" style="margin-top:8px">${L('এগুলো Session Completion Indicator। প্রকৃত Competency Improvement পরে কর্মক্ষেত্রে প্রয়োগ ও প্রমাণ দিয়ে যাচাই হবে।','These are session completion indicators. Real competency improvement is verified later through workplace application and evidence.')}</p></section>
+<section class="card block" style="border:2px solid var(--g)"><h3>${L('আমার পোর্টফোলিও সংরক্ষণ','Save my portfolio')}</h3>
+<div class="row"><button class="btn gold" data-print="1">📄 ${L('PDF হিসেবে সংরক্ষণ / প্রিন্ট','Save as PDF / Print')}</button><button class="btn ghost" data-preview="1">👁 ${L('পোর্টফোলিও প্রিভিউ','Preview portfolio')}</button></div>
+<p class="small muted">${L('প্রিন্ট উইন্ডোতে Destination / Printer হিসেবে "Save as PDF" বাছাই করুন।','In the print window choose "Save as PDF" as the destination / printer.')}</p>
+<div class="row" style="margin-top:6px"><button class="btn sm ghost" data-export="1">⬇ ${L('ব্যাকআপ ফাইল (JSON) নামান','Download backup (JSON)')}</button><label class="btn sm ghost" style="margin:0">⬆ ${L('ব্যাকআপ থেকে ফেরত আনুন','Restore from backup')}<input type="file" accept=".json,application/json" data-import="1" hidden></label><button class="btn sm danger" data-wipe="1">🗑 ${L('এই ডিভাইস থেকে আমার তথ্য মুছুন','Erase my data from this device')}</button></div>
+<p class="small muted">${L('পরবর্তীতে MCC (My Competency Claimer)-এর সঙ্গে সংযুক্ত করার জন্য JSON ব্যাকআপটি রেখে দিন।','Keep the JSON backup so it can later be linked to MCC (My Competency Claimer).')}</p>
+</section>
+<section class="card block"><h3>${L('ফ্যাসিলিটেটরের সঙ্গে বেনামি সারসংক্ষেপ শেয়ার (ঐচ্ছিক)','Share an anonymous summary with the facilitator (optional)')}</h3>
+<p class="small">${L('এই কোডে শুধু ১৮টি স্কোর (বর্তমান ও লক্ষ্য) এবং ৫টি সম্পন্ন-সূচক আছে। নাম, Session ID, লেখা, Reflection বা নৈতিক উত্তর এতে নেই। ফ্যাসিলিটেটর কেবল সবার গড় দেখবেন, কারো ব্যক্তিগত স্কোর নয়।','This code holds only your 18 scores (current and target) and the 5 completion flags. No name, session ID, writing, reflections or ethical answers. The facilitator sees only group averages, never individual scores.')}</p>
+<label style="display:flex;gap:8px;align-items:center;font-weight:500"><input type="checkbox" id="consent" style="width:20px;height:20px"> ${L('আমি সম্মতি দিচ্ছি এবং বুঝেছি যে এটি ঐচ্ছিক।','I consent and understand this is optional.')}</label>
+<div id="codeBox"></div></section>
+<div class="navbtns noprint"><a class="btn ghost" href="#m6">← ${L(MODS[6][1],MODS[6][2])}</a></div>`;
+};
+
+function portfolio(){
+  const sec=(t,b)=>`<section><h3>${t}</h3>${b}</section>`;
+  const ul=a=>a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="muted">–</p>';
+  const txt=s=>s&&String(s).trim()?`<p style="white-space:pre-wrap">${esc(s)}</p>`:'<p class="muted">–</p>';
+  const date=new Date().toLocaleDateString(S.lang==='bn'?'bn-BD':'en-GB',{day:'numeric',month:'long',year:'numeric'});
+  return `<div class="pf">
+<div class="cover"><div class="small" style="opacity:.85">KSA COMPASS · Digital Self-Development Portfolio</div><div class="small" style="color:#e7c75a;font-style:italic;margin:2px 0 6px">${QUOTES.quality[0]}</div><h1>${esc(S.name||L('আমার পোর্টফোলিও','My portfolio'))}</h1>
+<div class="tag">KNOW THYSELF · ${L('নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও','Know yourself, build yourself, transform the state')}</div>
+<div class="small" style="margin-top:6px">${S.roll?L('রোল','Roll')+' '+esc(S.roll)+' · ':''}${S.desig?esc(S.desig)+' · ':''}${esc(S.batch)}${S.batch?' · ':''}${sid?L('সেশন','Session')+': '+esc(sid)+' · ':''}${date}</div></div>
+${sec(L('১. আমার পরিচয় (আমি কে?)','1. My identity (Who am I?)'),ul(S.who.filter(s=>s.trim())))}
+${sec(L('২. আমার Mind Map','2. My mind map'),mindmap())}
+${sec(L('৩. আমার মূল্যবোধ, শক্তি, উন্নয়নের জায়গা ও আকাঙ্ক্ষা','3. My values, strengths, areas to grow and aspirations'),`<div class="grid2"><div><h4>${L('মূল্যবোধ','Values')}</h4>${ul(S.values)}</div><div><h4>${L('শক্তি','Strengths')}</h4>${ul(S.strengths)}</div><div><h4>${L('উন্নয়নের জায়গা','Areas to grow')}</h4>${ul(S.weaknesses)}</div><div><h4>${L('আকাঙ্ক্ষা','Aspirations')}</h4>${ul(S.aspirations)}</div></div>
+<h4>Johari Window</h4><table><tr><th>${L('উন্মুক্ত','Open')}</th><th>${L('অন্ধ','Blind spot')}</th></tr><tr><td>${esc(S.johari.open)||'–'}</td><td>${esc(S.johari.blind)||'–'}</td></tr><tr><th>${L('গোপন','Hidden')}</th><th>${L('অজানা','Unknown')}</th></tr><tr><td>${esc(S.johari.hidden)||'–'}</td><td>${esc(S.johari.unknown)||'–'}</td></tr></table>
+${S.feedback.trim()?`<h4>${L('সহকর্মীর ফিডব্যাক থেকে শিক্ষা','Learning from peer feedback')}</h4>${txt(S.feedback)}`:''}
+<h4>What I Value and Believe In</h4>${[[L('আমি বিশ্বাস করি','I believe in'),S.credo.believe],[L('আমি মূল্য দিই','I value'),S.credo.value],[L('আমি কখনো','I will never'),S.credo.never],[L('অন্যের কাছে চাওয়া বনাম নিজের জন্য চাওয়া','Valued in others vs wanted for myself'),S.credo.gap]].filter(x=>String(x[1]||'').trim()).map(x=>`<p><b>${x[0]}:</b> ${esc(x[1])}</p>`).join('')||'<p class="muted">–</p>'}`)}
+${sec(L('৪. আমার নৈতিক কম্পাস ও নৈতিক দ্বিধা','4. My ethical compass and ethical dilemmas'),ETH.map(e=>`<h4>${L(e[1],e[2])}</h4><p class="small muted">${L(e[3],e[4])}</p>${txt(S.eth[e[0]]?.a)}${S.eth[e[0]]?.p?`<p><b>${L('নীতিবাক্য','Principle')}:</b> ${esc(S.eth[e[0]].p)}</p>`:''}`).join('')
++['p1','p2','p3'].map((k,i)=>`<h4>⚖ ${L('স্তম্ভ','Pillar')} ${N('0'+(i+1))} ${L('দ্বিধা','dilemma')}</h4><p class="small muted">${L(DIL[k][0],DIL[k][1])}</p>${txt(S.dil[k])}`).join('')
++`<h4>${L('আমার নৈতিক সম্প্রদায়','My moral communities')}</h4><p>${S.moral.sel.map(id=>{const m=MORAL.find(x=>x[0]===id);return m?esc(L(m[1],m[2])):''}).join(', ')||'–'}</p>${txt(S.moral.text)}
+<h4>${L('নৈতিকতার বাস্তুতন্ত্র','The ecology of ethics')}</h4>${S.eco.pull?`<p><b>${L('যে টান আমাকে পরীক্ষায় ফেলে','The pull that tests me')}:</b> ${esc(S.eco.pull)}</p>`:''}${S.eco.reg?`<p><b>${L('যে নিয়ন্ত্রক আমাকে পথে রাখবে','What keeps me on track')}:</b> ${esc(S.eco.reg)}</p>`:''}
+<p style="font-style:italic;margin-top:14px">${QUOTES.lincoln[0]} — Abraham Lincoln</p>`)}
+${sec(L('৫. আমার KSA প্রোফাইল','5. My KSA profile'),`<div class="grid3">${DIMS.map(d=>`<div><h4 style="text-align:center">${nm(KSA[d])}</h4>${radar(d,340)}</div>`).join('')}</div>`)}
+${sec(L('৬. আমার সক্ষমতার ঘাটতি','6. My competency gaps'),`<table><thead><tr><th>${L('সক্ষমতা','Competency')}</th><th>KSA</th><th>${L('বর্তমান','Current')}</th><th>${L('লক্ষ্য','Target')}</th><th>Gap</th></tr></thead><tbody>${ALL.map(c=>{const x=r(c.id),g=gapOf(c.id);return `<tr><td>${esc(nm(c))}</td><td>${c.dim}</td><td>${x.cur?N(x.cur):'–'}</td><td>${x.tgt?N(x.tgt):'–'}</td><td><b>${g==null?'–':N(g)}</b></td></tr>`}).join('')}</tbody></table>
+<p class="small muted">${L('স্কোর কেবল আত্ম-প্রতিফলনের সূচনা; এটি কোনো আনুষ্ঠানিক সনদ নয়।','Scores are only a starting point for reflection; this is not a formal certification.')}</p>
+${S.ai.accept.trim()?`<h4>${L('AI-এর যাচাইকৃত পরামর্শ যা আমি গ্রহণ করব','Verified AI advice I will adopt')}</h4>${txt(S.ai.accept)}`:''}`)}
+${sec(L('৭. আমার KSA প্রয়োগ পরিকল্পনা','7. My KSA application plan'),(['K','S','A'].some(d=>claimText(d))?`<table style="margin-bottom:14px"><tr><th>${L('ডোমেইন','Domain')}</th><th>${L('আমার KSA দাবি','My KSA claim')}</th><th>${L('কর্মস্থলে প্রয়োগ','Workplace application')}</th></tr>${['K','S','A'].filter(d=>claimText(d)).map(d=>`<tr><td style="font-weight:700">${d}</td><td>${esc(claimText(d))}</td><td>${esc((S.claims[d]||{}).app||'–')}</td></tr>`).join('')}</table>`:'')+(SSC.some(x=>String(S.ssc[x[0]]||'').trim())?`<table style="margin-bottom:14px"><tr><th colspan="2">Stop · Start · Continue</th></tr>${SSC.filter(x=>String(S.ssc[x[0]]||'').trim()).map(x=>`<tr><td style="width:30%;font-weight:600">${x[1]}</td><td>${esc(S.ssc[x[0]])}</td></tr>`).join('')}</table>`:'')+(S.plans.length?S.plans.map((p,i)=>`<table style="margin-bottom:12px"><tr><th colspan="2">${L('পরিকল্পনা','Plan')} ${N(i+1)}: ${esc(p.comp||'')}</th></tr>${[[L('KSA মাত্রা','KSA dimension'),p.dim?nm(KSA[p.dim]):''],[L('বর্তমান ঘাটতি','Current gap'),p.gap],[L('কার্যক্রম','Action'),p.action],[L('সময়সীমা','Timeline'),p.tl?N(p.tl)+' '+L('দিন','days'):''],[L('সফলতার সূচক','Success indicator'),p.ind],[L('প্রমাণ','Evidence'),p.ev],[L('প্রত্যাশিত ফলাফল','Expected outcome'),p.out]].map(rw=>`<tr><td style="width:30%;font-weight:600">${rw[0]}</td><td>${esc(rw[1]||'–')}</td></tr>`).join('')}</table>`).join(''):'<p class="muted">–</p>'))}
+${sec(L('৮. আমার নৈতিক অঙ্গীকার ও ভবিষ্যতের আমাকে চিঠি','8. My ethical commitment and letter to my future self'),`<h4>${L('অঙ্গীকার','Commitment')}</h4>${txt(S.commit)}<h4>${L('ভবিষ্যতের আমাকে চিঠি','Letter to my future self')}</h4>${txt(S.letter)}
+<p style="margin-top:30px">${L('স্বাক্ষর','Signature')}: ____________________ &nbsp; ${L('তারিখ','Date')}: ${date}</p>`)}
+<p class="small muted" style="text-align:center;margin-top:24px">KSA COMPASS · Know Thyself · BPATC</p></div>`;
+}
+
+V.facilitator=()=>`
+<div class="mhead"><div class="mbadge">⚙</div><div><h2>${L('ফ্যাসিলিটেটর ড্যাশবোর্ড','Facilitator dashboard')}</h2><p class="muted" style="margin:0">${L('শুধু সম্মতিপ্রাপ্ত বেনামি কোড থেকে দলের সমষ্টিগত (Aggregate) চিত্র। কোনো ব্যক্তিগত স্কোর, নাম বা Reflection এখানে দেখা যায় না।','A group (aggregate) picture built only from anonymous codes shared with consent. No individual scores, names or reflections are shown.')}</p></div></div>
+<div class="note purple">${L('কীভাবে: প্রশিক্ষণার্থীরা মডিউল ৭-এ সম্মতি দিয়ে তাঁদের বেনামি কোড কপি করে আপনার দেওয়া কোনো মাধ্যমে (যেমন Google Form, Padlet বা গ্রুপ চ্যাট) পাঠাবেন। সব কোড নিচে পেস্ট করুন (প্রতি লাইনে একটি)। গোপনীয়তা রক্ষায় অন্তত ৫টি কোড না হলে ফলাফল দেখানো হবে না। পেস্ট করা কোড কোথাও সংরক্ষিত হয় না।','How: participants give consent in Module 7, copy their anonymous code and send it through a channel you choose (e.g. Google Form, Padlet or group chat). Paste all codes below, one per line. To protect anonymity, results appear only with at least 5 codes. Pasted codes are not stored anywhere.')}</div>
+<textarea id="codes" style="min-height:140px;font-family:ui-monospace,monospace" placeholder="KSA1-...">${esc(facCodes)}</textarea>
+<div class="row" style="margin-top:10px"><button class="btn" data-agg="1">${L('বিশ্লেষণ করুন','Analyse')}</button></div>
+<div id="aggBox">${agg()}</div>
+<details><summary>${L('প্রশিক্ষণার্থী তালিকা','Participant list')}: ${L(BATCH[0],BATCH[1])} (${N(PARTS.length)} ${L('জন','people')})</summary>
+<div class="scroll"><table class="stack"><thead><tr><th>${L('রোল','Roll')}</th><th>${L('নাম','Name')}</th><th>${L('পদবি','Designation')}</th></tr></thead><tbody>${PARTS.map(p=>`<tr><td>${N(p[0])}</td><td>${esc(p[1])}</td><td>${esc(p[2])}</td></tr>`).join('')}</tbody></table></div>
+<p class="small muted">${L('গোপনীয়তার জন্য ফোন নম্বর, ইমেইল ও কর্মস্থল এই অ্যাপে রাখা হয়নি।','Phone numbers, emails and postings are deliberately not included in this app.')}</p></details>
+<details style="margin-top:14px"><summary>🧹 ${L('এই ডিভাইস পরিষ্কার করুন (টেস্ট ডেটা মোছা)','Clean this device (erase test data)')}</summary>
+<p class="small">${L('এই ব্রাউজারে KSA Compass-এর যত সেশন আইডির লেখা ও স্কোর জমা আছে, সব একসঙ্গে মুছে যাবে। অন্য কারও ল্যাপটপের তথ্য এতে মোছে না, কারণ তথ্য কোনো সার্ভারে থাকে না।','Erases every Session ID\'s writing and scores saved by KSA Compass in this browser. It cannot touch other laptops, because nothing is stored on a server.')}</p>
+<p class="small muted">${L('এই ডিভাইসে সংরক্ষিত সেশন','Sessions saved on this device')}: <b id="savedN">${N(savedKeys().length)}</b></p>
+<button class="btn sm danger" data-wipeall="1">🗑 ${L('এই ডিভাইসের সব KSA Compass ডেটা মুছুন','Erase all KSA Compass data on this device')}</button></details>`;
+let facCodes='';
+function savedKeys(){const a=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith(PFX+'data:'))a.push(k)}}catch(_){}return a}
+function agg(){
+  const rows=facCodes.split(/\s+/).map(s=>s.trim()).filter(Boolean);
+  const ok=rows.map(s=>s.match(/^KSA1-([0-5]{18})-([0-5]{18})-([01]{5})$/)).filter(Boolean);
+  if(!rows.length)return '';
+  const bad=rows.length-ok.length;
+  let h=`<p class="small muted" style="margin-top:12px">${L('বৈধ কোড','Valid codes')}: <b>${N(ok.length)}</b>${bad?` · ${L('অবৈধ','Invalid')}: ${N(bad)}`:''}</p>`;
+  if(ok.length<5)return h+`<div class="note">${L('গোপনীয়তার জন্য অন্তত ৫টি বৈধ কোড প্রয়োজন।','At least 5 valid codes are needed to protect anonymity.')}</div>`;
+  const avg=(idx,part)=>{const v=ok.map(m=>+m[part][idx]).filter(x=>x>0);return v.length?v.reduce((a,b)=>a+b,0)/v.length:0};
+  const f1=x=>N(x.toFixed(1));
+  const comps=ALL.map((c,i)=>({c,cur:avg(i,1),tgt:avg(i,2)})).map(o=>({...o,gap:Math.max(0,o.tgt-o.cur)}));
+  const indN=[0,1,2,3,4].map(k=>ok.filter(m=>m[3][k]==='1').length);
+  const indL=indicators();
+  h+=`<div class="grid2 block"><div class="card"><h3>${L('সেশন সম্পন্নের সূচক (দলগত)','Session completion (group)')}</h3>${indL.map((x,k)=>`<div class="fac-bars"><div class="r"><span>${L(x[1],x[2])}</span><div class="bar" style="height:14px"><i style="width:${indN[k]/ok.length*100}%"></i></div><b>${N(Math.round(indN[k]/ok.length*100))}%</b></div></div>`).join('')}</div>
+  <div class="card"><h3>${L('দলের শীর্ষ ৫ উন্নয়নের ক্ষেত্র','Group\'s top 5 development areas')}</h3><ol>${[...comps].sort((a,b)=>b.gap-a.gap).slice(0,5).map(o=>`<li><b>${esc(nm(o.c))}</b> · ${L('গড় Gap','avg gap')} ${f1(o.gap)}</li>`).join('')}</ol><p class="small muted">${L('পরবর্তী প্রশিক্ষণ পরিকল্পনায় এগুলো কাজে লাগাতে পারেন।','Use these to shape follow-up training.')}</p></div></div>
+  <div class="card"><h3>${L('গড় বর্তমান ও লক্ষ্য স্কোর','Average current and target scores')}</h3>${DIMS.map(d=>`<div class="dimlabel">${nm(KSA[d])}</div>`+comps.filter(o=>o.c.dim===d).map(o=>`<div class="fac-bars"><div class="r"><span>${esc(nm(o.c))}</span><div class="track"><span class="c" style="width:${o.cur*20}%"></span><span class="t" style="left:calc(${o.tgt*20}% - 2px)"></span></div><span class="small">${f1(o.cur)} → ${f1(o.tgt)}</span></div></div>`).join('')).join('')}</div>`;
+  return h;
+}
+
+/* ---------- render ---------- */
+function render(keepScroll){
+  const y=window.scrollY;
+  document.documentElement.lang=S.lang;
+  $('#main').innerHTML=(V[view]||V.home)();
+  $('#lbn').classList.toggle('on',S.lang==='bn');$('#len').classList.toggle('on',S.lang==='en');
+  $('#tagline').textContent=L('নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও','Know yourself, build yourself, transform the state');
+  $('#sidLabel').textContent=L('সেশন আইডি','Session ID');
+  $('#presentLbl').textContent=L('স্লাইড','Slides');
+  $('#sid').placeholder=L('ঐচ্ছিক, যেমন FTC-78','optional, e.g. FTC-78');
+  if($('#saved').textContent)$('#saved').textContent=L('✓ সংরক্ষিত','✓ Saved');
+  updNav();
+  if(keepScroll)window.scrollTo(0,y);
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h==='slides'){openDeck();return}
+  if(!$('#deck').hidden)closeDeck(true);
+  view=h==='johari'?'m1':V[h]?h:'home';
+  render();window.scrollTo(0,0);
+  if(h==='johari')setTimeout(()=>document.getElementById('johari')?.scrollIntoView(),50);
+}
+
+/* ---------- slides ---------- */
+const IMG=n=>`img/${n}.jpg`;
+const SL=[
+ ()=>`<div class="s-title"><div class="kick">Experiential Learning Session · Self-Transformation Journey</div><h1>KNOW THYSELF</h1><h2>নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও</h2><p class="bigq">"The quality of public service begins with the quality of the person behind it."</p><div class="pp">${PILLARS.map(p=>`<span><b>${p[0]}</b> ${p[1]}</span>`).join('')}</div></div>`,
+ ()=>`<h2 class="sh">সেশনের উদ্দেশ্য</h2><p class="sub">দুই ঘণ্টা শেষে অংশগ্রহণকারীরা যেন...</p><div class="sobj">${OBJ.map(o=>`<div><b>${o[0]}</b><span>${o[1]}</span></div>`).join('')}</div>`,
+()=>`<div class="bloomS"><img src="${IMG('bloom')}" alt="Bloom's Taxonomy"><div><div class="kick">Bloom's Taxonomy</div><h2 class="sh">শেখা ধাপে ধাপে ওপরে ওঠে</h2><div class="bl">${[['Create','#c0392b','নিজের KSA দাবি ও Action Plan তৈরি'],['Evaluate','#e67e22','নৈতিক দ্বিধায় সিদ্ধান্ত ও নিজের মূল্যায়ন'],['Analyze','#d4a017','KSA Gap বিশ্লেষণ'],['Apply','#2e9e4f','মাইন্ড ম্যাপ ও Johari অনুশীলন'],['Understand','#1f6fd1','Self-awareness ও EI বোঝা'],['Remember','#6a2fa6','KSA ও নৈতিক ভিত্তি চেনা']].map(x=>`<div><b style="background:${x[1]}">${x[0]}</b><span>${x[2]}</span></div>`).join('')}</div><p class="ask">আজ আমরা মনে রাখা থেকে শুরু করে নিজের পরিকল্পনা তৈরি পর্যন্ত যাব।</p></div></div>`,
+()=>`<div class="f1070"><div><div class="kick">কার্যকর প্রশিক্ষণের সূত্র</div><p class="big"><span style="color:#1f6fd1">১০% নলেজ</span> + <span style="color:#23904d">২০% স্কিল</span> + <span style="color:#e07a12">৭০% এটিচিউড</span></p><p class="msg" style="font-size:1.35em">জ্ঞান জানায়, দক্ষতা সক্ষম করে, আর মনোভাব কাজের ধরন ও ফলাফল বদলে দেয়। তাই এই সেশনের সবচেয়ে বড় বিনিয়োগ মনোভাব পরিবর্তনে।</p></div><div class="bars">${[['জ্ঞান জানায়','Knowledge · তথ্য ও ধারণা',10,'#1f6fd1','১০%'],['দক্ষতা সক্ষম করে','Skill · কাজের ক্ষমতা',20,'#23904d','২০%'],['মনোভাব বদলে দেয়','Attitude · দৃষ্টিভঙ্গি, আচরণ ও ফলাফল',70,'#e07a12','৭০%']].map(x=>`<div><b>${x[0]}<small>${x[1]}</small></b><div class="tr"><i style="width:${x[2]}%;background:${x[3]}"></i><span style="color:${x[3]}">${x[4]}</span></div></div>`).join('')}<p class="hint" style="margin-top:1em">উৎস: MCLT বুকলেট (৩০তম PPMC), পৃষ্ঠা ০৩</p></div></div>`,
+()=>`<h2 class="sh">তিন ডোমেইন: কোন ক্রিয়ায় কোন শিখন বোঝায়</h2><p class="sub">ক্রিয়াপদই ঠিক করে দেয় দাবিটি জ্ঞান, দক্ষতা না মনোভাবের। ক্রিয়াবিশেষণ যোগ করলে আচরণটা মাপা যায়।</p><div class="dom3">${['K','S','A'].map(d=>{const c=CLAIM[d],m={K:['Cognitive · Learning by Understanding','কী? কীভাবে? কেন?','কুইজ, মৌখিক ব্যাখ্যা'],S:['Psychomotor · Learning by Doing','দেখা → করা → নিজে তৈরি','ডেমো, প্রোটোটাইপ, পিয়ার রেটিং'],A:['Affective · Learning by Feeling & Valuing','সচেতনতা → অঙ্গীকার → নৈতিকতা','রিফ্লেকশন, অঙ্গীকারপত্র, আচরণ']}[d];return `<div style="--c:${c.c}"><h3>${d} · ${c.n}<small>${m[0]}</small></h3><div class="bd"><div class="lb">ধাপ</div>${m[1]}<div class="lb">মূল ক্রিয়াপদ</div><div class="vb">${c.v.slice(0,4).map(v=>`<span>${v}</span>`).join('')}</div><div class="lb">ক্রিয়াবিশেষণ</div><div class="vb ad">${c.a.slice(0,2).map(v=>`<span>${v}</span>`).join('')}</div><div class="ex">"${c.ex}"</div></div></div>`}).join('')}</div>`,
+()=>`<h2 class="sh">KSA দাবি ও কর্মস্থলে প্রয়োগ</h2><div class="clf"><span>আমি</span><em>+</em><span>ক্রিয়াবিশেষণ</span><em>+</em><span>বিষয়</span><em>+</em><span>ক্রিয়াপদ</span><em>→</em><span style="background:var(--gl)">অফিসে ফিরে কী করব, কবে</span></div><table class="cltab">${['K','S','A'].map(d=>`<tr><td><span class="dd" style="background:${CLAIM[d].c}">${d}</span></td><td>${CLAIM[d].ex}</td><td>${CLAIM[d].app}</td></tr>`).join('')}</table><p class="foot">"The finest civil servants think conceptually, act procedurally, and lead affectively."</p>`,
+ ()=>split('mirror','Who Am I?','আমি কে?','আয়নায় যাকে দেখি, সে কি আমার পুরো পরিচয়? পদ, পোশাক আর পদবির আড়ালে যে মানুষটি, জনসেবার মান তাকেই দিয়ে শুরু।','২০টি বাক্যে লিখুন: "আমি ..."'),
+ ()=>split('iceberg','Understanding Self','নিজেকে বোঝা','অন্যরা দেখে আমার আচরণ, কথা ও কাজ। কিন্তু তার নিচে লুকিয়ে আছে চিন্তা, অনুভূতি, মূল্যবোধ, বিশ্বাস ও অচেতন অভ্যাস। আচরণ বদলাতে হলে গভীরে যেতে হয়।','আমার আচরণের নিচে কোন মূল্যবোধ কাজ করছে?'),
+ ()=>split('selfawareness','Self-Awareness','আত্ম-সচেতনতার দিকগুলো','আত্মদর্শন, আবেগীয় বুদ্ধিমত্তা, সততা, মূল্যবোধের সামঞ্জস্য, জবাবদিহি ও ব্যক্তিগত বিকাশ: সবই নিজেকে জানার অংশ।','এর কোনটিতে আমি সবচেয়ে দুর্বল?'),
+ ()=>split('mindmap','Mind Mapping','নিজের ভেতরের জগৎকে চোখের সামনে আনা','মাইন্ড ম্যাপ চিন্তাকে সাজায়। মাঝখানে "আমি", চারপাশে আমার শিকড়, মূল্যবোধ, শক্তি, দুর্বলতা ও স্বপ্ন।','মাঝখানে "আমি" রেখে কোন শাখায় আমি সবচেয়ে কম জানি?'),
+ ()=>`<h2 class="sh">ME – The Future Public Servant</h2><p class="sub">ছয়টি শাখা, ছয়টি অনুসন্ধানের প্রশ্ন</p><div class="branches">${[['Roots · Who am I?','আমার পরিবার, সমাজ ও বেড়ে ওঠা আমাকে কী শিখিয়েছে?'],['Values','কোন মূল্যবোধ আমার সিদ্ধান্তকে পরিচালিত করে?'],['Strengths','আমার সবচেয়ে বড় তিনটি শক্তি কী?'],['Areas to grow','কী আমাকে রাগিয়ে দেয় বা দুর্বল করে?'],['Aspirations','আমি কেমন কর্মকর্তা হিসেবে পরিচিত হতে চাই?'],['Relationships','অন্যরা আমাকে কীভাবে দেখে? (Johari Window)']].map((b,i)=>`<div style="--c:${['#4a1d7a','#c9a227','#2e7d4f','#b3541e','#6a2fa6','#1f6f8b'][i]}"><b>${b[0]}</b><span>${b[1]}</span></div>`).join('')}</div>`,
+ ()=>`<h2 class="sh">Emotional Intelligence: একটি বাস্তব উদাহরণ</h2><p class="case">একজন নাগরিক আপনার অফিসে এসে উত্তেজিতভাবে অভিযোগ করলেন: তিন সপ্তাহেও তাঁর ফাইল নিষ্পত্তি হয়নি। আপনার প্রতিক্রিয়া কী হবে?</p><div class="abc"><div>A. তাঁকে ধমক দেওয়া</div><div>B. অধীনস্থ কর্মচারীকে সঙ্গে সঙ্গে দোষারোপ করা</div><div class="right">C. অভিযোগ শুনে বিষয়টি যাচাই করে সমাধানের উদ্যোগ নেওয়া</div></div><p class="reveal">Emotional Intelligence মানে আবেগহীন হওয়া নয়; আবেগকে নিয়ন্ত্রণ করে দায়িত্বশীল আচরণ করতে পারা।</p><p class="hint">আগে অংশগ্রহণকারীদের উত্তর নিন, তারপর → চাপুন</p>`,
+ ()=>`<h2 class="sh">পাঁচটি Ethical Foundation</h2><div class="found">${[['Integrity','ব্যক্তিগত লাভের জন্য সরকারি দায়িত্ব ব্যবহার না করা'],['Impartiality','দল, ধর্ম, পরিচয় বা ব্যক্তিগত সম্পর্কের ঊর্ধ্বে থেকে দায়িত্ব পালন'],['Accountability','নিজের সিদ্ধান্তের জন্য জবাবদিহি করা'],['Empathy','সাধারণ নাগরিকের সমস্যা অনুভব করা'],['Public Interest','ব্যক্তি বা ঊর্ধ্বতনের সুবিধার চেয়ে জনস্বার্থকে অগ্রাধিকার দেওয়া']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><p class="foot">"When I do good, I feel good; when I do bad, I feel bad, and that is my religion." — Abraham Lincoln</p>`,
+ ()=>split('moral','Moral Communities','আমার দায় কার কার প্রতি?','নিজে, পরিবার, বন্ধু থেকে শুরু করে নিয়োগকর্তা, নাগরিক, পেশা, দেশ, ভবিষ্যৎ প্রজন্ম ও সমগ্র প্রাণ। দুর্নীতির চাপ সাধারণত আসে ভেতরের বৃত্ত থেকে।','কোন বৃত্তের টান আমাকে সবচেয়ে বেশি পরীক্ষায় ফেলে?'),
+ ()=>split('ecology','The Ecology of Ethics','ভেতরের টানাপোড়েন','ভালো আর মন্দ, স্বার্থ আর পরোপকার, ক্ষমতা আর কর্তব্য: সবার মধ্যেই আছে। বিবেক, ধর্ম, সমাজ ও আইন সেগুলো নিয়ন্ত্রণ করে।','"Conscience is a fragile thing… it needs support from institutions." — Zaleznik'),
+ ()=>`<h2 class="sh">What I Value and Believe In</h2><p class="sub">একজন জ্যেষ্ঠ কর্মকর্তার বিশ্বাসের ঘোষণা</p><div class="credoS">${credoHtml()}</div><p class="foot">আপনার নিজের বিশ্বাসের ঘোষণা কী?</p>`,
+ ()=>`<h2 class="sh">Stop · Start · Continue</h2><p class="sub">Personal Development Action Plan: একটি নমুনা</p><div class="sscS">${SSC.map(x=>`<div><b>${x[1]}</b><span>${x[3]}</span></div>`).join('')}</div>`,
+ ()=>split('road','My Future Self','পাঁচ বছর পর আমি কোথায়?','পথ লম্বা ও আঁকাবাঁকা। ৩০, ৬০ ও ৯০ দিনের ছোট লক্ষ্যই আমাকে কাঙ্ক্ষিত কর্মকর্তা হওয়ার দিকে নিয়ে যাবে।','আমি কেমন কর্মকর্তা হিসেবে পরিচিত হতে চাই?'),
+ ()=>`<div class="lettersl"><img src="${IMG('letter')}" alt=""><div><h2 class="sh">Dear Future Me,</h2><p>আজ আমি সরকারি চাকরিতে নতুন যাত্রা শুরু করেছি। আমি প্রতিশ্রুতি দিচ্ছি—</p><ol><li>যে মূল্যবোধ কখনো বিসর্জন দেব না: ____</li><li>যে অভ্যাসটি গড়ে তুলব: ____</li><li>যে দুর্বলতা নিয়ে কাজ করব: ____</li><li>একজন নাগরিক যেন আমার আচরণে যে গুণটি অনুভব করেন: ____</li><li>পাঁচ বছর পর আমি নিজেকে যেভাবে দেখতে চাই: ____</li></ol><p class="hint">সেশনের সবচেয়ে আবেগপূর্ণ ও দীর্ঘমেয়াদি কার্যক্রম।</p></div></div>`,
+ ()=>`<div class="closing"><div class="kick">My Civil Service Identity</div><h2>Before You Serve the Nation, Know Yourself</h2><p class="bigq">Position gives you authority, but character gives you credibility.</p><p>প্রযুক্তি আপনাকে দক্ষ করতে পারে, AI দ্রুত সিদ্ধান্তে সাহায্য করতে পারে। কিন্তু সততা, মানবিকতা, ন্যায়বিচার ও দায়িত্ববোধ আপনাকেই অর্জন করতে হবে।</p><div class="three"><b>প্রতিদিন নিজেকে তিনটি প্রশ্ন:</b><span>১. আজ আমি কী শিখলাম?</span><span>২. আজ আমার আচরণে কেউ কষ্ট পেয়েছে কি?</span><span>৩. আজ আমি সরকারি কর্মকর্তা হিসেবে মানুষের জন্য কী অবদান রেখেছি?</span></div><h3>Know Yourself. Improve Yourself. Serve the People.</h3><p class="small2">"The quality of public service begins with the quality of the person behind it."</p></div>`
+];
+const SLAPP=['','','মডিউল ১ → ৭','','মডিউল ৩ · KSA মূল্যায়ন','মডিউল ৬ · KSA দাবি','মডিউল ১ · আমি কে?','মডিউল ১ · Johari Window','মডিউল ১ · মাইন্ড ম্যাপ','মডিউল ১ · মাইন্ড ম্যাপ','মডিউল ১ · মাইন্ড ম্যাপ ও Johari','মডিউল ১ · স্তম্ভ ০২-এর দ্বিধা','মডিউল ২ · নৈতিক কম্পাস','মডিউল ২ · Moral Communities','মডিউল ২ · Ecology of Ethics','মডিউল ২ · বিশ্বাসের ঘোষণা','মডিউল ৬ · Stop·Start·Continue','মডিউল ৬ · ৩০-৬০-৯০ দিন','মডিউল ৭ · ভবিষ্যতের আমাকে চিঠি',''];
+function split(img,en,bn,msg,ask){return `<div class="split"><img src="${IMG(img)}" alt="${esc(en)}"><div><div class="kick">${en}</div><h2 class="sh">${bn}</h2><p class="msg">${msg}</p>${ask?`<p class="ask">${ask}</p>`:''}</div></div>`}
+let si=0,revealed=false;
+function showSlide(){const st=$('#stage');st.innerHTML=`<div class="slide">${SL[si]()}${SLAPP[si]?`<span class="appref">📝 অ্যাপে: ${SLAPP[si]}</span>`:''}</div>`;revealed=false;$('#dNum').textContent=N(si+1)+' / '+N(SL.length);try{sessionStorage.setItem('ksaSlide',si)}catch(_){}}
+function step(d){const r=$('#stage .reveal');if(d>0&&r&&!revealed){r.classList.add('on');revealed=true;return}si=Math.max(0,Math.min(SL.length-1,si+d));showSlide()}
+function openDeck(){const dk=$('#deck');try{si=+(sessionStorage.getItem('ksaSlide')||0)}catch(_){si=0}if(!(si>=0&&si<SL.length))si=0;dk.hidden=false;document.body.style.overflow='hidden';showSlide()}
+function closeDeck(fromRoute){$('#deck').hidden=true;document.body.style.overflow='';if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(!fromRoute)location.hash='#home'}
+$('#dPrev').onclick=()=>step(-1);$('#dNext').onclick=()=>step(1);$('#dClose').onclick=()=>closeDeck();
+$('#dFull').onclick=()=>{document.fullscreenElement?document.exitFullscreen():$('#deck').requestFullscreen?.().catch(()=>{})};
+$('#stage').addEventListener('click',e=>{if(e.target.closest('a,button'))return;step(e.clientX<window.innerWidth/3?-1:1)});
+document.addEventListener('keydown',e=>{if($('#deck').hidden)return;
+  if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();step(1)}
+  else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();step(-1)}
+  else if(e.key==='Home'){si=0;showSlide()}else if(e.key==='End'){si=SL.length-1;showSlide()}
+  else if(e.key==='f'||e.key==='F')$('#dFull').click();else if(e.key==='Escape'&&!document.fullscreenElement)closeDeck()});
+
+/* ---------- events ---------- */
+const M=$('#main');
+M.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.dataset.k){set(t.dataset.k,t.value);
+    if(view==='m1'&&(t.dataset.k.startsWith('who'))){$('#mmBox').innerHTML=mindmap()}
+    if(view==='m2'&&t.dataset.k.endsWith('.a'))$('#compassBox').innerHTML=compass();
+    if(t.dataset.k.startsWith('claims.')){const d=t.dataset.k.split('.')[1],el=$('#cprev-'+d);if(el)el.innerHTML=esc(claimText(d))||`<span class="muted">${L('নমুনা','Example')}: ${CLAIM[d].ex}</span>`}
+    if(t.dataset.k==='name'&&view==='home'){}
+  }
+  if(t.dataset.pk){const [i,k]=t.dataset.pk.split('.');S.plans[i][k]=t.value;save()}
+  if(t.id==='codes')facCodes=t.value;
+});
+M.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id==='pick'){const roll=parseInt(t.value,10);const p=PARTS.find(x=>x[0]===roll||x[1].toLowerCase()===t.value.trim().toLowerCase());
+    if(!p){toast(L('তালিকায় পাওয়া যায়নি','Not found in the list'));return}
+    S.name=p[1];S.roll=String(p[0]);S.desig=p[2];S.batch=L(BATCH[0],BATCH[1]);
+    if(!sid){try{localStorage.removeItem(key(''))}catch(_){}sid='82FTC-'+p[0];$('#sid').value=sid}
+    save();render(true);toast(L('স্বাগতম, ','Welcome, ')+p[1]);return}
+  if(t.dataset.tgt){const x={...r(t.dataset.tgt)};x.tgt=+t.value;S.ksa[t.dataset.tgt]=x;save();render(true)}
+  if(t.dataset.pk&&$('#road'))$('#road').innerHTML=road();
+  if(t.hasAttribute('data-incl')){S.ai.inclValues=t.checked;save();render(true)}
+  if(t.id==='consent'){$('#codeBox').innerHTML=t.checked?`<p class="small" style="margin-top:10px">${L('আপনার বেনামি কোড:','Your anonymous code:')}</p><div class="code">${anonCode()}</div><button class="btn sm gold" style="margin-top:8px" data-copycode="1">📋 ${L('কোড কপি করুন','Copy code')}</button>`:''}
+  if(t.dataset.import&&t.files[0]){const fr=new FileReader();fr.onload=()=>{try{const d=JSON.parse(fr.result);if(!d||!Array.isArray(d.who))throw 0;localStorage.setItem(key(sid),JSON.stringify(d));S=load(sid);render();toast(L('ব্যাকআপ ফেরত আনা হয়েছে','Backup restored'))}catch(_){toast(L('ফাইলটি সঠিক নয়','Invalid file'))}};fr.readAsText(t.files[0])}
+});
+function addItem(field){
+  const el=$('#add-'+field);const v=el.value.trim();if(!v)return;
+  if(!S[field].includes(v))S[field].push(v);save();render(true);setTimeout(()=>$('#add-'+field)?.focus(),0);
+}
+M.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.add){e.preventDefault();addItem(e.target.dataset.add)}});
+M.addEventListener('click',e=>{
+  const b=e.target.closest('button,[data-print]');if(!b)return;const d=b.dataset;
+  if(d.addbtn)addItem(d.addbtn);
+  else if(d.del){S[d.del].splice(+d.i,1);save();render(true)}
+  else if(d.sug){if(!S[d.sug].includes(d.v))S[d.sug].push(d.v);save();render(true)}
+  else if(d.tab){tab=d.tab;render(true)}
+  else if(d.moral){toggleMoral(d.moral)}
+  else if(d.rate){const x={...r(d.rate)};x[d.f]=+d.v;if(x.tgt&&x.tgt<x.cur)x.tgt=x.cur;S.ksa[d.rate]=x;save();render(true)}
+  else if(d.quick){ALL.forEach(c=>{const x={...r(c.id)};if(x.cur){x.tgt=Math.min(5,x.cur+1)}S.ksa[c.id]=x});save();render(true);toast(L('লক্ষ্য বসানো হয়েছে, প্রয়োজনমতো বদলান','Targets set; adjust as needed'))}
+  else if(d.ailang){S.ai.lang=d.ailang;save();render(true)}
+  else if(d.copyp)copy(prompts()[+d.copyp][1]);
+  else if(d.addplan){S.plans.push({comp:'',dim:'',gap:'',action:'',tl:'30',ind:'',ev:'',out:''});save();render(true)}
+  else if(d.fromgap){const c=ALL.find(x=>x.id===d.fromgap);S.plans.push({comp:nm(c),dim:c.dim,gap:L(`${c.bn}: বর্তমান ${N(r(c.id).cur)} থেকে লক্ষ্য ${N(r(c.id).tgt)}`,`${c.en}: from ${r(c.id).cur} to ${r(c.id).tgt}`),action:'',tl:gapOf(c.id)>=2?'90':'60',ind:'',ev:'',out:''});save();render(true);toast(L('পরিকল্পনা যোগ হয়েছে, এখন Action লিখুন','Plan added; now write the action'))}
+  else if(d.samples){SAMPLES.forEach(s=>S.plans.push({comp:P(s.comp),dim:s.dim,gap:P(s.gap),action:P(s.action),tl:s.tl,ind:P(s.ind),ev:P(s.ev),out:P(s.out)}));save();render(true);toast(L('নমুনা যোগ হয়েছে; নিজের মতো করে সম্পাদনা করুন','Samples added; edit them to make them yours'))}
+  else if(d.delplan){confirmBox(L('এই পরিকল্পনাটি মুছবেন?','Delete this plan?'),()=>{S.plans.splice(+d.delplan,1);save();render(true)})}
+  else if(d.pdim){S.plans[+d.pdim].dim=d.v;save();render(true)}
+  else if(d.ptl){S.plans[+d.ptl].tl=d.v;save();render(true)}
+  else if(d.print){$('#printArea').innerHTML=portfolio();setTimeout(()=>window.print(),150)}
+  else if(d.preview){openModal(`<div style="max-height:80vh;overflow:auto">${portfolio()}</div><div class="row" style="margin-top:12px"><button class="btn gold" data-mprint="1">📄 ${L('PDF / প্রিন্ট','PDF / Print')}</button><button class="btn ghost" data-close="1">${L('বন্ধ করুন','Close')}</button></div>`,true)}
+  else if(d.export){const blob=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`ksa-compass-${(sid||'portfolio').replace(/[^\w-]/g,'')}.json`;document.body.appendChild(a);a.click();a.remove()}
+  else if(d.wipe){confirmBox(L('এই ডিভাইস থেকে আপনার সব লেখা ও স্কোর মুছে যাবে। আগে PDF সংরক্ষণ করেছেন তো?','All your writing and scores will be erased from this device. Have you saved your PDF first?'),()=>{try{localStorage.removeItem(key(sid))}catch(_){}const lang=S.lang;S=blank();S.lang=lang;location.hash='#home';render();toast(L('মুছে ফেলা হয়েছে','Erased'))})}
+  else if(d.copycode)copy(anonCode());
+  else if(d.lettertpl){const t=L('Dear Future Me,\nআজ আমি সরকারি চাকরিতে নতুন যাত্রা শুরু করেছি।\nআমি প্রতিশ্রুতি দিচ্ছি—\n১. যে মূল্যবোধ কখনো বিসর্জন দেব না: \n২. যে অভ্যাসটি গড়ে তুলব: \n৩. যে দুর্বলতা নিয়ে কাজ করব: \n৪. একজন নাগরিক যেন আমার আচরণে যে গুণটি অনুভব করেন: \n৫. পাঁচ বছর পর আমি নিজেকে যেভাবে দেখতে চাই: \n','Dear Future Me,\nToday I begin my journey in public service.\nI promise—\n1. The value I will never give up: \n2. The habit I will build: \n3. The weakness I will work on: \n4. The quality a citizen should feel in my behaviour: \n5. How I want to see myself in five years: \n');S.letter=S.letter.trim()?S.letter+'\n\n'+t:t;save();render(true)}
+  else if(d.wipeall){confirmBox(L('এই ব্রাউজারে সংরক্ষিত সব সেশনের লেখা ও স্কোর স্থায়ীভাবে মুছে যাবে। নিশ্চিত?','All sessions\' writing and scores saved in this browser will be permanently erased. Are you sure?'),()=>{const n=savedKeys();n.forEach(k=>{try{localStorage.removeItem(k)}catch(_){}});try{localStorage.removeItem(PFX+'lastSid')}catch(_){}clearTimeout(saveT);const lang=S.lang;sid='';$('#sid').value='';S=blank();S.lang=lang;render(true);toast(L('মুছে ফেলা হয়েছে: ','Erased: ')+N(n.length)+L(' টি সেশন',' sessions'))})}
+  else if(d.agg){facCodes=$('#codes').value;$('#aggBox').innerHTML=agg()}
+});
+function toggleMoral(id){const a=S.moral.sel;const i=a.indexOf(id);i<0?a.push(id):a.splice(i,1);save();render(true)}
+M.addEventListener('click',e=>{const c=e.target.closest('circle[data-moral]');if(c)toggleMoral(c.dataset.moral)});
+function openModal(html,wide){const m=$('#modal');$('#modalBody').innerHTML=html;$('#modalBody').style.maxWidth=wide?'1000px':'520px';m.classList.add('on')}
+function closeModal(){const m=$('#modal');const wasMM=!!m.querySelector('#mmIn');m.classList.remove('on');if(wasMM&&view==='m1')render(true)}
+function confirmBox(msg,yes){openModal(`<p style="font-size:17px">${esc(msg)}</p><div class="row"><button class="btn danger" data-yes="1">${L('হ্যাঁ','Yes')}</button><button class="btn ghost" data-close="1">${L('না','No')}</button></div>`);$('#modal')._yes=yes}
+const MMF={who:['আমি কে?','Who am I?','আমি ...','I am ...'],values:['মূল্যবোধ','Values','যেমন: সততা','e.g. honesty'],strengths:['শক্তি','Strengths','যেমন: ধৈর্য','e.g. patience'],aspirations:['আকাঙ্ক্ষা','Aspirations','যেমন: নাগরিকবান্ধব কর্মকর্তা হওয়া','e.g. a citizen-friendly officer'],weaknesses:['উন্নয়নের জায়গা','Areas to grow','যেমন: জনসমক্ষে কথা বলা','e.g. public speaking']};
+function mmItems(f){return f==='who'?S.who.map((v,i)=>[v,i]).filter(x=>x[0].trim()):S[f].map((v,i)=>[v,i])}
+function mmEdit(f){
+  if(f==='name'){openModal(`<h3>${L('আপনার নাম','Your name')}</h3><input id="mmIn" value="${esc(S.name)}" placeholder="${L('নাম লিখুন','Your name')}"><div class="row" style="margin-top:12px"><button class="btn" data-mmsave="name">${L('সংরক্ষণ','Save')}</button><button class="btn ghost" data-close="1">${L('বন্ধ','Close')}</button></div>`);setTimeout(()=>$('#mmIn').focus(),30);return}
+  const m=MMF[f];
+  openModal(`<h3>✎ ${L(m[0],m[1])}</h3>
+  <div class="chips">${mmItems(f).map(([v,i])=>`<span class="chip">${esc(v)}<button data-mmdel="${f}" data-i="${i}" aria-label="${L('মুছুন','Remove')}">×</button></span>`).join('')||`<span class="muted small">${L('এখনো কিছু নেই','Nothing yet')}</span>`}</div>
+  <div class="addrow"><input id="mmIn" data-mmf="${f}" placeholder="${esc(L(m[2],m[3]))}"><button class="btn sm" data-mmadd="${f}">+ ${L('যোগ','Add')}</button></div>
+  <p class="small muted">${L('লিখে Enter চাপুন; একাধিক যোগ করতে পারবেন।','Type and press Enter; you can add several.')}</p>
+  <div class="row" style="margin-top:8px"><button class="btn" data-close="1">${L('শেষ','Done')}</button></div>`);
+  setTimeout(()=>$('#mmIn')?.focus(),30);
+}
+function mmAdd(f){const v=$('#mmIn').value.trim();if(!v)return;
+  if(f==='who'){let i=S.who.findIndex(x=>!x.trim());if(i<0){S.who.push(v)}else S.who[i]=v}
+  else if(!S[f].includes(v))S[f].push(v);
+  save();mmEdit(f);if($('#mmBox'))$('#mmBox').innerHTML=mindmap()}
+$('#main').addEventListener('click',e=>{const g=e.target.closest('[data-mm]');if(g)mmEdit(g.dataset.mm)});
+$('#main').addEventListener('keydown',e=>{const g=e.target.closest?.('[data-mm]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mmEdit(g.dataset.mm)}});
+$('#modal').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='mmIn'){e.preventDefault();e.target.dataset.mmf?mmAdd(e.target.dataset.mmf):$('[data-mmsave]')?.click()}});
+$('#modal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.mmadd)mmAdd(b.dataset.mmadd);
+  else if(b.dataset.mmdel){const f=b.dataset.mmdel,i=+b.dataset.i;if(f==='who')S.who[i]='';else S[f].splice(i,1);save();mmEdit(f);$('#mmBox').innerHTML=mindmap()}
+  else if(b.dataset.mmsave){S.name=$('#mmIn').value.trim();save();closeModal()}});
+$('#modal').addEventListener('click',e=>{
+  const b=e.target.closest('button');
+  if(e.target.id==='modal'||b?.dataset.close)closeModal();
+  else if(b?.dataset.yes){closeModal();$('#modal')._yes?.()}
+  else if(b?.dataset.mprint){closeModal();$('#printArea').innerHTML=portfolio();setTimeout(()=>window.print(),150)}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{S.lang=b.dataset.lang;save();render(true)}));
+const sidIn=$('#sid');sidIn.value=sid;
+sidIn.addEventListener('change',()=>{
+  const nid=sidIn.value.trim().slice(0,40);const lang=S.lang;
+  sid=nid;S=load(sid);if(!S.updated)S.lang=lang;
+  try{localStorage.setItem(PFX+'lastSid',sid)}catch(_){}
+  render();toast(sid?L('সেশন আইডি: ','Session ID: ')+sid:L('ডিফল্ট সেশন','Default session'));
+});
+window.addEventListener('beforeprint',()=>{if(!$('#printArea').innerHTML)$('#printArea').innerHTML=portfolio()});
+window.addEventListener('afterprint',()=>{$('#printArea').innerHTML=''});
+
+/* ---- Voice typing (browser speech recognition) ---- */
+(function(){
+  const box=$('#vmic'),go=$('#vgo'),vl=$('#vl');
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let target=null,rec=null,on=false,hideT=null;
+  let vlang='';try{vlang=localStorage.getItem(PFX+'voiceLang')||''}catch(_){}
+  const lang=()=>vlang||(S.lang==='en'?'en-US':'bn-BD');
+  const paint=()=>{vl.textContent=lang()==='bn-BD'?'বাং':'EN';go.title=L(on?'থামাতে চাপুন':'বলে লিখুন','Voice typing');vl.title=L('ভাষা বদলান (বাংলা/English)','Switch language (Bangla/English)')};
+  const ok=el=>el&&((el.tagName==='TEXTAREA'&&el.id!=='codes')||(el.tagName==='INPUT'&&(!el.type||el.type==='text'||el.type==='search')&&el.id!=='sid'&&el.id!=='pick'));
+  function place(){if(!target||!document.contains(target)){hide();return}
+    const r=target.getBoundingClientRect();if(!r.width){hide();return}
+    const ta=target.tagName==='TEXTAREA';box.classList.add('on');const bw=box.offsetWidth,bh=box.offsetHeight;
+    box.style.left=(scrollX+r.right-bw-(ta?20:6))+'px';box.style.top=(scrollY+(ta?r.bottom-bh-6:r.top+(r.height-bh)/2))+'px'}
+  function hide(){if(on)return;box.classList.remove('on')}
+  function stop(){on=false;box.classList.remove('rec');if(rec)try{rec.stop()}catch(_){};paint()}
+  function insert(t){if(!target||!document.contains(target))return;const el=target;
+    const a=el.selectionStart??el.value.length,b=el.selectionEnd??el.value.length;
+    const pre=el.value.slice(0,a);t=t.trim();if(!t)return;if(pre&&!/\s$/.test(pre))t=' '+t;
+    el.setRangeText(t,a,b,'end');el.dispatchEvent(new Event('input',{bubbles:true}));place()}
+  function start(){
+    if(!SR){toast(L('এই ব্রাউজারে ভয়েস টাইপিং নেই। Google Chrome বা Microsoft Edge ব্যবহার করুন।','Voice typing is not available in this browser. Please use Google Chrome or Microsoft Edge.'));return}
+    rec=new SR();rec.lang=lang();rec.continuous=true;rec.interimResults=false;
+    rec.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)insert(e.results[i][0].transcript)};
+    rec.onerror=e=>{const m={'not-allowed':L('মাইক্রোফোনের অনুমতি দিন (ঠিকানা বারের 🔒 বা 🎤 চিহ্নে ক্লিক করুন)।','Please allow microphone access (click the 🔒 or 🎤 icon in the address bar).'),'service-not-allowed':L('মাইক্রোফোনের অনুমতি দিন।','Please allow microphone access.'),'network':L('ভয়েস টাইপিংয়ের জন্য ইন্টারনেট সংযোগ লাগে।','Voice typing needs an internet connection.'),'no-speech':L('কোনো কথা শোনা যায়নি, আবার চেষ্টা করুন।','No speech heard, please try again.'),'audio-capture':L('মাইক্রোফোন পাওয়া যায়নি।','No microphone found.')}[e.error];if(m)toast(m);if(e.error!=='no-speech')stop()};
+    rec.onend=()=>{if(on){try{rec.start()}catch(_){stop()}}};
+    try{rec.start();on=true;box.classList.add('rec');paint();toast(L('বলুন... শেষ হলে 🎤 আবার চাপুন','Speak... press 🎤 again to stop'))}catch(_){stop()}
+  }
+  box.addEventListener('mousedown',e=>e.preventDefault());
+  go.addEventListener('click',()=>{if(target)target.focus();on?stop():start()});
+  vl.addEventListener('click',()=>{vlang=lang()==='bn-BD'?'en-US':'bn-BD';try{localStorage.setItem(PFX+'voiceLang',vlang)}catch(_){}
+    const was=on;if(was)stop();paint();toast(vlang==='bn-BD'?'ভয়েস টাইপিং: বাংলা':'Voice typing: English');if(was)setTimeout(start,250)});
+  document.addEventListener('focusin',e=>{const el=e.target;if(box.contains(el))return;
+    if(ok(el)){clearTimeout(hideT);if(on&&el!==target)stop();target=el;paint();place()}else if(!on)hide()});
+  document.addEventListener('focusout',()=>{clearTimeout(hideT);hideT=setTimeout(()=>{if(!on&&!box.contains(document.activeElement)&&!ok(document.activeElement))hide()},200)});
+  window.addEventListener('scroll',()=>{if(box.classList.contains('on'))place()},true);
+  window.addEventListener('resize',()=>{if(box.classList.contains('on'))place()});
+  document.addEventListener('input',e=>{if(e.target===target)place()});
+  window.addEventListener('hashchange',()=>{stop();hide()});
+  paint();
+})();
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
