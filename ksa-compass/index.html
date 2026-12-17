@@ -175,9 +175,9 @@ th{background:var(--pl);color:var(--p);font-weight:700;font-size:14px}
 .reveal.on{opacity:1}
 .slide:has(.reveal.on) .abc .right{background:#e8f5ec;border-color:var(--ok);font-weight:700}
 .hint{font-size:1em;color:var(--mut);margin-top:1em}
-.found{display:grid;gap:.6em}
-.found div{display:grid;grid-template-columns:11em 1fr;gap:1em;align-items:center;border-bottom:1px solid var(--line);padding:.5em 0}
-.found b{font-family:"Baloo Da 2";font-size:1.7em;color:var(--p)}.found span{font-size:1.45em}
+.found{display:grid;gap:.35em}
+.found div{display:grid;grid-template-columns:13em 1fr;gap:1em;align-items:center;border-bottom:1px solid var(--line);padding:.5em 0}
+.found b{font-family:"Baloo Da 2";font-size:1.7em;white-space:nowrap;color:var(--p)}.found span{font-size:1.45em}
 .foot{margin-top:1.2em;font-size:1.2em;color:var(--mut);font-style:italic}
 .credoS{font-family:Georgia,serif;font-size:1.12em;line-height:1.55;columns:2;column-gap:2.4em}
 .credoS b{color:var(--p)}
@@ -305,6 +305,33 @@ summary{cursor:pointer;font-weight:700;color:var(--p)}
 @keyframes vpulse{50%{box-shadow:0 0 0 6px #c0392b33}}
 .vmic .vl{font-weight:700;font-size:12px}
 @media print{.vmic{display:none!important}}
+.claims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.claim{border:1.5px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:12px 14px;background:#fff}
+.claim h4{margin:0 0 4px;display:flex;align-items:center;gap:8px}.claim h4 span{background:var(--c);color:#fff;border-radius:6px;padding:0 8px;font-weight:800}
+.cprev{background:#faf7ff;border-left:4px solid var(--c);border-radius:8px;padding:8px 10px;margin:8px 0;font-weight:600}
+.appref{position:absolute;top:1.2em;right:1.6em;background:var(--gl);color:#5a4300;border-radius:99px;padding:.25em .9em;font-size:1em;font-weight:600}
+.f1070{display:grid;grid-template-columns:1fr 1.4fr;gap:3em;align-items:center}
+.f1070 .big{font-size:2.2em;font-weight:800;line-height:1.3}
+.bars>div{display:grid;grid-template-columns:10em 1fr;gap:1em;align-items:center;margin:.7em 0}
+.bars b{font-size:1.25em}.bars small{display:block;color:var(--mut)}
+.bars .tr{background:#f2eefa;border-radius:.5em;height:2.8em;display:flex;align-items:center;gap:.6em}.bars .tr span{font-weight:800;font-size:1.15em}
+.bars .tr i{display:block;height:100%;border-radius:.5em;flex:none}
+.dom3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1em}
+.dom3>div{border:.12em solid #e4dcef;border-radius:.8em;overflow:hidden;background:#fff}
+.dom3 h3{margin:0;background:var(--c);color:#fff!important;padding:.5em .8em;font-size:1.35em}
+.dom3 h3 small{display:block;font-size:.62em;font-weight:500;opacity:.9}
+.dom3 .bd{padding:.5em .8em;font-size:1.05em;line-height:1.4}
+.dom3 .lb{color:var(--mut);font-size:.85em;margin-top:.35em}
+.dom3 .vb{display:flex;flex-wrap:wrap;gap:.3em;margin:.2em 0}.dom3 .vb span{background:var(--c);color:#fff;border-radius:99px;padding:.05em .6em;font-size:.9em}
+.dom3 .vb.ad span{background:transparent;color:var(--c);border:.08em solid var(--c)}
+.dom3 .ex{background:#f7f4fb;border-radius:.5em;padding:.4em .6em;margin-top:.5em;font-weight:600;font-size:.95em}
+.clf{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;font-size:1.35em;margin:.2em 0 .8em}
+.clf span{background:#f2eefa;border-radius:.4em;padding:.2em .6em;font-weight:700}.clf em{font-style:normal;color:var(--mut)}
+.cltab{width:100%;border-collapse:collapse;font-size:1.12em}.cltab td{padding:.45em .6em;border-bottom:.06em solid #e4dcef;vertical-align:top}
+.cltab .dd{color:#fff;font-weight:800;border-radius:.3em;padding:0 .45em}
+.bloomS{display:grid;grid-template-columns:.8fr 1.2fr;gap:2.5em;align-items:center;height:100%}.bloomS img{max-height:30em;width:100%;object-fit:contain}
+.bl{display:grid;gap:.45em}.bl div{display:grid;grid-template-columns:7.5em 1fr;gap:.8em;align-items:center;font-size:1.15em}
+.bl b{color:#fff;border-radius:.35em;padding:.2em .5em;text-align:center;font-size:.9em}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:50;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.on{opacity:1}
 .modal{position:fixed;inset:0;background:#1f143099;display:none;place-items:center;z-index:60;padding:16px}
@@ -458,7 +485,7 @@ const SAMPLES=[
 
 /* ---------- state ---------- */
 const PFX='ksa-compass:v1:';
-const blank=()=>({lang:'bn',ssc:{},name:'',batch:'',roll:'',desig:'',credo:{believe:'',value:'',never:'',gap:''},moral:{sel:[],text:''},eco:{pull:'',reg:''},dil:{},who:Array(20).fill(''),values:[],strengths:[],weaknesses:[],aspirations:[],
+const blank=()=>({lang:'bn',ssc:{},claims:{K:{},S:{},A:{}},name:'',batch:'',roll:'',desig:'',credo:{believe:'',value:'',never:'',gap:''},moral:{sel:[],text:''},eco:{pull:'',reg:''},dil:{},who:Array(20).fill(''),values:[],strengths:[],weaknesses:[],aspirations:[],
   johari:{open:'',blind:'',hidden:'',unknown:''},feedback:'',eth:{},echeck:'',ksa:{},rq:{},ai:{accept:'',lang:'en',inclValues:true},
   plans:[],letter:'',commit:'',updated:''});
 let sid='';
@@ -567,7 +594,24 @@ const OBJ=[
 const CREDO_TXT='I believe in progress. I believe that life is wonderful and full of opportunities. I value good health and physical fitness. I like good food. I enjoy playing tennis, badminton, billiards, table-tennis, and chess. I like doing yoga and exercising in the gym. I love listening to music. I love to dance. I enjoy singing, playing the guitar, the synthesizer, the flute and the harmonica. I enjoy photography, sketching and painting. I enjoy reading. I also like to write. I enjoy working on the computer. I enjoy watching movies. I enjoy driving. I enjoy my children. I enjoy taking classes. I enjoy arguments. I enjoy my work. I love my family. I love my friends and colleagues, my subordinates and trainees. I like to laugh and to smile. I value freedom, initiative, creativity, individuality, excellence and courage. I value peace and harmony. I believe that life in general, and human beings, despite their failings, need to be respected. I value honesty and kindness and respect rules. I do not like tension. I do not like anger. I do not like arrogance. I do not like snobbery and wish that the world was more equal.';
 function credoHtml(){return esc(CREDO_TXT).replace(/(I believe|I value|I do not like|I love|I enjoy|I like)/g,'<b>$1</b>')}
 const SSC=[['stop','Stop','যা বন্ধ করব','অন্যের কথা না শুনে সিদ্ধান্ত দেওয়া'],['start','Start','যা শুরু করব','প্রতিদিন ১৫ মিনিট আত্মপর্যালোচনা'],['cont','Continue','যা চালিয়ে যাব','সময়ানুবর্তিতা'],['ethics','Ethics','নৈতিক অঙ্গীকার','কোনো অবস্থায় অন্যায় সুবিধা গ্রহণ না করা'],['ai','AI','AI ব্যবহারে','গুরুত্বপূর্ণ তথ্য যাচাই ছাড়া ব্যবহার না করা'],['ps','Public Service','জনসেবায়','নাগরিকের অভিযোগ মনোযোগ দিয়ে শোনা']];
+const CLAIM={
+ K:{n:'জ্ঞান (Knowledge)',en:'Knowledge',c:'#1f6fd1',q:'আমি কী জানি ও বুঝি?',
+  v:['চিহ্নিত করা','ব্যাখ্যা করা','বর্ণনা করা','বিশ্লেষণ করা','তুলনা করা','সংজ্ঞা দেওয়া','সারাংশ করা'],
+  a:['স্পষ্টভাবে','যৌক্তিকভাবে','সমালোচনামূলকভাবে','প্রমাণভিত্তিকভাবে'],
+  ph:'Digital Governance-এর মূল ধারণা ও চ্যালেঞ্জ',ex:'আমি Digital Governance-এর মূল ধারণা ও চ্যালেঞ্জ স্পষ্টভাবে ব্যাখ্যা করতে পারি।',app:'শাখার মাসিক সভায় সহকর্মীদের ৫ মিনিটের ব্রিফিং দেব।'},
+ S:{n:'দক্ষতা (Skill)',en:'Skill',c:'#23904d',q:'আমি কী করতে পারি?',
+  v:['প্রদর্শন করা','পরিচালনা করা','তৈরি করা','ব্যবহার করা','অনুশীলন করা','উন্নয়ন করা','সম্পন্ন করা','উপস্থাপন করা','বাস্তবায়ন করা'],
+  a:['দক্ষতার সঙ্গে','নির্ভুলভাবে','স্বাধীনভাবে','সময়মতো'],
+  ph:'AI Tool ব্যবহার করে Policy Brief',ex:'আমি AI Tool ব্যবহার করে Policy Brief তৈরি করতে পারি।',app:'আগামী মাসে একটি নীতি-প্রস্তাবের প্রথম খসড়া AI দিয়ে করে যাচাই করব।'},
+ A:{n:'মনোভাব (Attitude)',en:'Attitude',c:'#e07a12',q:'আমি কী মূল্য দিই ও কীভাবে আচরণ করি?',
+  v:['গ্রহণ করা','সমর্থন করা','সহযোগিতা করা','অঙ্গীকার করা','নেতৃত্ব দেওয়া','মূল্যায়ন করা','ধারণ করা'],
+  a:['সক্রিয়ভাবে','আন্তরিকভাবে','ধারাবাহিকভাবে','স্বেচ্ছায়'],
+  ph:'নাগরিককেন্দ্রিক ডিজিটাল সেবাকে',ex:'আমি সক্রিয়ভাবে নাগরিককেন্দ্রিক ডিজিটাল সেবাকে সমর্থন করি।',app:'আমার দপ্তরের একটি সেবায় নাগরিক মতামত সংগ্রহ চালু করব।'}
+};
+function claimVerb(d,v){return d==='A'?v.replace(/করা$/,'করি').replace(/দেওয়া$/,'দিই'):v.replace(/করা$/,'করতে পারি').replace(/দেওয়া$/,'দিতে পারি')}
+function claimText(d){const c=(S.claims||{})[d]||{};if(!c.subj&&!c.verb)return '';return ['আমি',c.adv||'',String(c.subj||'…').trim(),c.verb?claimVerb(d,c.verb):'…'].filter(Boolean).join(' ')+'।'}
 const QUOTES={
+  finest:['"The finest civil servants think conceptually, act procedurally, and lead affectively."','MCLT','"শ্রেষ্ঠ সরকারি কর্মকর্তারা ধারণাগতভাবে ভাবেন, প্রক্রিয়া মেনে কাজ করেন এবং অনুভূতি ও মূল্যবোধ দিয়ে নেতৃত্ব দেন।"'],
   quality:['"The quality of public service begins with the quality of the person behind it."','KNOW THYSELF','"জনসেবার মান শুরু হয় তার পেছনের মানুষটির মান থেকে।"'],
   lincoln:['"When I do good, I feel good; when I do bad, I feel bad, and that is my religion."','Abraham Lincoln','"আমি ভালো কাজ করলে ভালো বোধ করি, মন্দ কাজ করলে খারাপ বোধ করি। এটাই আমার ধর্ম।"'],
   zaleznik:['"Conscience is a fragile thing… it needs support from institutions."','Abraham Zaleznik','"বিবেক এক ভঙ্গুর জিনিস… একে টিকিয়ে রাখতে প্রতিষ্ঠানের সমর্থন দরকার।"'],
@@ -625,8 +669,9 @@ ${quote('lincoln')}
 
 <section class="block card">
   <h3>${L('আজকের সেশন (১২০ মিনিট)','Today\'s session (120 minutes)')}</h3>
+  <p class="small muted" style="margin-top:-4px">${L('প্রথম ৩০ মিনিট স্লাইড প্রেজেন্টেশন, তারপর ৯০ মিনিট প্রত্যেকে অ্যাপে নিজের কাজ করবেন। প্রতিটি স্লাইডের কোণে লেখা আছে অ্যাপের কোথায় সেটি পূরণ করতে হবে।','First 30 minutes: slide presentation. Then 90 minutes: everyone works in the app. Each slide shows where in the app it is filled in.')}</p>
   <div class="scroll"><table class="agenda stack"><thead><tr><th>${L('সময়','Time')}</th><th>${L('কার্যক্রম','Activity')}</th><th>${L('পদ্ধতি','Method')}</th><th>${L('আউটপুট','Output')}</th></tr></thead><tbody>
-  ${[[10,'Who Am I?','20 Statements','Personal Identity','m1'],[15,'My Self-Discovery Map','Mind Mapping','Values, Strengths, Weaknesses','m1'],[15,'How Others See Me','Johari Window & Peer Feedback','Blind Spots','m1'],[15,'What I Value and Believe In','Ethical Reflection','Personal Ethical Compass','m2'],[15,'AI as a Reflection Partner','AI Demonstration','Self-awareness','m5'],[20,'My KSA Discovery','Digital Self-assessment','KSA Profile','m3'],[20,'My KSA Application Plan','Individual Digital Exercise','Development Plan','m6'],[10,'Reflection & Commitment','Letter to Future Self','Personal Commitment','m7']].map(a=>`<tr><td>${N(a[0])} ${L('মিনিট','min')}</td><td><a href="#${a[4]}">${a[1]}</a></td><td>${a[2]}</td><td>${a[3]}</td></tr>`).join('')}
+  ${[[30,'▶ Know Thyself: Presentation (20 slides)','Interactive presentation','K-S-A, Self-awareness, Ethics','slides'],[25,'Who Am I? · Self-Discovery Map · Johari Window','20 Statements, Mind Mapping, Peer Feedback','Identity, Values, Blind Spots','m1'],[15,'What I Value and Believe In','Ethical Reflection','Personal Ethical Compass','m2'],[15,'My KSA Discovery & Gap','Digital Self-assessment','KSA Profile & Gaps','m3'],[10,'AI as a Reflection Partner','AI Reflection Prompts','Self-awareness','m5'],[15,'My KSA Claims & Application Plan','Individual Digital Exercise','KSA Claims, 30-60-90 Plan','m6'],[10,'Reflection & Commitment','Letter to Future Self, PDF','Personal Commitment, Portfolio','m7']].map(a=>`<tr><td>${N(a[0])} ${L('মিনিট','min')}</td><td><a href="#${a[4]}">${a[1]}</a></td><td>${a[2]}</td><td>${a[3]}</td></tr>`).join('')}
   </tbody></table></div>
   <p class="small muted" style="margin-top:10px">${L('তত্ত্ব কম, অনুশীলন বেশি: প্রতিটি কার্যক্রমে আপনি নিজে কাজ করবেন।','Little theory, lots of practice: you do the work in every activity.')}</p>
 </section>
@@ -638,15 +683,15 @@ function chipList(field,ph,sugg){
   ${sugg?`<div class="sugg" style="margin-top:8px">${sugg.filter(s=>!S[field].includes(P(s))).map(s=>`<button data-sug="${field}" data-v="${esc(P(s))}">+ ${esc(P(s))}</button>`).join('')}</div>`:''}`;
 }
 V.m1=()=>`
-${mhead(1,L('নিজের সম্পর্কে লিখুন। ভালো বা খারাপ উত্তর বলে কিছু নেই; সৎভাবে লিখুন।','Write about yourself. There are no right or wrong answers; be honest.'),L('৪০ মিনিট','40 min'),'20 Statements · Mind Mapping · Johari Window',L('Personal Identity ও Mind Map','Personal identity & mind map'))}
+${mhead(1,L('নিজের সম্পর্কে লিখুন। ভালো বা খারাপ উত্তর বলে কিছু নেই; সৎভাবে লিখুন।','Write about yourself. There are no right or wrong answers; be honest.'),L('২৫ মিনিট','25 min'),'20 Statements · Mind Mapping · Johari Window',L('Personal Identity ও Mind Map','Personal identity & mind map'))}
 <section class="card block">
-  <h3>${L('ক. আমি কে? (২০টি বাক্য · ১০ মিনিট)','A. Who am I? (20 statements · 10 min)')}</h3>
+  <h3>${L('ক. আমি কে? (২০টি বাক্য · ৫ মিনিট)','A. Who am I? (20 statements · 5 min)')}</h3>
   <p class="muted">${L('"আমি..." দিয়ে শুরু করে দ্রুত লিখুন। যেমন: আমি একজন শিক্ষার্থী; আমি মায়ের সন্তান; আমি কৌতূহলী; আমি সময়ের ব্যাপারে খুঁতখুঁতে।','Write quickly, starting with "I am...". e.g. I am a learner; I am my mother\'s child; I am curious; I am particular about time.')}</p>
   <div class="who">${S.who.map((v,i)=>`<div><span>${N(i+1)}.</span>${inp('who.'+i,L('আমি ...','I am ...'))}</div>`).join('')}</div>
   <p class="small muted" style="margin-top:8px">${L('লেখা হয়েছে','Written')}: ${N(filled(S.who))}/${N(20)}</p>
 </section>
 <section class="block">
-  <h3>${L('খ. আমার আত্ম-আবিষ্কার মানচিত্র (১৫ মিনিট)','B. My self-discovery map (15 min)')}</h3>
+  <h3>${L('খ. আমার আত্ম-আবিষ্কার মানচিত্র (১০ মিনিট)','B. My self-discovery map (10 min)')}</h3>
   <div class="grid2">
     <div class="card"><h4>${L('আমার মূল মূল্যবোধ','My core values')}</h4>${chipList('values',L('একটি মূল্যবোধ লিখে Enter চাপুন','Type a value and press Enter'),VSUG)}</div>
     <div class="card"><h4>${L('আমার শক্তি','My strengths')}</h4>${chipList('strengths',L('যেমন: ধৈর্য, লেখার দক্ষতা','e.g. patience, writing'))}</div>
@@ -660,7 +705,7 @@ ${mhead(1,L('নিজের সম্পর্কে লিখুন। ভা�
 ${dilemma('p1',L('স্তম্ভ ০১-এর দ্বিধা: শিকড় বনাম নিরপেক্ষতা','Pillar 01 dilemma: roots vs impartiality'))}
 <section class="card block" id="johari">
   <span class="pill gold">${L('স্তম্ভ ০২','Pillar 02')} · Self-awareness through Others</span>
-  <h3 style="margin-top:8px">${L('গ. অন্যরা আমাকে কীভাবে দেখে? Johari Window (১৫ মিনিট)','C. How others see me: Johari Window (15 min)')}</h3>
+  <h3 style="margin-top:8px">${L('গ. অন্যরা আমাকে কীভাবে দেখে? Johari Window (১০ মিনিট)','C. How others see me: Johari Window (10 min)')}</h3>
   <p class="muted">${L('পাশের সহকর্মীর সঙ্গে জোড়া বাঁধুন। একে অপরকে ২–৩টি সৎ ও সম্মানজনক পর্যবেক্ষণ দিন। তারপর নিচের চারটি ঘর পূরণ করুন। এটি আপনার নিজের ডিভাইসেই থাকবে।','Pair up with a colleague. Give each other 2–3 honest, respectful observations. Then fill in the four panes below. They stay on your own device.')}</p>
   <div class="johari">
     <div><h4>${L('উন্মুক্ত (Open)','Open')}</h4><p class="small muted">${L('আমি জানি, অন্যরাও জানে','Known to me and to others')}</p>${inp('johari.open','','textarea')}</div>
@@ -799,7 +844,7 @@ function radar(dim,size=380){
 
 V.m3=()=>{
   const d=KSA[tab],done=ALL.filter(c=>r(c.id).cur).length;
-  return `${mhead(3,L('প্রতিটি ক্ষেত্রে নিজের বর্তমান সক্ষমতা ১–৫ স্কেলে বাছাই করুন। এটি কোনো আনুষ্ঠানিক Competency Certification নয়; বরং ব্যক্তিগত Self-assessment।','Rate your current capability in each area on a 1–5 scale. This is not a formal competency certification; it is a personal self-assessment.'),L('২০ মিনিট','20 min'),'Digital Self-assessment','KSA Profile')}
+  return `${mhead(3,L('প্রতিটি ক্ষেত্রে নিজের বর্তমান সক্ষমতা ১–৫ স্কেলে বাছাই করুন। এটি কোনো আনুষ্ঠানিক Competency Certification নয়; বরং ব্যক্তিগত Self-assessment।','Rate your current capability in each area on a 1–5 scale. This is not a formal competency certification; it is a personal self-assessment.'),L('১০ মিনিট','10 min'),'Digital Self-assessment','KSA Profile')}
 <div class="card block"><div class="row" style="justify-content:space-between"><div class="scale">${SCALE.map(s=>`<span><b>${N(s[0])}</b> = ${L(s[1]+' ('+s[2]+')',s[2])}</span>`).join('')}</div><span class="pill gold">${L('সম্পন্ন','Done')}: ${N(done)}/${N(18)}</span></div></div>
 <div class="tabs" role="tablist">${DIMS.map(k=>{const c=KSA[k].items.filter(i=>r(i[0]).cur).length;return `<button role="tab" data-tab="${k}" class="${tab===k?'on':''}">${nm(KSA[k])} · ${N(c)}/${N(6)}</button>`}).join('')}</div>
 <div class="dash">
@@ -820,7 +865,7 @@ function topGaps(n=3){return ALL.map(c=>({...c,g:gapOf(c.id)})).filter(c=>c.g>0)
 V.m4=()=>{
   const missing=ALL.filter(c=>!r(c.id).cur).length;
   const tg=topGaps(3);
-  return `${mhead(4,L('প্রতিটি ক্ষেত্রে আপনার কাঙ্ক্ষিত (Target) সক্ষমতা বাছাই করুন। Gap = Target − Current।','Choose your target capability for each area. Gap = Target − Current.'),'','Gap analysis','Development Needs')}
+  return `${mhead(4,L('প্রতিটি ক্ষেত্রে আপনার কাঙ্ক্ষিত (Target) সক্ষমতা বাছাই করুন। Gap = Target − Current।','Choose your target capability for each area. Gap = Target − Current.'),L('৫ মিনিট','5 min'),'Gap analysis','Development Needs')}
 ${missing?`<div class="note">${L(`এখনো ${N(missing)}টি ক্ষেত্রের বর্তমান স্কোর দেওয়া হয়নি।`,`${missing} areas still have no current score.`)} <a href="#m3">${L('মডিউল ৩-এ ফিরে যান','Go back to Module 3')}</a></div>`:''}
 <div class="row block noprint"><button class="btn sm ghost" data-quick="1">${L('সবগুলোতে Target = Current + ১ বসান','Set every target = current + 1')}</button><span class="small muted">${L('তারপর প্রয়োজনমতো বদলান','then adjust as needed')}</span></div>
 ${tg.length?`<h3>${L('আমার শীর্ষ ৩টি উন্নয়নের ক্ষেত্র','My top 3 development areas')}</h3><div class="top3 block">${tg.map(c=>`<div class="card"><span class="pill">${nm(KSA[c.dim]).split(' (')[0]}</span><h4 style="margin-top:6px">${esc(nm(c))}</h4><b class="big">+${N(c.g)}</b> <span class="muted small">${N(r(c.id).cur)} → ${N(r(c.id).tgt)}</span></div>`).join('')}</div>`:''}
@@ -858,7 +903,7 @@ function prompts(){
   ];
 }
 V.m5=()=>`
-${mhead(5,L('আপনার KSA প্রোফাইল থেকে নিচের প্রশ্নগুলো স্বয়ংক্রিয়ভাবে তৈরি হয়েছে। কপি করে Claude বা ChatGPT-তে দিন, তারপর পরামর্শ যাচাই করে যা গ্রহণযোগ্য তা লিখে রাখুন।','The prompts below are built automatically from your KSA profile. Copy one into Claude or ChatGPT, then verify the advice and note what you will accept.'),L('১৫ মিনিট','15 min'),'AI Demonstration','Self-awareness')}
+${mhead(5,L('আপনার KSA প্রোফাইল থেকে নিচের প্রশ্নগুলো স্বয়ংক্রিয়ভাবে তৈরি হয়েছে। কপি করে Claude বা ChatGPT-তে দিন, তারপর পরামর্শ যাচাই করে যা গ্রহণযোগ্য তা লিখে রাখুন।','The prompts below are built automatically from your KSA profile. Copy one into Claude or ChatGPT, then verify the advice and note what you will accept.'),L('১০ মিনিট','10 min'),'AI Demonstration','Self-awareness')}
 <div class="note"><b>⚠ ${L('গোপনীয়তা ও নিরাপত্তা','Privacy and safety')}:</b> ${L('AI-কে কখনো আপনার নাম, NID, মোবাইল নম্বর, ব্যক্তিগত দুর্বলতার বিস্তারিত বা কোনো সরকারি গোপন তথ্য দেবেন না। নিচের প্রশ্নে শুধু আপনার স্কোর ও (চাইলে) মূল্যবোধ যায়; নাম বা Reflection যায় না।','Never give AI your name, NID, phone number, details of personal weaknesses or any confidential government information. The prompts below contain only your scores and (optionally) your values, never your name or reflections.')}</div>
 <div class="row block noprint">
   <span class="small"><b>${L('প্রশ্নের ভাষা','Prompt language')}:</b></span>
@@ -892,8 +937,18 @@ function planCard(p,i){
 }
 V.m6=()=>{
   const tg=topGaps(6);
-  return `${mhead(6,L('এটিই অ্যাপের প্রধান আউটপুট। অন্তত তিনটি পরিকল্পনা তৈরি করুন। আপনি নতুন কর্মকর্তা, তাই প্রথম পোস্টিংয়ের বাস্তব কাজের সঙ্গে মিলিয়ে ৩০, ৬০ ও ৯০ দিনের লক্ষ্য রাখুন।','This is the main output of the app. Create at least three plans. As a new officer, link them to real tasks in your first posting with 30, 60 and 90-day targets.'),L('২০ মিনিট','20 min'),'Individual Digital Exercise','Development Plan')}
+  return `${mhead(6,L('এটিই অ্যাপের প্রধান আউটপুট। অন্তত তিনটি পরিকল্পনা তৈরি করুন। আপনি নতুন কর্মকর্তা, তাই প্রথম পোস্টিংয়ের বাস্তব কাজের সঙ্গে মিলিয়ে ৩০, ৬০ ও ৯০ দিনের লক্ষ্য রাখুন।','This is the main output of the app. Create at least three plans. As a new officer, link them to real tasks in your first posting with 30, 60 and 90-day targets.'),L('১৫ মিনিট','15 min'),'Individual Digital Exercise','Development Plan')}
 <datalist id="complist">${ALL.map(c=>`<option value="${esc(nm(c))}">`).join('')}</datalist>
+<section class="card block"><h3>${L('ক. আমার KSA দাবি (Claim) ও কর্মস্থলে প্রয়োগ','A. My KSA claims and workplace application')}</h3>
+<p class="small muted">${L('প্রতিটি ডোমেইনে একটি করে দাবি-বাক্য তৈরি করুন: ক্রিয়াপদ ও ক্রিয়াবিশেষণ বাছাই করুন, বিষয়টি লিখুন। সঙ্গে লিখুন অফিসে ফিরে কী করবেন। দাবি-বাক্যটি নিচে নিজে তৈরি হবে।','Build one claim per domain: choose a verb and adverb, write the topic, then say what you will do back at the office. The claim sentence builds itself.')}</p>
+<div class="claims">${['K','S','A'].map(d=>{const c=CLAIM[d],v=S.claims[d]||{};return `<div class="claim" style="--c:${c.c}"><h4><span>${d}</span>${L(c.n,c.en)}</h4><p class="small muted" style="margin:0 0 6px">${c.q}</p>
+<div class="grid2"><div><label>${L('ক্রিয়াপদ','Verb')}</label><select data-k="claims.${d}.verb"><option value="">—</option>${c.v.map(x=>`<option ${v.verb===x?'selected':''}>${x}</option>`).join('')}</select></div>
+<div><label>${L('ক্রিয়াবিশেষণ','Adverb')}</label><select data-k="claims.${d}.adv"><option value="">—</option>${c.a.map(x=>`<option ${v.adv===x?'selected':''}>${x}</option>`).join('')}</select></div></div>
+<label>${L('বিষয় / কী নিয়ে','Topic')}</label>${inp(`claims.${d}.subj`,'যেমন: '+c.ph)}
+<p class="cprev" id="cprev-${d}">${esc(claimText(d))||`<span class="muted">${L('নমুনা','Example')}: ${c.ex}</span>`}</p>
+<label>${L('কর্মস্থলে প্রয়োগ (কী, কবে)','Workplace application (what, when)')}</label>${inp(`claims.${d}.app`,c.app,'textarea','style="min-height:60px"')}</div>`}).join('')}</div>
+<p class="small muted" style="margin-top:8px">${quote('finest').replace('<figure class="quote">','<figure class="quote" style="margin:0">')}</p></section>
+<h3 class="block" style="margin-bottom:0">${L('খ. আমার বিস্তারিত উন্নয়ন পরিকল্পনা','B. My detailed development plans')}</h3>
 ${tg.length?`<div class="card block"><h4>${L('আমার Gap থেকে দ্রুত শুরু করুন','Quick start from my gaps')}</h4><div class="sugg">${tg.map(c=>`<button data-fromgap="${c.id}">+ ${esc(nm(c))} (Gap ${N(c.g)})</button>`).join('')}</div></div>`:''}
 <div class="row block noprint"><button class="btn" data-addplan="1">+ ${L('নতুন পরিকল্পনা','New plan')}</button><button class="btn ghost" data-samples="1">${L('২টি নমুনা পরিকল্পনা দেখুন/যোগ করুন','Add the 2 sample plans')}</button>
 <span class="pill ${S.plans.filter(p=>String(p.action||'').trim()).length>=3?'':'gold'}">${N(S.plans.filter(p=>String(p.action||'').trim()).length)}/${N(3)} ${L('টি সম্পূর্ণ','complete')}</span></div>
@@ -963,7 +1018,7 @@ ${sec(L('৫. আমার KSA প্রোফাইল','5. My KSA profile'),`<
 ${sec(L('৬. আমার সক্ষমতার ঘাটতি','6. My competency gaps'),`<table><thead><tr><th>${L('সক্ষমতা','Competency')}</th><th>KSA</th><th>${L('বর্তমান','Current')}</th><th>${L('লক্ষ্য','Target')}</th><th>Gap</th></tr></thead><tbody>${ALL.map(c=>{const x=r(c.id),g=gapOf(c.id);return `<tr><td>${esc(nm(c))}</td><td>${c.dim}</td><td>${x.cur?N(x.cur):'–'}</td><td>${x.tgt?N(x.tgt):'–'}</td><td><b>${g==null?'–':N(g)}</b></td></tr>`}).join('')}</tbody></table>
 <p class="small muted">${L('স্কোর কেবল আত্ম-প্রতিফলনের সূচনা; এটি কোনো আনুষ্ঠানিক সনদ নয়।','Scores are only a starting point for reflection; this is not a formal certification.')}</p>
 ${S.ai.accept.trim()?`<h4>${L('AI-এর যাচাইকৃত পরামর্শ যা আমি গ্রহণ করব','Verified AI advice I will adopt')}</h4>${txt(S.ai.accept)}`:''}`)}
-${sec(L('৭. আমার KSA প্রয়োগ পরিকল্পনা','7. My KSA application plan'),(SSC.some(x=>String(S.ssc[x[0]]||'').trim())?`<table style="margin-bottom:14px"><tr><th colspan="2">Stop · Start · Continue</th></tr>${SSC.filter(x=>String(S.ssc[x[0]]||'').trim()).map(x=>`<tr><td style="width:30%;font-weight:600">${x[1]}</td><td>${esc(S.ssc[x[0]])}</td></tr>`).join('')}</table>`:'')+S.plans.length?S.plans.map((p,i)=>`<table style="margin-bottom:12px"><tr><th colspan="2">${L('পরিকল্পনা','Plan')} ${N(i+1)}: ${esc(p.comp||'')}</th></tr>${[[L('KSA মাত্রা','KSA dimension'),p.dim?nm(KSA[p.dim]):''],[L('বর্তমান ঘাটতি','Current gap'),p.gap],[L('কার্যক্রম','Action'),p.action],[L('সময়সীমা','Timeline'),p.tl?N(p.tl)+' '+L('দিন','days'):''],[L('সফলতার সূচক','Success indicator'),p.ind],[L('প্রমাণ','Evidence'),p.ev],[L('প্রত্যাশিত ফলাফল','Expected outcome'),p.out]].map(rw=>`<tr><td style="width:30%;font-weight:600">${rw[0]}</td><td>${esc(rw[1]||'–')}</td></tr>`).join('')}</table>`).join(''):'<p class="muted">–</p>')}
+${sec(L('৭. আমার KSA প্রয়োগ পরিকল্পনা','7. My KSA application plan'),(['K','S','A'].some(d=>claimText(d))?`<table style="margin-bottom:14px"><tr><th>${L('ডোমেইন','Domain')}</th><th>${L('আমার KSA দাবি','My KSA claim')}</th><th>${L('কর্মস্থলে প্রয়োগ','Workplace application')}</th></tr>${['K','S','A'].filter(d=>claimText(d)).map(d=>`<tr><td style="font-weight:700">${d}</td><td>${esc(claimText(d))}</td><td>${esc((S.claims[d]||{}).app||'–')}</td></tr>`).join('')}</table>`:'')+(SSC.some(x=>String(S.ssc[x[0]]||'').trim())?`<table style="margin-bottom:14px"><tr><th colspan="2">Stop · Start · Continue</th></tr>${SSC.filter(x=>String(S.ssc[x[0]]||'').trim()).map(x=>`<tr><td style="width:30%;font-weight:600">${x[1]}</td><td>${esc(S.ssc[x[0]])}</td></tr>`).join('')}</table>`:'')+(S.plans.length?S.plans.map((p,i)=>`<table style="margin-bottom:12px"><tr><th colspan="2">${L('পরিকল্পনা','Plan')} ${N(i+1)}: ${esc(p.comp||'')}</th></tr>${[[L('KSA মাত্রা','KSA dimension'),p.dim?nm(KSA[p.dim]):''],[L('বর্তমান ঘাটতি','Current gap'),p.gap],[L('কার্যক্রম','Action'),p.action],[L('সময়সীমা','Timeline'),p.tl?N(p.tl)+' '+L('দিন','days'):''],[L('সফলতার সূচক','Success indicator'),p.ind],[L('প্রমাণ','Evidence'),p.ev],[L('প্রত্যাশিত ফলাফল','Expected outcome'),p.out]].map(rw=>`<tr><td style="width:30%;font-weight:600">${rw[0]}</td><td>${esc(rw[1]||'–')}</td></tr>`).join('')}</table>`).join(''):'<p class="muted">–</p>'))}
 ${sec(L('৮. আমার নৈতিক অঙ্গীকার ও ভবিষ্যতের আমাকে চিঠি','8. My ethical commitment and letter to my future self'),`<h4>${L('অঙ্গীকার','Commitment')}</h4>${txt(S.commit)}<h4>${L('ভবিষ্যতের আমাকে চিঠি','Letter to my future self')}</h4>${txt(S.letter)}
 <p style="margin-top:30px">${L('স্বাক্ষর','Signature')}: ____________________ &nbsp; ${L('তারিখ','Date')}: ${date}</p>`)}
 <p class="small muted" style="text-align:center;margin-top:24px">KSA COMPASS · Know Thyself · BPATC</p></div>`;
@@ -1030,25 +1085,29 @@ const IMG=n=>`img/${n}.jpg`;
 const SL=[
  ()=>`<div class="s-title"><div class="kick">Experiential Learning Session · Self-Transformation Journey</div><h1>KNOW THYSELF</h1><h2>নিজেকে জানো, নিজেকে গড়ো, রাষ্ট্রকে বদলাও</h2><p class="bigq">"The quality of public service begins with the quality of the person behind it."</p><div class="pp">${PILLARS.map(p=>`<span><b>${p[0]}</b> ${p[1]}</span>`).join('')}</div></div>`,
  ()=>`<h2 class="sh">সেশনের উদ্দেশ্য</h2><p class="sub">দুই ঘণ্টা শেষে অংশগ্রহণকারীরা যেন...</p><div class="sobj">${OBJ.map(o=>`<div><b>${o[0]}</b><span>${o[1]}</span></div>`).join('')}</div>`,
+()=>`<div class="bloomS"><img src="${IMG('bloom')}" alt="Bloom's Taxonomy"><div><div class="kick">Bloom's Taxonomy</div><h2 class="sh">শেখা ধাপে ধাপে ওপরে ওঠে</h2><div class="bl">${[['Create','#c0392b','নিজের KSA দাবি ও Action Plan তৈরি'],['Evaluate','#e67e22','নৈতিক দ্বিধায় সিদ্ধান্ত ও নিজের মূল্যায়ন'],['Analyze','#d4a017','KSA Gap বিশ্লেষণ'],['Apply','#2e9e4f','মাইন্ড ম্যাপ ও Johari অনুশীলন'],['Understand','#1f6fd1','Self-awareness ও EI বোঝা'],['Remember','#6a2fa6','KSA ও নৈতিক ভিত্তি চেনা']].map(x=>`<div><b style="background:${x[1]}">${x[0]}</b><span>${x[2]}</span></div>`).join('')}</div><p class="ask">আজ আমরা মনে রাখা থেকে শুরু করে নিজের পরিকল্পনা তৈরি পর্যন্ত যাব।</p></div></div>`,
+()=>`<div class="f1070"><div><div class="kick">কার্যকর প্রশিক্ষণের সূত্র</div><p class="big"><span style="color:#1f6fd1">১০% নলেজ</span> + <span style="color:#23904d">২০% স্কিল</span> + <span style="color:#e07a12">৭০% এটিচিউড</span></p><p class="msg" style="font-size:1.35em">জ্ঞান জানায়, দক্ষতা সক্ষম করে, আর মনোভাব কাজের ধরন ও ফলাফল বদলে দেয়। তাই এই সেশনের সবচেয়ে বড় বিনিয়োগ মনোভাব পরিবর্তনে।</p></div><div class="bars">${[['জ্ঞান জানায়','Knowledge · তথ্য ও ধারণা',10,'#1f6fd1','১০%'],['দক্ষতা সক্ষম করে','Skill · কাজের ক্ষমতা',20,'#23904d','২০%'],['মনোভাব বদলে দেয়','Attitude · দৃষ্টিভঙ্গি, আচরণ ও ফলাফল',70,'#e07a12','৭০%']].map(x=>`<div><b>${x[0]}<small>${x[1]}</small></b><div class="tr"><i style="width:${x[2]}%;background:${x[3]}"></i><span style="color:${x[3]}">${x[4]}</span></div></div>`).join('')}<p class="hint" style="margin-top:1em">উৎস: MCLT বুকলেট (৩০তম PPMC), পৃষ্ঠা ০৩</p></div></div>`,
+()=>`<h2 class="sh">তিন ডোমেইন: কোন ক্রিয়ায় কোন শিখন বোঝায়</h2><p class="sub">ক্রিয়াপদই ঠিক করে দেয় দাবিটি জ্ঞান, দক্ষতা না মনোভাবের। ক্রিয়াবিশেষণ যোগ করলে আচরণটা মাপা যায়।</p><div class="dom3">${['K','S','A'].map(d=>{const c=CLAIM[d],m={K:['Cognitive · Learning by Understanding','কী? কীভাবে? কেন?','কুইজ, মৌখিক ব্যাখ্যা'],S:['Psychomotor · Learning by Doing','দেখা → করা → নিজে তৈরি','ডেমো, প্রোটোটাইপ, পিয়ার রেটিং'],A:['Affective · Learning by Feeling & Valuing','সচেতনতা → অঙ্গীকার → নৈতিকতা','রিফ্লেকশন, অঙ্গীকারপত্র, আচরণ']}[d];return `<div style="--c:${c.c}"><h3>${d} · ${c.n}<small>${m[0]}</small></h3><div class="bd"><div class="lb">ধাপ</div>${m[1]}<div class="lb">মূল ক্রিয়াপদ</div><div class="vb">${c.v.slice(0,4).map(v=>`<span>${v}</span>`).join('')}</div><div class="lb">ক্রিয়াবিশেষণ</div><div class="vb ad">${c.a.slice(0,2).map(v=>`<span>${v}</span>`).join('')}</div><div class="ex">"${c.ex}"</div></div></div>`}).join('')}</div>`,
+()=>`<h2 class="sh">KSA দাবি ও কর্মস্থলে প্রয়োগ</h2><div class="clf"><span>আমি</span><em>+</em><span>ক্রিয়াবিশেষণ</span><em>+</em><span>বিষয়</span><em>+</em><span>ক্রিয়াপদ</span><em>→</em><span style="background:var(--gl)">অফিসে ফিরে কী করব, কবে</span></div><table class="cltab">${['K','S','A'].map(d=>`<tr><td><span class="dd" style="background:${CLAIM[d].c}">${d}</span></td><td>${CLAIM[d].ex}</td><td>${CLAIM[d].app}</td></tr>`).join('')}</table><p class="foot">"The finest civil servants think conceptually, act procedurally, and lead affectively."</p>`,
  ()=>split('mirror','Who Am I?','আমি কে?','আয়নায় যাকে দেখি, সে কি আমার পুরো পরিচয়? পদ, পোশাক আর পদবির আড়ালে যে মানুষটি, জনসেবার মান তাকেই দিয়ে শুরু।','২০টি বাক্যে লিখুন: "আমি ..."'),
  ()=>split('iceberg','Understanding Self','নিজেকে বোঝা','অন্যরা দেখে আমার আচরণ, কথা ও কাজ। কিন্তু তার নিচে লুকিয়ে আছে চিন্তা, অনুভূতি, মূল্যবোধ, বিশ্বাস ও অচেতন অভ্যাস। আচরণ বদলাতে হলে গভীরে যেতে হয়।','আমার আচরণের নিচে কোন মূল্যবোধ কাজ করছে?'),
  ()=>split('selfawareness','Self-Awareness','আত্ম-সচেতনতার দিকগুলো','আত্মদর্শন, আবেগীয় বুদ্ধিমত্তা, সততা, মূল্যবোধের সামঞ্জস্য, জবাবদিহি ও ব্যক্তিগত বিকাশ: সবই নিজেকে জানার অংশ।','এর কোনটিতে আমি সবচেয়ে দুর্বল?'),
- ()=>split('mindmap','Mind Mapping','নিজের ভেতরের জগৎকে চোখের সামনে আনা','মাইন্ড ম্যাপ চিন্তাকে সাজায়। মাঝখানে "আমি", চারপাশে আমার শিকড়, মূল্যবোধ, শক্তি, দুর্বলতা ও স্বপ্ন।','অ্যাপের মডিউল ১-এ নিজের ম্যাপ আঁকুন'),
- ()=>`<h2 class="sh">ME – The Future Public Servant</h2><p class="sub">ছয়টি শাখা, ছয়টি অনুসন্ধানের প্রশ্ন</p><div class="branches">${[['Roots','আমার পরিবার, সমাজ ও বেড়ে ওঠার পরিবেশ আমাকে কী শিখিয়েছে?'],['Values','কোন মূল্যবোধ আমার সিদ্ধান্তকে পরিচালিত করে?'],['Strengths','আমার সবচেয়ে বড় তিনটি শক্তি কী?'],['Weaknesses','কী আমাকে রাগিয়ে দেয় বা দুর্বল করে?'],['Relationships','অন্যদের সঙ্গে আমার আচরণ কেমন?'],['Dreams','আমি কেমন কর্মকর্তা হিসেবে পরিচিত হতে চাই?']].map((b,i)=>`<div style="--c:${['#4a1d7a','#c9a227','#2e7d4f','#b3541e','#6a2fa6','#1f6f8b'][i]}"><b>${b[0]}</b><span>${b[1]}</span></div>`).join('')}</div>`,
- ()=>`<h2 class="sh">My Self-Discovery Map</h2><div class="sdm"><div class="me">ME<small>Who am I?</small></div>${[['My Strengths','আমি কোন কাজে ভালো?'],['My Weaknesses','আমার কোন জায়গায় উন্নতি দরকার?'],['My Values','কোন নীতি আমার কাছে গুরুত্বপূর্ণ?'],['My Emotions','চাপ বা রাগে কী করি?'],['My Biases','আমার পূর্বধারণা কী?'],['My Future Self','আমি কেমন কর্মকর্তা হতে চাই?']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`,
+ ()=>split('mindmap','Mind Mapping','নিজের ভেতরের জগৎকে চোখের সামনে আনা','মাইন্ড ম্যাপ চিন্তাকে সাজায়। মাঝখানে "আমি", চারপাশে আমার শিকড়, মূল্যবোধ, শক্তি, দুর্বলতা ও স্বপ্ন।','মাঝখানে "আমি" রেখে কোন শাখায় আমি সবচেয়ে কম জানি?'),
+ ()=>`<h2 class="sh">ME – The Future Public Servant</h2><p class="sub">ছয়টি শাখা, ছয়টি অনুসন্ধানের প্রশ্ন</p><div class="branches">${[['Roots · Who am I?','আমার পরিবার, সমাজ ও বেড়ে ওঠা আমাকে কী শিখিয়েছে?'],['Values','কোন মূল্যবোধ আমার সিদ্ধান্তকে পরিচালিত করে?'],['Strengths','আমার সবচেয়ে বড় তিনটি শক্তি কী?'],['Areas to grow','কী আমাকে রাগিয়ে দেয় বা দুর্বল করে?'],['Aspirations','আমি কেমন কর্মকর্তা হিসেবে পরিচিত হতে চাই?'],['Relationships','অন্যরা আমাকে কীভাবে দেখে? (Johari Window)']].map((b,i)=>`<div style="--c:${['#4a1d7a','#c9a227','#2e7d4f','#b3541e','#6a2fa6','#1f6f8b'][i]}"><b>${b[0]}</b><span>${b[1]}</span></div>`).join('')}</div>`,
  ()=>`<h2 class="sh">Emotional Intelligence: একটি বাস্তব উদাহরণ</h2><p class="case">একজন নাগরিক আপনার অফিসে এসে উত্তেজিতভাবে অভিযোগ করলেন: তিন সপ্তাহেও তাঁর ফাইল নিষ্পত্তি হয়নি। আপনার প্রতিক্রিয়া কী হবে?</p><div class="abc"><div>A. তাঁকে ধমক দেওয়া</div><div>B. অধীনস্থ কর্মচারীকে সঙ্গে সঙ্গে দোষারোপ করা</div><div class="right">C. অভিযোগ শুনে বিষয়টি যাচাই করে সমাধানের উদ্যোগ নেওয়া</div></div><p class="reveal">Emotional Intelligence মানে আবেগহীন হওয়া নয়; আবেগকে নিয়ন্ত্রণ করে দায়িত্বশীল আচরণ করতে পারা।</p><p class="hint">আগে অংশগ্রহণকারীদের উত্তর নিন, তারপর → চাপুন</p>`,
- ()=>`<h2 class="sh">পাঁচটি Ethical Foundation</h2><div class="found">${[['Integrity','ব্যক্তিগত লাভের জন্য সরকারি দায়িত্ব ব্যবহার না করা'],['Impartiality','দল, ধর্ম, পরিচয় বা ব্যক্তিগত সম্পর্কের ঊর্ধ্বে থেকে দায়িত্ব পালন'],['Accountability','নিজের সিদ্ধান্তের জন্য জবাবদিহি করা'],['Empathy','সাধারণ নাগরিকের সমস্যা অনুভব করা'],['Transparency','সিদ্ধান্ত ও প্রক্রিয়ায় স্বচ্ছতা বজায় রাখা']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><p class="foot">"When I do good, I feel good; when I do bad, I feel bad, and that is my religion." — Abraham Lincoln</p>`,
+ ()=>`<h2 class="sh">পাঁচটি Ethical Foundation</h2><div class="found">${[['Integrity','ব্যক্তিগত লাভের জন্য সরকারি দায়িত্ব ব্যবহার না করা'],['Impartiality','দল, ধর্ম, পরিচয় বা ব্যক্তিগত সম্পর্কের ঊর্ধ্বে থেকে দায়িত্ব পালন'],['Accountability','নিজের সিদ্ধান্তের জন্য জবাবদিহি করা'],['Empathy','সাধারণ নাগরিকের সমস্যা অনুভব করা'],['Public Interest','ব্যক্তি বা ঊর্ধ্বতনের সুবিধার চেয়ে জনস্বার্থকে অগ্রাধিকার দেওয়া']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><p class="foot">"When I do good, I feel good; when I do bad, I feel bad, and that is my religion." — Abraham Lincoln</p>`,
  ()=>split('moral','Moral Communities','আমার দায় কার কার প্রতি?','নিজে, পরিবার, বন্ধু থেকে শুরু করে নিয়োগকর্তা, নাগরিক, পেশা, দেশ, ভবিষ্যৎ প্রজন্ম ও সমগ্র প্রাণ। দুর্নীতির চাপ সাধারণত আসে ভেতরের বৃত্ত থেকে।','কোন বৃত্তের টান আমাকে সবচেয়ে বেশি পরীক্ষায় ফেলে?'),
  ()=>split('ecology','The Ecology of Ethics','ভেতরের টানাপোড়েন','ভালো আর মন্দ, স্বার্থ আর পরোপকার, ক্ষমতা আর কর্তব্য: সবার মধ্যেই আছে। বিবেক, ধর্ম, সমাজ ও আইন সেগুলো নিয়ন্ত্রণ করে।','"Conscience is a fragile thing… it needs support from institutions." — Zaleznik'),
- ()=>`<h2 class="sh">What I Value and Believe In</h2><p class="sub">একজন জ্যেষ্ঠ কর্মকর্তার বিশ্বাসের ঘোষণা</p><div class="credoS">${credoHtml()}</div><p class="foot">আপনার বিশ্বাসের ঘোষণা কী? মডিউল ২-এ লিখুন।</p>`,
+ ()=>`<h2 class="sh">What I Value and Believe In</h2><p class="sub">একজন জ্যেষ্ঠ কর্মকর্তার বিশ্বাসের ঘোষণা</p><div class="credoS">${credoHtml()}</div><p class="foot">আপনার নিজের বিশ্বাসের ঘোষণা কী?</p>`,
  ()=>`<h2 class="sh">Stop · Start · Continue</h2><p class="sub">Personal Development Action Plan: একটি নমুনা</p><div class="sscS">${SSC.map(x=>`<div><b>${x[1]}</b><span>${x[3]}</span></div>`).join('')}</div>`,
  ()=>split('road','My Future Self','পাঁচ বছর পর আমি কোথায়?','পথ লম্বা ও আঁকাবাঁকা। ৩০, ৬০ ও ৯০ দিনের ছোট লক্ষ্যই আমাকে কাঙ্ক্ষিত কর্মকর্তা হওয়ার দিকে নিয়ে যাবে।','আমি কেমন কর্মকর্তা হিসেবে পরিচিত হতে চাই?'),
- ()=>`<div class="lettersl"><img src="${IMG('letter')}" alt=""><div><h2 class="sh">Dear Future Me,</h2><p>আজ আমি সরকারি চাকরিতে নতুন যাত্রা শুরু করেছি। আমি প্রতিশ্রুতি দিচ্ছি—</p><ol><li>যে মূল্যবোধ কখনো বিসর্জন দেব না: ____</li><li>যে অভ্যাসটি গড়ে তুলব: ____</li><li>যে দুর্বলতা নিয়ে কাজ করব: ____</li><li>একজন নাগরিক যেন আমার আচরণে যে গুণটি অনুভব করেন: ____</li><li>পাঁচ বছর পর আমি নিজেকে যেভাবে দেখতে চাই: ____</li></ol><p class="hint">সেশনের সবচেয়ে আবেগপূর্ণ ও দীর্ঘমেয়াদি কার্যক্রম। মডিউল ৭-এ লিখুন।</p></div></div>`,
+ ()=>`<div class="lettersl"><img src="${IMG('letter')}" alt=""><div><h2 class="sh">Dear Future Me,</h2><p>আজ আমি সরকারি চাকরিতে নতুন যাত্রা শুরু করেছি। আমি প্রতিশ্রুতি দিচ্ছি—</p><ol><li>যে মূল্যবোধ কখনো বিসর্জন দেব না: ____</li><li>যে অভ্যাসটি গড়ে তুলব: ____</li><li>যে দুর্বলতা নিয়ে কাজ করব: ____</li><li>একজন নাগরিক যেন আমার আচরণে যে গুণটি অনুভব করেন: ____</li><li>পাঁচ বছর পর আমি নিজেকে যেভাবে দেখতে চাই: ____</li></ol><p class="hint">সেশনের সবচেয়ে আবেগপূর্ণ ও দীর্ঘমেয়াদি কার্যক্রম।</p></div></div>`,
  ()=>`<div class="closing"><div class="kick">My Civil Service Identity</div><h2>Before You Serve the Nation, Know Yourself</h2><p class="bigq">Position gives you authority, but character gives you credibility.</p><p>প্রযুক্তি আপনাকে দক্ষ করতে পারে, AI দ্রুত সিদ্ধান্তে সাহায্য করতে পারে। কিন্তু সততা, মানবিকতা, ন্যায়বিচার ও দায়িত্ববোধ আপনাকেই অর্জন করতে হবে।</p><div class="three"><b>প্রতিদিন নিজেকে তিনটি প্রশ্ন:</b><span>১. আজ আমি কী শিখলাম?</span><span>২. আজ আমার আচরণে কেউ কষ্ট পেয়েছে কি?</span><span>৩. আজ আমি সরকারি কর্মকর্তা হিসেবে মানুষের জন্য কী অবদান রেখেছি?</span></div><h3>Know Yourself. Improve Yourself. Serve the People.</h3><p class="small2">"The quality of public service begins with the quality of the person behind it."</p></div>`
 ];
+const SLAPP=['','','মডিউল ১ → ৭','','মডিউল ৩ · KSA মূল্যায়ন','মডিউল ৬ · KSA দাবি','মডিউল ১ · আমি কে?','মডিউল ১ · Johari Window','মডিউল ১ · মাইন্ড ম্যাপ','মডিউল ১ · মাইন্ড ম্যাপ','মডিউল ১ · মাইন্ড ম্যাপ ও Johari','মডিউল ১ · স্তম্ভ ০২-এর দ্বিধা','মডিউল ২ · নৈতিক কম্পাস','মডিউল ২ · Moral Communities','মডিউল ২ · Ecology of Ethics','মডিউল ২ · বিশ্বাসের ঘোষণা','মডিউল ৬ · Stop·Start·Continue','মডিউল ৬ · ৩০-৬০-৯০ দিন','মডিউল ৭ · ভবিষ্যতের আমাকে চিঠি',''];
 function split(img,en,bn,msg,ask){return `<div class="split"><img src="${IMG(img)}" alt="${esc(en)}"><div><div class="kick">${en}</div><h2 class="sh">${bn}</h2><p class="msg">${msg}</p>${ask?`<p class="ask">${ask}</p>`:''}</div></div>`}
 let si=0,revealed=false;
-function showSlide(){const st=$('#stage');st.innerHTML=`<div class="slide">${SL[si]()}</div>`;revealed=false;$('#dNum').textContent=N(si+1)+' / '+N(SL.length);try{sessionStorage.setItem('ksaSlide',si)}catch(_){}}
+function showSlide(){const st=$('#stage');st.innerHTML=`<div class="slide">${SL[si]()}${SLAPP[si]?`<span class="appref">📝 অ্যাপে: ${SLAPP[si]}</span>`:''}</div>`;revealed=false;$('#dNum').textContent=N(si+1)+' / '+N(SL.length);try{sessionStorage.setItem('ksaSlide',si)}catch(_){}}
 function step(d){const r=$('#stage .reveal');if(d>0&&r&&!revealed){r.classList.add('on');revealed=true;return}si=Math.max(0,Math.min(SL.length-1,si+d));showSlide()}
 function openDeck(){const dk=$('#deck');try{si=+(sessionStorage.getItem('ksaSlide')||0)}catch(_){si=0}if(!(si>=0&&si<SL.length))si=0;dk.hidden=false;document.body.style.overflow='hidden';showSlide()}
 function closeDeck(fromRoute){$('#deck').hidden=true;document.body.style.overflow='';if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(!fromRoute)location.hash='#home'}
@@ -1068,6 +1127,7 @@ M.addEventListener('input',e=>{
   if(t.dataset.k){set(t.dataset.k,t.value);
     if(view==='m1'&&(t.dataset.k.startsWith('who'))){$('#mmBox').innerHTML=mindmap()}
     if(view==='m2'&&t.dataset.k.endsWith('.a'))$('#compassBox').innerHTML=compass();
+    if(t.dataset.k.startsWith('claims.')){const d=t.dataset.k.split('.')[1],el=$('#cprev-'+d);if(el)el.innerHTML=esc(claimText(d))||`<span class="muted">${L('নমুনা','Example')}: ${CLAIM[d].ex}</span>`}
     if(t.dataset.k==='name'&&view==='home'){}
   }
   if(t.dataset.pk){const [i,k]=t.dataset.pk.split('.');S.plans[i][k]=t.value;save()}
